@@ -1,7 +1,14 @@
 package io.github.zhangbin002.driveragent.domain.vehicle
 
-data class VehicleCommand(val action: String, val arguments: Map<String, String>)
+enum class SeatZone { DRIVER, PASSENGER }
+
+sealed interface VehicleCommand {
+    data class SeatHeating(val zone: SeatZone, val level: Int) : VehicleCommand
+    data class CabinTemperature(val celsius: Int) : VehicleCommand
+}
 
 data class CommandReceipt(val commandId: String, val status: CommandStatus, val detail: String = "")
 
-enum class CommandStatus { QUEUED, SENT, SUCCEEDED, FAILED, CANCELLED, UNKNOWN }
+enum class CommandStatus { QUEUED, SENT, SUCCEEDED, FAILED, CANCELLED, UNKNOWN;
+    val isTerminal: Boolean get() = this != QUEUED && this != SENT
+}
