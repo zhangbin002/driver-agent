@@ -8,8 +8,8 @@ private const val INVALID_BASE_URL = "Use an HTTPS model API base URL without cr
 
 /** Connection settings safe to store alongside non-secret application data. */
 data class ModelProfile(
-    val baseUrl: String = "https://api.openai.com/v1",
-    val model: String = "gpt-4o-mini",
+    val baseUrl: String = "https://llm-center.modelbest.co/v1",
+    val model: String = "deepseek-v4.1-flash-mb",
     val contextWindow: Int = DEFAULT_CONTEXT_WINDOW,
 ) {
     fun completionEndpoint(allowLoopbackHttp: Boolean = false): URI {

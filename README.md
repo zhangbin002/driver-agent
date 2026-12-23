@@ -12,6 +12,8 @@
 
 调试 APK 位于 `app/build/outputs/apk/demo/debug/`。项目开发规则和检查命令见 [AGENTS.md](AGENTS.md)。
 
+默认模型配置为 `https://llm-center.modelbest.co/v1` 和 `deepseek-v4.1-flash-mb`。API Key 需要在应用的模型设置页面填写，应用会通过 Android Keystore 保存。请求会发送到 `/v1/chat/completions`，也可以在页面覆盖 URL、模型和上下文窗口。
+
 ## 工程结构
 
 | 层 | 目录 | 职责 |
