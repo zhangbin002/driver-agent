@@ -1,0 +1,31 @@
+config:
+  validation: true
+  warningsAsErrors: true
+
+complexity:
+  CyclomaticComplexMethod:
+    active: true
+    # Detekt 1.23.8 reports on >= threshold. Governance allows 10.
+    threshold: 11
+    ignoreNestingFunctions: true
+  LongMethod:
+    active: false # The PSI gate emits a review warning above 80 physical lines.
+  LongParameterList:
+    active: true
+    functionThreshold: 6
+    constructorThreshold: 6
+    ignoreDefaultParameters: false
+    ignoreDataClasses: false
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+
+style:
+  ReturnCount:
+    active: true
+    max: 6
+    excludedFunctions: []
+    excludeLabeled: false
+    excludeReturnFromLambda: false
+    excludeGuardClauses: false
