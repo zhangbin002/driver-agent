@@ -17,9 +17,9 @@
 | `:domain` | 领域对象与纯业务规则 | 无 |
 | `:adapter:asr`、`:adapter:cloud`、`:adapter:files`、`:adapter:storage`、`:adapter:vehicle-sim` | 分别接入语音识别、云端、文件、存储和模拟车辆 | `:ports`、`:protocol`、`:domain` |
 
-各模块的代码位于 `io.github.zhangbin002.driveragent.<module>` 或其子包。适配器使用 `.adapter.asr`、`.adapter.cloud`、`.adapter.files`、`.adapter.storage`、`.adapter.vehiclesim`。跨模块引用使用对应包的 import，并在 Gradle 声明直接依赖。启停和依赖注入放在 `:app`。编排通过契约调用外部能力，适配器通过契约提供具体实现。新增逻辑归属不清时，先解决职责或接口归属。
+各模块的代码位于 `com.driveragent.vehicle.<module>` 或其子包。适配器使用 `.adapter.asr`、`.adapter.cloud`、`.adapter.files`、`.adapter.storage`、`.adapter.vehiclesim`。跨模块引用使用对应包的 import，并在 Gradle 声明直接依赖。启停和依赖注入放在 `:app`。编排通过契约调用外部能力，适配器通过契约提供具体实现。新增逻辑归属不清时，先解决职责或接口归属。
 
-正面范例见 `ports/src/main/kotlin/io/github/zhangbin002/driveragent/ports/vehicle/VehicleCommandGateway.kt`。该契约只引用领域命令和回执类型，具体车辆接入由适配器实现。
+正面范例见 `ports/src/main/kotlin/com/driveragent/vehicle/ports/vehicle/VehicleCommandGateway.kt`。该契约只引用领域命令和回执类型，具体车辆接入由适配器实现。
 
 ## Kotlin 函数结构
 

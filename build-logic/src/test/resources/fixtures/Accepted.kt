@@ -1,7 +1,7 @@
-package io.github.zhangbin002.driveragent.runtime.vehicle
+package com.driveragent.vehicle.runtime.vehicle
 
-import io.github.zhangbin002.driveragent.domain.vehicle.VehicleCommand as Command
-import io.github.zhangbin002.driveragent.ports.vehicle.*
+import com.driveragent.vehicle.domain.vehicle.VehicleCommand as Command
+import com.driveragent.vehicle.ports.vehicle.*
 
 fun isReady(available: Boolean, enabled: Boolean): Boolean = available && enabled
 

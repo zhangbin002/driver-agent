@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.zhangbin002.driveragent.adapter.files"
+    namespace = "com.driveragent.vehicle.adapter.files"
     compileSdk = 35
     defaultConfig { minSdk = 29 }
     compileOptions {

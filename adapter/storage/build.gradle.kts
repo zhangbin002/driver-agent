@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.zhangbin002.driveragent.adapter.storage"
+    namespace = "com.driveragent.vehicle.adapter.storage"
     compileSdk = 35
     defaultConfig { minSdk = 29 }
     compileOptions {

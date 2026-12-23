@@ -1,0 +1,830 @@
+{
+ "schema": "signal-catalog.v1",
+ "signals": [
+  {
+   "key": "vehicle_speed",
+   "displayName": "车速",
+   "domain": "driving",
+   "kind": "number",
+   "unit": "km/h",
+   "min": 0,
+   "max": 220,
+   "settable": false,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 828375554
+   }
+  },
+  {
+   "key": "vehicle_gear",
+   "displayName": "挡位(0驻车/1倒挡/2空挡/3前进)",
+   "domain": "driving",
+   "kind": "number",
+   "min": 0,
+   "max": 3,
+   "settable": false,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "psAlias": "vc_alias_vehicle_gear"
+   }
+  },
+  {
+   "key": "drive_style",
+   "displayName": "驾驶模式(0经济/1舒适/2运动)",
+   "domain": "driving",
+   "kind": "number",
+   "min": 0,
+   "max": 2,
+   "settable": false,
+   "default": 1,
+   "exposed": true,
+   "s05": {
+    "psAlias": "vc_alias_drive_style"
+   }
+  },
+  {
+   "key": "total_odometer_km",
+   "displayName": "总里程",
+   "domain": "driving",
+   "kind": "number",
+   "unit": "km",
+   "min": 0,
+   "max": 999999,
+   "settable": false,
+   "default": 12000,
+   "exposed": true,
+   "s05": {
+    "propId": 828375556
+   }
+  },
+  {
+   "key": "charging_plugged",
+   "displayName": "充电枪连接",
+   "domain": "energy",
+   "kind": "flag",
+   "settable": false,
+   "default": false,
+   "exposed": true
+  },
+  {
+   "key": "soc_percent",
+   "displayName": "动力电池电量",
+   "domain": "energy",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": false,
+   "default": 80,
+   "exposed": true
+  },
+  {
+   "key": "ev_range_km",
+   "displayName": "纯电续航",
+   "domain": "energy",
+   "kind": "number",
+   "unit": "km",
+   "min": 0,
+   "max": 600,
+   "settable": false,
+   "default": 180,
+   "exposed": true,
+   "s05": {
+    "psAlias": "vc_alias_e_dte"
+   }
+  },
+  {
+   "key": "total_range_km",
+   "displayName": "综合续航",
+   "domain": "energy",
+   "kind": "number",
+   "unit": "km",
+   "min": 0,
+   "max": 1000,
+   "settable": false,
+   "default": 320,
+   "exposed": true,
+   "s05": {
+    "propId": 828375557
+   }
+  },
+  {
+   "key": "avg_elec_consumption",
+   "displayName": "平均电耗",
+   "domain": "energy",
+   "kind": "number",
+   "unit": "kWh/100km",
+   "min": 0,
+   "max": 30,
+   "settable": false,
+   "default": 14.5,
+   "exposed": true,
+   "s05": {
+    "propId": 826279334
+   }
+  },
+  {
+   "key": "avg_fuel_consumption",
+   "displayName": "平均油耗",
+   "domain": "energy",
+   "kind": "number",
+   "unit": "L/100km",
+   "min": 0,
+   "max": 20,
+   "settable": false,
+   "default": 5.0,
+   "exposed": true,
+   "s05": {
+    "propId": 826279374
+   }
+  },
+  {
+   "key": "door_pos_front_left",
+   "displayName": "主驾车门",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 910164753,
+    "areaId": 1
+   }
+  },
+  {
+   "key": "door_pos_front_right",
+   "displayName": "副驾车门",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 910164753,
+    "areaId": 4
+   }
+  },
+  {
+   "key": "door_pos_rear_left",
+   "displayName": "左后车门",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 910164753,
+    "areaId": 16
+   }
+  },
+  {
+   "key": "door_pos_rear_right",
+   "displayName": "右后车门",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 910164753,
+    "areaId": 64
+   }
+  },
+  {
+   "key": "trunk_pos",
+   "displayName": "后备箱盖",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 826278676
+   }
+  },
+  {
+   "key": "passenger_occupied",
+   "displayName": "副驾有人",
+   "domain": "body",
+   "kind": "flag",
+   "settable": false,
+   "default": false,
+   "exposed": true
+  },
+  {
+   "key": "tire_pressure_front_left",
+   "displayName": "左前胎压",
+   "domain": "tire",
+   "kind": "number",
+   "unit": "bar",
+   "min": 0,
+   "max": 5,
+   "settable": false,
+   "default": 2.5,
+   "exposed": true,
+   "s05": {
+    "propId": 929038865,
+    "areaId": 1
+   }
+  },
+  {
+   "key": "tire_pressure_front_right",
+   "displayName": "右前胎压",
+   "domain": "tire",
+   "kind": "number",
+   "unit": "bar",
+   "min": 0,
+   "max": 5,
+   "settable": false,
+   "default": 2.5,
+   "exposed": true,
+   "s05": {
+    "propId": 929038865,
+    "areaId": 2
+   }
+  },
+  {
+   "key": "tire_pressure_rear_left",
+   "displayName": "左后胎压",
+   "domain": "tire",
+   "kind": "number",
+   "unit": "bar",
+   "min": 0,
+   "max": 5,
+   "settable": false,
+   "default": 2.5,
+   "exposed": true,
+   "s05": {
+    "propId": 929038865,
+    "areaId": 4
+   }
+  },
+  {
+   "key": "tire_pressure_rear_right",
+   "displayName": "右后胎压",
+   "domain": "tire",
+   "kind": "number",
+   "unit": "bar",
+   "min": 0,
+   "max": 5,
+   "settable": false,
+   "default": 2.5,
+   "exposed": true,
+   "s05": {
+    "propId": 929038865,
+    "areaId": 8
+   }
+  },
+  {
+   "key": "cabin_temperature_c",
+   "displayName": "车内温度",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": -20,
+   "max": 60,
+   "settable": false,
+   "default": 22,
+   "exposed": true
+  },
+  {
+   "key": "outside_temperature",
+   "displayName": "车外温度",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": -40,
+   "max": 60,
+   "settable": false,
+   "default": 18,
+   "exposed": true
+  },
+  {
+   "key": "hvac_setpoint_c",
+   "displayName": "空调设定温度(双区共享)",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": 16,
+   "max": 30,
+   "settable": true,
+   "default": 22,
+   "exposed": true
+  },
+  {
+   "key": "hvac_temperature_driver",
+   "displayName": "主驾空调温度",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": 16,
+   "max": 30,
+   "settable": true,
+   "default": 22,
+   "exposed": true,
+   "s05": {
+    "propId": 895484165,
+    "areaId": 1
+   }
+  },
+  {
+   "key": "hvac_temperature_passenger",
+   "displayName": "副驾空调温度",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": 16,
+   "max": 30,
+   "settable": true,
+   "default": 22,
+   "exposed": true,
+   "s05": {
+    "propId": 895484165,
+    "areaId": 4
+   }
+  },
+  {
+   "key": "hvac_fan_speed",
+   "displayName": "主驾空调风量",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 8,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 893387017
+   }
+  },
+  {
+   "key": "hvac_ac_on",
+   "displayName": "空调开关",
+   "domain": "climate",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 893387009
+   }
+  },
+  {
+   "key": "hvac_mode",
+   "displayName": "空调模式(0吹脸/1吹脚/2混合/3除霜)",
+   "domain": "climate",
+   "kind": "number",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 2,
+   "exposed": true,
+   "s05": {
+    "propId": 893387012
+   }
+  },
+  {
+   "key": "hvac_wind_direction",
+   "displayName": "主驾空调风向(位掩码)",
+   "domain": "climate",
+   "kind": "number",
+   "min": 0,
+   "max": 7,
+   "settable": true,
+   "default": 3,
+   "exposed": true,
+   "s05": {
+    "propId": 893387015
+   }
+  },
+  {
+   "key": "driver_heating",
+   "displayName": "主驾座椅加热",
+   "domain": "seat",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 0,
+   "exposed": true
+  },
+  {
+   "key": "passenger_heating",
+   "displayName": "副驾座椅加热",
+   "domain": "seat",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 0,
+   "exposed": true
+  },
+  {
+   "key": "seat_ventilation_driver",
+   "displayName": "主驾座椅通风",
+   "domain": "seat",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 893387025,
+    "areaId": 1
+   }
+  },
+  {
+   "key": "seat_ventilation_passenger",
+   "displayName": "副驾座椅通风",
+   "domain": "seat",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 893387025,
+    "areaId": 4
+   }
+  },
+  {
+   "key": "head_light_switch",
+   "displayName": "大灯开关",
+   "domain": "light",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "psAlias": "vc_alias_head_light_switch"
+   }
+  },
+  {
+   "key": "headlights_on",
+   "displayName": "大灯点亮状态",
+   "domain": "light",
+   "kind": "flag",
+   "settable": false,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "psAlias": "vc_alias_headlights_on"
+   }
+  },
+  {
+   "key": "rear_fog_lamp_switch",
+   "displayName": "后雾灯开关",
+   "domain": "light",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "psAlias": "vc_alias_rear_fog_lamp_switch"
+   }
+  },
+  {
+   "key": "hvac_ac_on_rear",
+   "displayName": "后排空调开关",
+   "domain": "climate",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 33554550
+   }
+  },
+  {
+   "key": "hvac_temperature_rear",
+   "displayName": "后排空调温度",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": 16,
+   "max": 30,
+   "settable": true,
+   "default": 22,
+   "exposed": true,
+   "s05": {
+    "propId": 33554555
+   }
+  },
+  {
+   "key": "hvac_fan_speed_passenger",
+   "displayName": "副驾空调风量",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 7,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 33554557
+   }
+  },
+  {
+   "key": "hvac_fan_speed_rear",
+   "displayName": "后排空调风量",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 7,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 33554559
+   }
+  },
+  {
+   "key": "hvac_wind_direction_passenger",
+   "displayName": "副驾空调风向(位掩码)",
+   "domain": "climate",
+   "kind": "number",
+   "min": 0,
+   "max": 7,
+   "settable": true,
+   "default": 3,
+   "exposed": true,
+   "s05": {
+    "propId": 33554605
+   }
+  },
+  {
+   "key": "hvac_wind_direction_rear",
+   "displayName": "后排空调风向(位掩码)",
+   "domain": "climate",
+   "kind": "number",
+   "min": 0,
+   "max": 7,
+   "settable": true,
+   "default": 3,
+   "exposed": true,
+   "s05": {
+    "propId": 33554607
+   }
+  },
+  {
+   "key": "hvac_recirculation",
+   "displayName": "空调内循环",
+   "domain": "climate",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 33554451
+   }
+  },
+  {
+   "key": "air_purification_on",
+   "displayName": "空气净化",
+   "domain": "climate",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 33554461
+   }
+  },
+  {
+   "key": "seat_massage_driver",
+   "displayName": "主驾座椅按摩",
+   "domain": "seat",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 50331755
+   }
+  },
+  {
+   "key": "seat_massage_passenger",
+   "displayName": "副驾座椅按摩",
+   "domain": "seat",
+   "kind": "number",
+   "unit": "档",
+   "min": 0,
+   "max": 3,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 50331756
+   }
+  },
+  {
+   "key": "window_pos_front_left",
+   "displayName": "主驾车窗开度",
+   "domain": "window",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 201326627
+   }
+  },
+  {
+   "key": "window_pos_front_right",
+   "displayName": "副驾车窗开度",
+   "domain": "window",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 201326628
+   }
+  },
+  {
+   "key": "window_pos_rear_left",
+   "displayName": "左后车窗开度",
+   "domain": "window",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 201326629
+   }
+  },
+  {
+   "key": "window_pos_rear_right",
+   "displayName": "右后车窗开度",
+   "domain": "window",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 201326630
+   }
+  },
+  {
+   "key": "sunroof_pos",
+   "displayName": "天窗开度",
+   "domain": "window",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 201326626
+   }
+  },
+  {
+   "key": "sunshade_pos",
+   "displayName": "遮阳帘开度",
+   "domain": "window",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 201326632
+   }
+  },
+  {
+   "key": "child_lock_rear_left",
+   "displayName": "后排左儿童锁",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 100663337
+   }
+  },
+  {
+   "key": "child_lock_rear_right",
+   "displayName": "后排右儿童锁",
+   "domain": "body",
+   "kind": "flag",
+   "settable": true,
+   "default": false,
+   "exposed": true,
+   "s05": {
+    "propId": 100663338
+   }
+  },
+  {
+   "key": "ambient_light_brightness",
+   "displayName": "氛围灯亮度",
+   "domain": "light",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": true,
+   "default": 0,
+   "exposed": true,
+   "s05": {
+    "propId": 134217806
+   }
+  },
+  {
+   "key": "cabin_air_quality",
+   "displayName": "车内空气质量(1优/2良/3中/4差)",
+   "domain": "sensor",
+   "kind": "number",
+   "unit": "级",
+   "min": 1,
+   "max": 4,
+   "settable": false,
+   "default": 1,
+   "exposed": true,
+   "s05": {
+    "propId": 33554447
+   }
+  },
+  {
+   "key": "outside_air_quality",
+   "displayName": "车外空气质量(1优/2良/3中/4差)",
+   "domain": "sensor",
+   "kind": "number",
+   "unit": "级",
+   "min": 1,
+   "max": 4,
+   "settable": false,
+   "default": 2,
+   "exposed": true,
+   "s05": {
+    "propId": 33554444
+   }
+  },
+  {
+   "key": "cabin_humidity",
+   "displayName": "车内湿度",
+   "domain": "sensor",
+   "kind": "number",
+   "unit": "%",
+   "min": 0,
+   "max": 100,
+   "settable": false,
+   "default": 45,
+   "exposed": true
+  },
+  {
+   "key": "cabin_pm25",
+   "displayName": "车内PM2.5",
+   "domain": "sensor",
+   "kind": "number",
+   "unit": "μg/m³",
+   "min": 0,
+   "max": 500,
+   "settable": false,
+   "default": 35,
+   "exposed": true
+  },
+  {
+   "key": "rear_cabin_temperature",
+   "displayName": "后排车内温度",
+   "domain": "climate",
+   "kind": "number",
+   "unit": "°C",
+   "min": -20,
+   "max": 60,
+   "settable": false,
+   "default": 22,
+   "exposed": true
+  }
+ ]
+}

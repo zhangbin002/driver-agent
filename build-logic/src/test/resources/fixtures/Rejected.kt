@@ -1,8 +1,8 @@
-package io.github.zhangbin002.driveragent.runtimefake
+package com.driveragent.vehicle.runtimefake
 
-import io.github.zhangbin002.driveragent.adapter.vehiclesim.VehicleSimulator as Simulator
-import io.github.zhangbin002.driveragent.application.*
-import io.github.zhangbin002.driveragent.unowned.Facade
+import com.driveragent.vehicle.adapter.vehiclesim.VehicleSimulator as Simulator
+import com.driveragent.vehicle.application.*
+import com.driveragent.vehicle.unowned.Facade
 
 fun tooManyParameters(a: Int, b: Int, c: Int, d: Int, e: Int, f: Int, g: Int) = a
 

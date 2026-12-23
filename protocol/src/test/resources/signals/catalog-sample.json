@@ -1,0 +1,51 @@
+{
+  "schema": "signal-catalog.v1",
+  "signals": [
+    {
+      "key": "vehicle_speed",
+      "displayName": "车速",
+      "domain": "driving",
+      "kind": "number",
+      "unit": "km/h",
+      "min": 0,
+      "max": 220,
+      "default": 0,
+      "exposed": true,
+      "s05": { "propId": 828375554, "areaId": 0 }
+    },
+    {
+      "key": "door_pos_front_left",
+      "displayName": "主驾车门",
+      "domain": "body",
+      "kind": "flag",
+      "settable": true,
+      "default": false,
+      "exposed": true,
+      "s05": { "propId": 910164753, "areaId": 1 }
+    },
+    {
+      "key": "tire_pressure_front_left",
+      "displayName": "左前胎压",
+      "domain": "tire",
+      "kind": "number",
+      "unit": "bar",
+      "min": 0,
+      "max": 5,
+      "default": 2.5,
+      "exposed": false,
+      "s05": { "psAlias": "vc_alias_tire_pressure", "propId": 929038865, "areaId": 1 }
+    },
+    {
+      "key": "hvac_fan_speed",
+      "displayName": "空调风速",
+      "domain": "climate",
+      "kind": "number",
+      "unit": "档",
+      "min": 0,
+      "max": 8,
+      "settable": true,
+      "default": 0,
+      "exposed": true
+    }
+  ]
+}

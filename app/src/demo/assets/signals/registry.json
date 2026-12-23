@@ -1,0 +1,8963 @@
+{
+"schema":"signal-registry.v1",
+"signals":[
+{
+"topic":"Account/AccountFaceId",
+"description":"账号 / Account Face 编号",
+"domain":"Account",
+"propertyId":268435458
+},
+{
+"topic":"Account/AccountFaceManager",
+"description":"账号 / Account Face Manager",
+"domain":"Account",
+"propertyId":268435459
+},
+{
+"topic":"Account/AccountFaceManagerId",
+"description":"账号 / Account Face Manager 编号",
+"domain":"Account",
+"propertyId":268435460
+},
+{
+"topic":"Account/AccountId",
+"description":"账号 / Account 编号",
+"domain":"Account",
+"propertyId":268435457
+},
+{
+"topic":"Account/BluetoothUserId",
+"description":"账号 / Bluetooth User 编号",
+"domain":"Account",
+"propertyId":268435464
+},
+{
+"topic":"Account/FaceAuthen",
+"description":"账号 / Face Authen",
+"domain":"Account",
+"propertyId":268435461
+},
+{
+"topic":"Account/FaceAuthenNotice",
+"description":"账号 / Face Authen Notice",
+"domain":"Account",
+"propertyId":268435463
+},
+{
+"topic":"Account/FaceDataId",
+"description":"账号 / Face Data 编号",
+"domain":"Account",
+"propertyId":268435462
+},
+{
+"topic":"Account/ResetFactory",
+"description":"账号 / Reset Factory",
+"domain":"Account",
+"propertyId":150994960
+},
+{
+"topic":"ADAS/ACCEnable",
+"description":"辅助驾驶 / ACC 使能",
+"domain":"ADAS",
+"propertyId":218103833
+},
+{
+"topic":"ADAS/ACCMode",
+"description":"辅助驾驶 / ACC 模式",
+"domain":"ADAS",
+"propertyId":218103882
+},
+{
+"topic":"ADAS/ACCTimeGap",
+"description":"辅助驾驶 / ACC 时距",
+"domain":"ADAS",
+"propertyId":218103931
+},
+{
+"topic":"ADAS/ACCVehicleStartRemindSts",
+"description":"辅助驾驶 / ACC 起步提醒状态",
+"domain":"ADAS",
+"propertyId":218103890
+},
+{
+"topic":"ADAS/AdasAccDispSts",
+"description":"辅助驾驶 / ADAS ACC Disp Sts",
+"domain":"ADAS",
+"propertyId":218103905
+},
+{
+"topic":"ADAS/AdasAccTargetSpeed",
+"description":"辅助驾驶 / ADAS ACC Target Speed",
+"domain":"ADAS",
+"propertyId":218103913
+},
+{
+"topic":"ADAS/AdasAllowSpeedPercent",
+"description":"辅助驾驶 / ADAS Allow Speed Percent",
+"domain":"ADAS",
+"propertyId":218103916
+},
+{
+"topic":"ADAS/AdasElkDispSts",
+"description":"辅助驾驶 / ADAS Elk Disp Sts",
+"domain":"ADAS",
+"propertyId":218103912
+},
+{
+"topic":"ADAS/AdasEmergencySterringAssistConfig",
+"description":"辅助驾驶 / ADAS Emergency Sterring Assist Config",
+"domain":"ADAS",
+"propertyId":218103838
+},
+{
+"topic":"ADAS/AdasFcwReq",
+"description":"辅助驾驶 / ADAS FCW Req",
+"domain":"ADAS",
+"propertyId":218103904
+},
+{
+"topic":"ADAS/AdasForwardCrossingTrafficAlertingConfig",
+"description":"辅助驾驶 / ADAS Forward Crossing Traffic Alerting Config",
+"domain":"ADAS",
+"propertyId":218103836
+},
+{
+"topic":"ADAS/AdasFrontVehicleStartReminderConfid",
+"description":"辅助驾驶 / ADAS Front Vehicle Start Reminder Confid",
+"domain":"ADAS",
+"propertyId":218103837
+},
+{
+"topic":"ADAS/AdasFvsrWarn",
+"description":"辅助驾驶 / ADAS Fvsr Warn",
+"domain":"ADAS",
+"propertyId":218103898
+},
+{
+"topic":"ADAS/AdasIcaDispSts",
+"description":"辅助驾驶 / ADAS Ica Disp Sts",
+"domain":"ADAS",
+"propertyId":218103908
+},
+{
+"topic":"ADAS/AdasIsaConfig",
+"description":"辅助驾驶 / ADAS Isa Config",
+"domain":"ADAS",
+"propertyId":218103850
+},
+{
+"topic":"ADAS/AdasIsaConfirmConfig",
+"description":"辅助驾驶 / ADAS Isa Confirm Config",
+"domain":"ADAS",
+"propertyId":218103852
+},
+{
+"topic":"ADAS/AdasIsLcConfig",
+"description":"辅助驾驶 / ADAS Is Lc Config",
+"domain":"ADAS",
+"propertyId":218103851
+},
+{
+"topic":"ADAS/AdasLaneLineColorLeft",
+"description":"辅助驾驶 / ADAS Lane Line Color Left",
+"domain":"ADAS",
+"propertyId":218103899
+},
+{
+"topic":"ADAS/AdasLaneLineColorRight",
+"description":"辅助驾驶 / ADAS Lane Line Color Right",
+"domain":"ADAS",
+"propertyId":218103900
+},
+{
+"topic":"ADAS/AdasLccHandsOffWarning",
+"description":"辅助驾驶 / ADAS Lcc Hands Off Warning",
+"domain":"ADAS",
+"propertyId":218103895
+},
+{
+"topic":"ADAS/AdasLcDispSts",
+"description":"辅助驾驶 / ADAS Lc Disp Sts",
+"domain":"ADAS",
+"propertyId":218103894
+},
+{
+"topic":"ADAS/AdasLciNfor",
+"description":"辅助驾驶 / ADAS Lci Nfor",
+"domain":"ADAS",
+"propertyId":218103896
+},
+{
+"topic":"ADAS/AdasLcObstacle",
+"description":"辅助驾驶 / ADAS Lc Obstacle",
+"domain":"ADAS",
+"propertyId":218103897
+},
+{
+"topic":"ADAS/AdasLkahAndOffWarn",
+"description":"辅助驾驶 / ADAS Lkah And Off Warn",
+"domain":"ADAS",
+"propertyId":218103911
+},
+{
+"topic":"ADAS/AdasMonSensitivitySw",
+"description":"辅助驾驶 / ADAS Mon Sensitivity Sw",
+"domain":"ADAS",
+"propertyId":218103919
+},
+{
+"topic":"ADAS/AdasMonSw",
+"description":"辅助驾驶 / ADAS Mon Sw",
+"domain":"ADAS",
+"propertyId":218103918
+},
+{
+"topic":"ADAS/AdasNavigationOnDrivingAssistConfig",
+"description":"辅助驾驶 / ADAS Navigation On Driving Assist Config",
+"domain":"ADAS",
+"propertyId":218103842
+},
+{
+"topic":"ADAS/AdasNoaAlcConfirmConfig",
+"description":"辅助驾驶 / ADAS Noa Alc Confirm Config",
+"domain":"ADAS",
+"propertyId":218103844
+},
+{
+"topic":"ADAS/AdasNoaDispSts",
+"description":"辅助驾驶 / ADAS Noa Disp Sts",
+"domain":"ADAS",
+"propertyId":218103909
+},
+{
+"topic":"ADAS/AdasNoaLowSpdAlcConfig",
+"description":"辅助驾驶 / ADAS Noa Low Spd Alc Config",
+"domain":"ADAS",
+"propertyId":218103843
+},
+{
+"topic":"ADAS/AdasNoaOverTakingBackAlcConfig",
+"description":"辅助驾驶 / ADAS Noa Over Taking Back Alc Config",
+"domain":"ADAS",
+"propertyId":218103845
+},
+{
+"topic":"ADAS/AdasNoaWarningReq",
+"description":"辅助驾驶 / ADAS Noa Warning Req",
+"domain":"ADAS",
+"propertyId":218103910
+},
+{
+"topic":"ADAS/AdasOverspdAlert",
+"description":"辅助驾驶 / ADAS Overspd Alert",
+"domain":"ADAS",
+"propertyId":218103907
+},
+{
+"topic":"ADAS/AdasPebStarObj",
+"description":"辅助驾驶 / ADAS Peb Star Obj",
+"domain":"ADAS",
+"propertyId":218103903
+},
+{
+"topic":"ADAS/AdasSpdDisplayValue",
+"description":"辅助驾驶 / ADAS Spd Display Value",
+"domain":"ADAS",
+"propertyId":218103906
+},
+{
+"topic":"ADAS/AdasTrafficLaneChangingConfig",
+"description":"辅助驾驶 / ADAS Traffic Lane Changing Config",
+"domain":"ADAS",
+"propertyId":218103846
+},
+{
+"topic":"ADAS/ADSVoiceRequest",
+"description":"辅助驾驶 / ADSVoice Request",
+"domain":"ADAS",
+"propertyId":218103887
+},
+{
+"topic":"ADAS/ADSVoiceRequestPC",
+"description":"辅助驾驶 / 智驾语音请求",
+"domain":"ADAS",
+"propertyId":null
+},
+{
+"topic":"ADAS/AebDecActive",
+"description":"辅助驾驶 / AEB Dec Active",
+"domain":"ADAS",
+"propertyId":218103891
+},
+{
+"topic":"ADAS/AEBSwitch",
+"description":"辅助驾驶 / AEB 开关",
+"domain":"ADAS",
+"propertyId":218103814
+},
+{
+"topic":"ADAS/AEBSystem",
+"description":"辅助驾驶 / AEB 系统",
+"domain":"ADAS",
+"propertyId":null
+},
+{
+"topic":"ADAS/AssidDrvgStyle",
+"description":"辅助驾驶 / Assid Drvg Style",
+"domain":"ADAS",
+"propertyId":218103925
+},
+{
+"topic":"ADAS/AutoAdjustCruiseSpeed",
+"description":"辅助驾驶 / 自动调节巡航速度",
+"domain":"ADAS",
+"propertyId":218103826
+},
+{
+"topic":"ADAS/Beep3DVector",
+"description":"辅助驾驶 / 3D 提示音方向",
+"domain":"ADAS",
+"propertyId":null
+},
+{
+"topic":"ADAS/BsdConfig",
+"description":"辅助驾驶 / BSD Config",
+"domain":"ADAS",
+"propertyId":218103815
+},
+{
+"topic":"ADAS/DistanceWarning",
+"description":"辅助驾驶 / Distance Warning",
+"domain":"ADAS",
+"propertyId":218103932
+},
+{
+"topic":"ADAS/DoorOpenWarning",
+"description":"辅助驾驶 / 开门预警",
+"domain":"ADAS",
+"propertyId":218103835
+},
+{
+"topic":"ADAS/DoorOpenWarningVoice",
+"description":"辅助驾驶 / 开门预警提示音",
+"domain":"ADAS",
+"propertyId":218103856
+},
+{
+"topic":"ADAS/EmergencyLaneKeeping",
+"description":"辅助驾驶 / 紧急车道保持",
+"domain":"ADAS",
+"propertyId":218103847
+},
+{
+"topic":"ADAS/FCWDistance",
+"description":"辅助驾驶 / 前碰预警距离",
+"domain":"ADAS",
+"propertyId":218103820
+},
+{
+"topic":"ADAS/FCWSensitivity",
+"description":"辅助驾驶 / FCWSensitivity",
+"domain":"ADAS",
+"propertyId":218103870
+},
+{
+"topic":"ADAS/ForwardCollisionWarning",
+"description":"辅助驾驶 / Forward Collision Warning",
+"domain":"ADAS",
+"propertyId":218103813
+},
+{
+"topic":"ADAS/FrontTransverseBrake",
+"description":"辅助驾驶 / Front Transverse Brake",
+"domain":"ADAS",
+"propertyId":218103865
+},
+{
+"topic":"ADAS/FrontTransverseBrakeWarning",
+"description":"辅助驾驶 / Front Transverse Brake Warning",
+"domain":"ADAS",
+"propertyId":218103866
+},
+{
+"topic":"ADAS/IACCEnable",
+"description":"辅助驾驶 / IACC 使能",
+"domain":"ADAS",
+"propertyId":218103819
+},
+{
+"topic":"ADAS/IACCHWAMode",
+"description":"辅助驾驶 / IACC/HWA 模式",
+"domain":"ADAS",
+"propertyId":218103884
+},
+{
+"topic":"ADAS/IACCMode",
+"description":"辅助驾驶 / IACCMode",
+"domain":"ADAS",
+"propertyId":218103883
+},
+{
+"topic":"ADAS/IACCSystem",
+"description":"辅助驾驶 / IACC 系统",
+"domain":"ADAS",
+"propertyId":null
+},
+{
+"topic":"ADAS/IsaIdentifyLowerSpeed",
+"description":"辅助驾驶 / Isa Identify Lower Speed",
+"domain":"ADAS",
+"propertyId":218103926
+},
+{
+"topic":"ADAS/LaneAssistSystem",
+"description":"辅助驾驶 / 车道辅助系统",
+"domain":"ADAS",
+"propertyId":218103818
+},
+{
+"topic":"ADAS/LaneChangeAssistMode",
+"description":"辅助驾驶 / 变道辅助模式",
+"domain":"ADAS",
+"propertyId":218103834
+},
+{
+"topic":"ADAS/LaneChangeReq",
+"description":"辅助驾驶 / Lane Change Req",
+"domain":"ADAS",
+"propertyId":218103886
+},
+{
+"topic":"ADAS/LaneDepartueWarning",
+"description":"辅助驾驶 / 车道偏离预警",
+"domain":"ADAS",
+"propertyId":218103839
+},
+{
+"topic":"ADAS/LCASensitivity",
+"description":"辅助驾驶 / LCASensitivity",
+"domain":"ADAS",
+"propertyId":218103872
+},
+{
+"topic":"ADAS/LDWFuncWarnModSet",
+"description":"辅助驾驶 / LDWFunc Warn Mod Set",
+"domain":"ADAS",
+"propertyId":218103871
+},
+{
+"topic":"ADAS/LdwLkaLamp",
+"description":"辅助驾驶 / 车道偏离/车道保持指示灯",
+"domain":"ADAS",
+"propertyId":null
+},
+{
+"topic":"ADAS/LimitDriveInteract",
+"description":"辅助驾驶 / Limit Drive Interact",
+"domain":"ADAS",
+"propertyId":218103927
+},
+{
+"topic":"ADAS/LowSpeedAEBEnable",
+"description":"辅助驾驶 / Low Speed AEBEnable",
+"domain":"ADAS",
+"propertyId":218103867
+},
+{
+"topic":"ADAS/LowSpeedAEBNotice",
+"description":"辅助驾驶 / Low Speed AEBNotice",
+"domain":"ADAS",
+"propertyId":218103868
+},
+{
+"topic":"ADAS/MFSIntegratedCruiseAssist/Action",
+"description":"辅助驾驶 / MFSIntegrated Cruise Assist / Action",
+"domain":"ADAS",
+"propertyId":218103929
+},
+{
+"topic":"ADAS/NavCurrentRoadType",
+"description":"辅助驾驶 / Nav Current Road Type",
+"domain":"ADAS",
+"propertyId":218103914
+},
+{
+"topic":"ADAS/NavDrvAudioWarEnable",
+"description":"辅助驾驶 / 导航驾驶音警开关",
+"domain":"ADAS",
+"propertyId":218103859
+},
+{
+"topic":"ADAS/NavDrvDangerWarEnable",
+"description":"辅助驾驶 / Nav Drv Danger War Enable",
+"domain":"ADAS",
+"propertyId":218103860
+},
+{
+"topic":"ADAS/NavDrvHighWayAssistEnable",
+"description":"辅助驾驶 / Nav Drv High Way Assist Enable",
+"domain":"ADAS",
+"propertyId":218103863
+},
+{
+"topic":"ADAS/NavDrvInfoBroadcastEnable",
+"description":"辅助驾驶 / Nav Drv Info Broadcast Enable",
+"domain":"ADAS",
+"propertyId":218103862
+},
+{
+"topic":"ADAS/NavDrvLaneChangeEnable",
+"description":"辅助驾驶 / Nav Drv Lane Change Enable",
+"domain":"ADAS",
+"propertyId":218103858
+},
+{
+"topic":"ADAS/NavDrvSafeWarEnable",
+"description":"辅助驾驶 / Nav Drv Safe War Enable",
+"domain":"ADAS",
+"propertyId":218103861
+},
+{
+"topic":"ADAS/NavDrvSwitch",
+"description":"辅助驾驶 / Nav Drv Switch",
+"domain":"ADAS",
+"propertyId":218103857
+},
+{
+"topic":"ADAS/OverSpeedDeviation",
+"description":"辅助驾驶 / 超速偏差",
+"domain":"ADAS",
+"propertyId":218103853
+},
+{
+"topic":"ADAS/OverSpeedSoundWarning",
+"description":"辅助驾驶 / 超速声音提醒",
+"domain":"ADAS",
+"propertyId":218103811
+},
+{
+"topic":"ADAS/OverSpeedWarning",
+"description":"辅助驾驶 / Over Speed Warning",
+"domain":"ADAS",
+"propertyId":218103921
+},
+{
+"topic":"ADAS/OverSpeedWarningThreshold",
+"description":"辅助驾驶 / Over Speed Warning Threshold",
+"domain":"ADAS",
+"propertyId":218103922
+},
+{
+"topic":"ADAS/OverSpeedWarningThresholdOut",
+"description":"辅助驾驶 / Over Speed Warning Threshold Out",
+"domain":"ADAS",
+"propertyId":218103924
+},
+{
+"topic":"ADAS/RearCollisionWarning",
+"description":"辅助驾驶 / 后碰撞预警",
+"domain":"ADAS",
+"propertyId":218103848
+},
+{
+"topic":"ADAS/RearTransverseBrake",
+"description":"辅助驾驶 / 后向横穿制动",
+"domain":"ADAS",
+"propertyId":218103869
+},
+{
+"topic":"ADAS/RearTransverseBrakeWarning",
+"description":"辅助驾驶 / 后向横穿制动预警",
+"domain":"ADAS",
+"propertyId":218103816
+},
+{
+"topic":"ADAS/SEAAlert",
+"description":"辅助驾驶 / 开门预警",
+"domain":"ADAS",
+"propertyId":218103889
+},
+{
+"topic":"ADAS/SEAAlert/Left",
+"description":"辅助驾驶 / 开门预警 / 左侧",
+"domain":"ADAS",
+"propertyId":218103933
+},
+{
+"topic":"ADAS/SEAAlert/Right",
+"description":"辅助驾驶 / 开门预警 / 右侧",
+"domain":"ADAS",
+"propertyId":218103934
+},
+{
+"topic":"ADAS/SpeedLimitAssistant",
+"description":"辅助驾驶 / Speed Limit Assistant",
+"domain":"ADAS",
+"propertyId":218103923
+},
+{
+"topic":"ADAS/TakeoverReqAtIPFail",
+"description":"辅助驾驶 / Takeover Req At IPFail",
+"domain":"ADAS",
+"propertyId":218103888
+},
+{
+"topic":"ADAS/TJAIntegratedCruiseAssist/Mode",
+"description":"辅助驾驶 / 集成巡航辅助 / 模式",
+"domain":"ADAS",
+"propertyId":218103928
+},
+{
+"topic":"ADAS/TJAIntegratedCruiseAssist/Switch",
+"description":"辅助驾驶 / 集成巡航辅助 / 开关",
+"domain":"ADAS",
+"propertyId":218103930
+},
+{
+"topic":"ADAS/TrafficJamAssistEnable",
+"description":"辅助驾驶 / Traffic Jam Assist Enable",
+"domain":"ADAS",
+"propertyId":218103864
+},
+{
+"topic":"ADAS/TrafficLightAssist",
+"description":"辅助驾驶 / 红绿灯辅助",
+"domain":"ADAS",
+"propertyId":218103855
+},
+{
+"topic":"ADAS/TSRSwitch",
+"description":"辅助驾驶 / 交通标志识别开关",
+"domain":"ADAS",
+"propertyId":218103810
+},
+{
+"topic":"ADAS/VoiceCruiseSpeedSet",
+"description":"辅助驾驶 / Voice Cruise Speed Set",
+"domain":"ADAS",
+"propertyId":218103885
+},
+{
+"topic":"ADC_244/ACC_AWBActive",
+"description":"智驾报文 ADC_244 / ACC AWB 激活状态",
+"domain":"ADC_244",
+"propertyId":null
+},
+{
+"topic":"ADC_244/ACC_FCWLatentWarning",
+"description":"智驾报文 ADC_244 / ACC 前碰潜在预警",
+"domain":"ADC_244",
+"propertyId":null
+},
+{
+"topic":"ADC_244/ACC_FCWPreWarning",
+"description":"智驾报文 ADC_244 / ACC 前碰预警",
+"domain":"ADC_244",
+"propertyId":null
+},
+{
+"topic":"ADC_31A/ACC_Voiceinfo",
+"description":"ADC 报文 31A / ACC Voiceinfo",
+"domain":"ADC_31A",
+"propertyId":null
+},
+{
+"topic":"Ais/android-cmd",
+"description":"智能系统 / android cmd",
+"domain":"Ais",
+"propertyId":838860807
+},
+{
+"topic":"Ais/AndroidCmd/AvmCloseMethod",
+"description":"智能系统 / Android 命令 / AVM Close Method",
+"domain":"Ais",
+"propertyId":838860811
+},
+{
+"topic":"Ais/androidCmd/executeStatus",
+"description":"智能系统 / android Cmd / execute Status",
+"domain":"Ais",
+"propertyId":838860809
+},
+{
+"topic":"Ais/AndroidCmd/PopupStatus",
+"description":"智能系统 / Android 命令 / Popup Status",
+"domain":"Ais",
+"propertyId":838860810
+},
+{
+"topic":"AMP/A2BStatus",
+"description":"功放 / A2B 状态",
+"domain":"AMP",
+"propertyId":721420295
+},
+{
+"topic":"AMP/MuteStatus",
+"description":"功放 / Mute Status",
+"domain":"AMP",
+"propertyId":117440563
+},
+{
+"topic":"Avm/Slope_Trigger",
+"description":"AVM / Slope Trigger",
+"domain":"Avm",
+"propertyId":null
+},
+{
+"topic":"AC/ACMode",
+"description":"空调 / AC 模式",
+"domain":"AC",
+"propertyId":33554438
+},
+{
+"topic":"AC/ACMode/Front",
+"description":"空调 / AC 模式 / 前排",
+"domain":"AC",
+"propertyId":33554549
+},
+{
+"topic":"AC/ACMode/Rear",
+"description":"空调 / AC 模式 / 后排",
+"domain":"AC",
+"propertyId":33554550
+},
+{
+"topic":"AC/AirClean",
+"description":"空调 / 空气净化",
+"domain":"AC",
+"propertyId":33554461
+},
+{
+"topic":"AC/AutoDefOnOffSts",
+"description":"空调 / 自动除雾开关状态",
+"domain":"AC",
+"propertyId":33554441
+},
+{
+"topic":"AC/AutoDefrostDefog",
+"description":"空调 / 自动除霜除雾",
+"domain":"AC",
+"propertyId":33554512
+},
+{
+"topic":"AC/AutoDefrostDefogTip",
+"description":"空调 / 自动除霜除雾提示",
+"domain":"AC",
+"propertyId":33554537
+},
+{
+"topic":"AC/AutoMode",
+"description":"空调 / 自动模式",
+"domain":"AC",
+"propertyId":33554435
+},
+{
+"topic":"AC/AutoMode/Front",
+"description":"空调 / 自动模式 / 前排",
+"domain":"AC",
+"propertyId":33554540
+},
+{
+"topic":"AC/AutoMode/FrontLeft",
+"description":"空调 / 自动模式 / 前左",
+"domain":"AC",
+"propertyId":33554542
+},
+{
+"topic":"AC/AutoMode/FrontRight",
+"description":"空调 / 自动模式 / 前右",
+"domain":"AC",
+"propertyId":33554543
+},
+{
+"topic":"AC/AutoMode/Rear",
+"description":"空调 / 自动模式 / 后排",
+"domain":"AC",
+"propertyId":33554541
+},
+{
+"topic":"AC/AutoMode/RearLeft",
+"description":"空调 / 自动模式 / 后左",
+"domain":"AC",
+"propertyId":33554544
+},
+{
+"topic":"AC/AutoMode/RearRight",
+"description":"空调 / 自动模式 / 后右",
+"domain":"AC",
+"propertyId":33554545
+},
+{
+"topic":"AC/AutoNegAniOnOffSts",
+"description":"空调 / 自动负离子动画开关状态",
+"domain":"AC",
+"propertyId":33554519
+},
+{
+"topic":"AC/AutoWindDrying",
+"description":"空调 / 自动风干",
+"domain":"AC",
+"propertyId":33554510
+},
+{
+"topic":"AC/ComfortConfig",
+"description":"空调 / 舒适配置",
+"domain":"AC",
+"propertyId":33554471
+},
+{
+"topic":"AC/CoolantFillingSts",
+"description":"空调 / 冷却液补液状态",
+"domain":"AC",
+"propertyId":33554522
+},
+{
+"topic":"AC/CycleMode",
+"description":"空调 / 循环模式",
+"domain":"AC",
+"propertyId":33554451
+},
+{
+"topic":"AC/Display",
+"description":"空调 / 显示",
+"domain":"AC",
+"propertyId":33554536
+},
+{
+"topic":"AC/ElectricAirOutletDirection",
+"description":"空调 / 电动风口方向",
+"domain":"AC",
+"propertyId":33554514
+},
+{
+"topic":"AC/ElectricAirOutletDirection/FrontLeft",
+"description":"空调 / 电动风口方向 / 前左",
+"domain":"AC",
+"propertyId":33554603
+},
+{
+"topic":"AC/ElectricAirOutletDirection/FrontLeftMiddle",
+"description":"空调 / 电动风口方向 / 前左中",
+"domain":"AC",
+"propertyId":33554604
+},
+{
+"topic":"AC/ElectricAirOutletDirection/FrontRight",
+"description":"空调 / 电动风口方向 / 前右",
+"domain":"AC",
+"propertyId":33554605
+},
+{
+"topic":"AC/ElectricAirOutletDirection/FrontRightMiddle",
+"description":"空调 / 电动风口方向 / 前右中",
+"domain":"AC",
+"propertyId":33554606
+},
+{
+"topic":"AC/ElectricAirOutletDirection/RearLeft",
+"description":"空调 / 电动风口方向 / 后左",
+"domain":"AC",
+"propertyId":33554607
+},
+{
+"topic":"AC/ElectricAirOutletDirection/RearRight",
+"description":"空调 / 电动风口方向 / 后右",
+"domain":"AC",
+"propertyId":33554608
+},
+{
+"topic":"AC/ElectricAirOutletHorizontal",
+"description":"空调 / 电动风口水平角度",
+"domain":"AC",
+"propertyId":33554501
+},
+{
+"topic":"AC/ElectricAirOutletHorizontal/FrontLeft",
+"description":"空调 / 电动风口水平角度 / 前左",
+"domain":"AC",
+"propertyId":33554595
+},
+{
+"topic":"AC/ElectricAirOutletHorizontal/FrontLeftMiddle",
+"description":"空调 / 电动风口水平角度 / 前左中",
+"domain":"AC",
+"propertyId":33554596
+},
+{
+"topic":"AC/ElectricAirOutletHorizontal/FrontRight",
+"description":"空调 / 电动风口水平角度 / 前右",
+"domain":"AC",
+"propertyId":33554597
+},
+{
+"topic":"AC/ElectricAirOutletHorizontal/FrontRightMiddle",
+"description":"空调 / 电动风口水平角度 / 前右中",
+"domain":"AC",
+"propertyId":33554598
+},
+{
+"topic":"AC/ElectricAirOutletSwitch",
+"description":"空调 / 电动风口开关",
+"domain":"AC",
+"propertyId":33554500
+},
+{
+"topic":"AC/ElectricAirOutletSwitch/FrontLeft",
+"description":"空调 / 电动风口开关 / 前左",
+"domain":"AC",
+"propertyId":33554591
+},
+{
+"topic":"AC/ElectricAirOutletSwitch/FrontLeftMiddle",
+"description":"空调 / 电动风口开关 / 前左中",
+"domain":"AC",
+"propertyId":33554592
+},
+{
+"topic":"AC/ElectricAirOutletSwitch/FrontRight",
+"description":"空调 / 电动风口开关 / 前右",
+"domain":"AC",
+"propertyId":33554593
+},
+{
+"topic":"AC/ElectricAirOutletSwitch/FrontRightMiddle",
+"description":"空调 / 电动风口开关 / 前右中",
+"domain":"AC",
+"propertyId":33554594
+},
+{
+"topic":"AC/ElectricAirOutletVertical",
+"description":"空调 / 电动风口垂直角度",
+"domain":"AC",
+"propertyId":33554502
+},
+{
+"topic":"AC/ElectricAirOutletVertical/FrontLeft",
+"description":"空调 / 电动风口垂直角度 / 前左",
+"domain":"AC",
+"propertyId":33554599
+},
+{
+"topic":"AC/ElectricAirOutletVertical/FrontLeftMiddle",
+"description":"空调 / 电动风口垂直角度 / 前左中",
+"domain":"AC",
+"propertyId":33554600
+},
+{
+"topic":"AC/ElectricAirOutletVertical/FrontRight",
+"description":"空调 / 电动风口垂直角度 / 前右",
+"domain":"AC",
+"propertyId":33554601
+},
+{
+"topic":"AC/ElectricAirOutletVertical/FrontRightMiddle",
+"description":"空调 / 电动风口垂直角度 / 前右中",
+"domain":"AC",
+"propertyId":33554602
+},
+{
+"topic":"AC/ElectricTemperature",
+"description":"空调 / Electric Temperature",
+"domain":"AC",
+"propertyId":33554535
+},
+{
+"topic":"AC/FastHeat",
+"description":"空调 / Fast Heat",
+"domain":"AC",
+"propertyId":33554521
+},
+{
+"topic":"AC/Fragrance/CeconsistenceLevel",
+"description":"空调 / 香氛 / Ceconsistence Level",
+"domain":"AC",
+"propertyId":50331715
+},
+{
+"topic":"AC/Fragrance/Displaysts",
+"description":"空调 / 香氛 / Displaysts",
+"domain":"AC",
+"propertyId":50331713
+},
+{
+"topic":"AC/Fragrance/FragrancePosition",
+"description":"空调 / 香氛 / Fragrance Position",
+"domain":"AC",
+"propertyId":50331717
+},
+{
+"topic":"AC/Fragrance/FragranceSW",
+"description":"空调 / 香氛 / Fragrance SW",
+"domain":"AC",
+"propertyId":50331718
+},
+{
+"topic":"AC/Fragrance/Pos1TypesSts",
+"description":"空调 / 香氛 / Pos 1 Types Sts",
+"domain":"AC",
+"propertyId":50331709
+},
+{
+"topic":"AC/Fragrance/Pos2TypesSts",
+"description":"空调 / 香氛 / Pos 2 Types Sts",
+"domain":"AC",
+"propertyId":50331710
+},
+{
+"topic":"AC/Fragrance/Pos3TypesSts",
+"description":"空调 / 香氛 / Pos 3 Types Sts",
+"domain":"AC",
+"propertyId":50331711
+},
+{
+"topic":"AC/Fragrance/ShortageWarning",
+"description":"空调 / 香氛 / Shortage Warning",
+"domain":"AC",
+"propertyId":50331708
+},
+{
+"topic":"AC/Fragrance/WorkStatus1",
+"description":"空调 / 香氛 / Work Status 1",
+"domain":"AC",
+"propertyId":50331736
+},
+{
+"topic":"AC/Fragrance/WorkStatus2",
+"description":"空调 / 香氛 / Work Status 2",
+"domain":"AC",
+"propertyId":50331737
+},
+{
+"topic":"AC/Fragrance/WorkStatus3",
+"description":"空调 / 香氛 / Work Status 3",
+"domain":"AC",
+"propertyId":50331738
+},
+{
+"topic":"AC/FrontDefrost",
+"description":"空调 / Front Defrost",
+"domain":"AC",
+"propertyId":33554486
+},
+{
+"topic":"AC/HeatingColdMode",
+"description":"空调 / Heating Cold Mode",
+"domain":"AC",
+"propertyId":33554494
+},
+{
+"topic":"AC/MaxAC",
+"description":"空调 / Max AC",
+"domain":"AC",
+"propertyId":33554439
+},
+{
+"topic":"AC/Plasma",
+"description":"空调 / Plasma",
+"domain":"AC",
+"propertyId":33554488
+},
+{
+"topic":"AC/RearDefrost",
+"description":"空调 / Rear Defrost",
+"domain":"AC",
+"propertyId":33554459
+},
+{
+"topic":"AC/RearLock",
+"description":"空调 / Rear Lock",
+"domain":"AC",
+"propertyId":33554513
+},
+{
+"topic":"AC/RearViewMirrorHeating",
+"description":"空调 / 后除雾",
+"domain":"AC",
+"propertyId":33554460
+},
+{
+"topic":"AC/RearViewMirrorHeating/Left",
+"description":"空调 / 后除雾 / 左侧",
+"domain":"AC",
+"propertyId":33554578
+},
+{
+"topic":"AC/RearViewMirrorHeating/Right",
+"description":"空调 / 后除雾 / 右侧",
+"domain":"AC",
+"propertyId":33554579
+},
+{
+"topic":"AC/RemoteAcControl",
+"description":"空调 / Remote Ac Control",
+"domain":"AC",
+"propertyId":33554517
+},
+{
+"topic":"AC/RemoteFrontDefrost",
+"description":"空调 / Remote Front Defrost",
+"domain":"AC",
+"propertyId":33554518
+},
+{
+"topic":"AC/SeatHeating",
+"description":"空调 / 座椅加热",
+"domain":"AC",
+"propertyId":33554453
+},
+{
+"topic":"AC/SeatHeating/FrontLeft",
+"description":"空调 / 座椅加热 / 前左",
+"domain":"AC",
+"propertyId":33554568
+},
+{
+"topic":"AC/SeatHeating/FrontRight",
+"description":"空调 / 座椅加热 / 前右",
+"domain":"AC",
+"propertyId":33554569
+},
+{
+"topic":"AC/SeatHeating/RearLeft",
+"description":"空调 / 座椅加热 / 后左",
+"domain":"AC",
+"propertyId":33554570
+},
+{
+"topic":"AC/SeatHeating/RearMiddle",
+"description":"空调 / 座椅加热 / 后中",
+"domain":"AC",
+"propertyId":33554571
+},
+{
+"topic":"AC/SeatHeating/RearRight",
+"description":"空调 / 座椅加热 / 后右",
+"domain":"AC",
+"propertyId":33554572
+},
+{
+"topic":"AC/SeatVentilation",
+"description":"空调 / 座椅通风",
+"domain":"AC",
+"propertyId":33554454
+},
+{
+"topic":"AC/SeatVentilation/FrontLeft",
+"description":"空调 / 座椅通风 / 前左",
+"domain":"AC",
+"propertyId":33554573
+},
+{
+"topic":"AC/SeatVentilation/FrontRight",
+"description":"空调 / 座椅通风 / 前右",
+"domain":"AC",
+"propertyId":33554574
+},
+{
+"topic":"AC/SeatVentilation/RearLeft",
+"description":"空调 / 座椅通风 / 后左",
+"domain":"AC",
+"propertyId":33554575
+},
+{
+"topic":"AC/SeatVentilation/RearMiddle",
+"description":"空调 / 座椅通风 / 后中",
+"domain":"AC",
+"propertyId":33554576
+},
+{
+"topic":"AC/SeatVentilation/RearRight",
+"description":"空调 / 座椅通风 / 后右",
+"domain":"AC",
+"propertyId":33554577
+},
+{
+"topic":"AC/Setting/ACModeCustom",
+"description":"空调 / 设置 / ACMode Custom",
+"domain":"AC",
+"propertyId":33554530
+},
+{
+"topic":"AC/Setting/AirCleanAutoRun",
+"description":"空调 / 设置 / Air Clean Auto Run",
+"domain":"AC",
+"propertyId":33554531
+},
+{
+"topic":"AC/Setting/CabinAutoClean",
+"description":"空调 / 设置 / Cabin Auto Clean",
+"domain":"AC",
+"propertyId":33554529
+},
+{
+"topic":"AC/Setting/CabinAutomaticVentilation",
+"description":"空调 / 设置 / Cabin Automatic Ventilation",
+"domain":"AC",
+"propertyId":33554528
+},
+{
+"topic":"AC/Setting/FragranceRefreshFunction",
+"description":"空调 / 设置 / Fragrance Refresh Function",
+"domain":"AC",
+"propertyId":33554533
+},
+{
+"topic":"AC/Setting/FragranceWelcomeFunction",
+"description":"空调 / 设置 / Fragrance Welcome Function",
+"domain":"AC",
+"propertyId":33554532
+},
+{
+"topic":"AC/Status",
+"description":"空调 / 状态",
+"domain":"AC",
+"propertyId":33554433
+},
+{
+"topic":"AC/Status/Front",
+"description":"空调 / 状态 / 前排",
+"domain":"AC",
+"propertyId":33554538
+},
+{
+"topic":"AC/Status/Rear",
+"description":"空调 / 状态 / 后排",
+"domain":"AC",
+"propertyId":33554539
+},
+{
+"topic":"AC/SteeringWheelHeating",
+"description":"空调 / Steering Wheel Heating",
+"domain":"AC",
+"propertyId":50331649
+},
+{
+"topic":"AC/SyncMode",
+"description":"空调 / 同步模式",
+"domain":"AC",
+"propertyId":33554436
+},
+{
+"topic":"AC/SyncMode/All",
+"description":"空调 / 同步模式 / 全部",
+"domain":"AC",
+"propertyId":33554548
+},
+{
+"topic":"AC/SyncMode/Front",
+"description":"空调 / 同步模式 / 前排",
+"domain":"AC",
+"propertyId":33554546
+},
+{
+"topic":"AC/SyncMode/Rear",
+"description":"空调 / 同步模式 / 后排",
+"domain":"AC",
+"propertyId":33554547
+},
+{
+"topic":"AC/SystemError",
+"description":"空调 / System Error",
+"domain":"AC",
+"propertyId":33554520
+},
+{
+"topic":"AC/Temperature",
+"description":"空调 / 温度",
+"domain":"AC",
+"propertyId":33554442
+},
+{
+"topic":"AC/Temperature/Front",
+"description":"空调 / 温度 / 前排",
+"domain":"AC",
+"propertyId":null
+},
+{
+"topic":"AC/Temperature/FrontLeft",
+"description":"空调 / 温度 / 前左",
+"domain":"AC",
+"propertyId":33554551
+},
+{
+"topic":"AC/Temperature/FrontRight",
+"description":"空调 / 温度 / 前右",
+"domain":"AC",
+"propertyId":33554552
+},
+{
+"topic":"AC/Temperature/Rear",
+"description":"空调 / 温度 / 后排",
+"domain":"AC",
+"propertyId":33554555
+},
+{
+"topic":"AC/Temperature/RearLeft",
+"description":"空调 / 温度 / 后左",
+"domain":"AC",
+"propertyId":33554553
+},
+{
+"topic":"AC/Temperature/RearRight",
+"description":"空调 / 温度 / 后右",
+"domain":"AC",
+"propertyId":33554554
+},
+{
+"topic":"AC/TemperatureUnit",
+"description":"空调 / 温度单位",
+"domain":"AC",
+"propertyId":33554495
+},
+{
+"topic":"AC/TemperatureUnit/FrontLeft",
+"description":"空调 / 温度单位 / 前左",
+"domain":"AC",
+"propertyId":33554586
+},
+{
+"topic":"AC/TemperatureUnit/FrontRight",
+"description":"空调 / 温度单位 / 前右",
+"domain":"AC",
+"propertyId":33554587
+},
+{
+"topic":"AC/TemperatureUnit/Rear",
+"description":"空调 / 温度单位 / 后排",
+"domain":"AC",
+"propertyId":33554590
+},
+{
+"topic":"AC/TemperatureUnit/RearLeft",
+"description":"空调 / 温度单位 / 后左",
+"domain":"AC",
+"propertyId":33554588
+},
+{
+"topic":"AC/TemperatureUnit/RearRight",
+"description":"空调 / 温度单位 / 后右",
+"domain":"AC",
+"propertyId":33554589
+},
+{
+"topic":"AC/VentilationTimer",
+"description":"空调 / Ventilation Timer",
+"domain":"AC",
+"propertyId":33554511
+},
+{
+"topic":"AC/WindLevel",
+"description":"空调 / 风量",
+"domain":"AC",
+"propertyId":33554448
+},
+{
+"topic":"AC/WindLevel/Front",
+"description":"空调 / 风量 / 前排",
+"domain":"AC",
+"propertyId":33554558
+},
+{
+"topic":"AC/WindLevel/FrontLeft",
+"description":"空调 / 风量 / 前左",
+"domain":"AC",
+"propertyId":33554556
+},
+{
+"topic":"AC/WindLevel/FrontRight",
+"description":"空调 / 风量 / 前右",
+"domain":"AC",
+"propertyId":33554557
+},
+{
+"topic":"AC/WindLevel/Rear",
+"description":"空调 / 风量 / 后排",
+"domain":"AC",
+"propertyId":33554559
+},
+{
+"topic":"AC/WindLevel/RearLeft",
+"description":"空调 / 风量 / 后左",
+"domain":"AC",
+"propertyId":33554560
+},
+{
+"topic":"AC/WindLevel/RearRight",
+"description":"空调 / 风量 / 后右",
+"domain":"AC",
+"propertyId":33554561
+},
+{
+"topic":"AC/WindMode",
+"description":"空调 / 送风模式",
+"domain":"AC",
+"propertyId":33554449
+},
+{
+"topic":"AC/WindMode/Front",
+"description":"空调 / 送风模式 / 前排",
+"domain":"AC",
+"propertyId":33554564
+},
+{
+"topic":"AC/WindMode/FrontLeft",
+"description":"空调 / 送风模式 / 前左",
+"domain":"AC",
+"propertyId":33554562
+},
+{
+"topic":"AC/WindMode/FrontRight",
+"description":"空调 / 送风模式 / 前右",
+"domain":"AC",
+"propertyId":33554563
+},
+{
+"topic":"AC/WindMode/Rear",
+"description":"空调 / 送风模式 / 后排",
+"domain":"AC",
+"propertyId":33554565
+},
+{
+"topic":"AC/WindMode/RearLeft",
+"description":"空调 / 送风模式 / 后左",
+"domain":"AC",
+"propertyId":33554566
+},
+{
+"topic":"AC/WindMode/RearRight",
+"description":"空调 / 送风模式 / 后右",
+"domain":"AC",
+"propertyId":33554567
+},
+{
+"topic":"AC/WindSweepMode",
+"description":"空调 / 扫风模式",
+"domain":"AC",
+"propertyId":33554463
+},
+{
+"topic":"AC/WindSweepMode/Front",
+"description":"空调 / 扫风模式 / 前排",
+"domain":"AC",
+"propertyId":33554582
+},
+{
+"topic":"AC/WindSweepMode/FrontLeft",
+"description":"空调 / 扫风模式 / 前左",
+"domain":"AC",
+"propertyId":33554580
+},
+{
+"topic":"AC/WindSweepMode/FrontRight",
+"description":"空调 / 扫风模式 / 前右",
+"domain":"AC",
+"propertyId":33554581
+},
+{
+"topic":"AC/WindSweepMode/Rear",
+"description":"空调 / 扫风模式 / 后排",
+"domain":"AC",
+"propertyId":33554583
+},
+{
+"topic":"AC/WindSweepMode/RearLeft",
+"description":"空调 / 扫风模式 / 后左",
+"domain":"AC",
+"propertyId":33554584
+},
+{
+"topic":"AC/WindSweepMode/RearRight",
+"description":"空调 / 扫风模式 / 后右",
+"domain":"AC",
+"propertyId":33554585
+},
+{
+"topic":"ADC_307/ACC_LLaneDistanceFus",
+"description":"智驾报文 ADC_307 / ACC LLane Distance Fus",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_LLLaneDis",
+"description":"智驾报文 ADC_307 / ACC LLLane Dis",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_RRLaneDis",
+"description":"智驾报文 ADC_307 / ACC RRLane Dis",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6Detection",
+"description":"智驾报文 ADC_307 / ACC Target 6 Detection",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6Direction",
+"description":"智驾报文 ADC_307 / ACC Target 6 Direction",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6HeadingAngle",
+"description":"智驾报文 ADC_307 / ACC Target 6 Heading Angle",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6ID",
+"description":"智驾报文 ADC_307 / ACC Target 6 编号",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6LatRange",
+"description":"智驾报文 ADC_307 / ACC Target 6 横向 Range",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6LngRange",
+"description":"智驾报文 ADC_307 / ACC Target 6 纵向 Range",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6Type",
+"description":"智驾报文 ADC_307 / ACC Target 6 Type",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target6ZoneID",
+"description":"智驾报文 ADC_307 / ACC Target 6 Zone 编号",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7Detection",
+"description":"智驾报文 ADC_307 / ACC Target 7 Detection",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7Direction",
+"description":"智驾报文 ADC_307 / ACC Target 7 Direction",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7HeadingAngle",
+"description":"智驾报文 ADC_307 / ACC Target 7 Heading Angle",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7ID",
+"description":"智驾报文 ADC_307 / ACC Target 7 编号",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7LatRange",
+"description":"智驾报文 ADC_307 / ACC Target 7 横向 Range",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7LngRange",
+"description":"智驾报文 ADC_307 / ACC Target 7 纵向 Range",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ACC_Target7ZoneID",
+"description":"智驾报文 ADC_307 / ACC Target 7 Zone 编号",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_307/ADS_SmartDrivingStyle",
+"description":"智驾报文 ADC_307 / ADS Smart Driving Style",
+"domain":"ADC_307",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_LaneEquationC1",
+"description":"智驾报文 ADC_382 / ACC Lane Equation C 1",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_LaneEquationC2",
+"description":"智驾报文 ADC_382 / ACC Lane Equation C 2",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1Detection",
+"description":"智驾报文 ADC_382 / ACC Target 1 Detection",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1Direction",
+"description":"智驾报文 ADC_382 / ACC Target 1 Direction",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1HeadingAngle",
+"description":"智驾报文 ADC_382 / ACC Target 1 Heading Angle",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1ID",
+"description":"智驾报文 ADC_382 / ACC Target 1 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1LatRange",
+"description":"智驾报文 ADC_382 / ACC Target 1 横向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1LngRange",
+"description":"智驾报文 ADC_382 / ACC Target 1 纵向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1Type",
+"description":"智驾报文 ADC_382 / ACC Target 1 Type",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target1ZoneID",
+"description":"智驾报文 ADC_382 / ACC Target 1 Zone 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2Detection",
+"description":"智驾报文 ADC_382 / ACC Target 2 Detection",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2Direction",
+"description":"智驾报文 ADC_382 / ACC Target 2 Direction",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2HeadingAngle",
+"description":"智驾报文 ADC_382 / ACC Target 2 Heading Angle",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2ID",
+"description":"智驾报文 ADC_382 / ACC Target 2 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2LatRange",
+"description":"智驾报文 ADC_382 / ACC Target 2 横向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2LngRange",
+"description":"智驾报文 ADC_382 / ACC Target 2 纵向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2Type",
+"description":"智驾报文 ADC_382 / ACC Target 2 Type",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target2ZoneID",
+"description":"智驾报文 ADC_382 / ACC Target 2 Zone 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3Detection",
+"description":"智驾报文 ADC_382 / ACC Target 3 Detection",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3Direction",
+"description":"智驾报文 ADC_382 / ACC Target 3 Direction",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3HeadingAngle",
+"description":"智驾报文 ADC_382 / ACC Target 3 Heading Angle",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3ID",
+"description":"智驾报文 ADC_382 / ACC Target 3 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3LatRange",
+"description":"智驾报文 ADC_382 / ACC Target 3 横向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3LngRange",
+"description":"智驾报文 ADC_382 / ACC Target 3 纵向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3Type",
+"description":"智驾报文 ADC_382 / ACC Target 3 Type",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target3ZoneID",
+"description":"智驾报文 ADC_382 / ACC Target 3 Zone 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4Detection",
+"description":"智驾报文 ADC_382 / ACC Target 4 Detection",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4Direction",
+"description":"智驾报文 ADC_382 / ACC Target 4 Direction",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4HeadingAngle",
+"description":"智驾报文 ADC_382 / ACC Target 4 Heading Angle",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4ID",
+"description":"智驾报文 ADC_382 / ACC Target 4 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4LatRange",
+"description":"智驾报文 ADC_382 / ACC Target 4 横向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4LngRange",
+"description":"智驾报文 ADC_382 / ACC Target 4 纵向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target4ZoneID",
+"description":"智驾报文 ADC_382 / ACC Target 4 Zone 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5Detection",
+"description":"智驾报文 ADC_382 / ACC Target 5 Detection",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5Direction",
+"description":"智驾报文 ADC_382 / ACC Target 5 Direction",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5HeadingAngle",
+"description":"智驾报文 ADC_382 / ACC Target 5 Heading Angle",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5ID",
+"description":"智驾报文 ADC_382 / ACC Target 5 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5LatRange",
+"description":"智驾报文 ADC_382 / ACC Target 5 横向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5LngRange",
+"description":"智驾报文 ADC_382 / ACC Target 5 纵向 Range",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5Type",
+"description":"智驾报文 ADC_382 / ACC Target 5 Type",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"ADC_382/ACC_Target5ZoneID",
+"description":"智驾报文 ADC_382 / ACC Target 5 Zone 编号",
+"domain":"ADC_382",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_Channel0sourceSetStatus",
+"description":"功放报文 AMP_53B / AMP Channel 0 source Set Status",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_Channel1sourceSetStatus",
+"description":"功放报文 AMP_53B / AMP Channel 1 source Set Status",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_Channel2sourceSetStatus",
+"description":"功放报文 AMP_53B / AMP Channel 2 source Set Status",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_Channel3sourceSetStatus",
+"description":"功放报文 AMP_53B / AMP Channel 3 source Set Status",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_Channel4sourceSetStatus",
+"description":"功放报文 AMP_53B / AMP Channel 4 source Set Status",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_Channel5sourceSetStatus",
+"description":"功放报文 AMP_53B / AMP Channel 5 source Set Status",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"AMP_53B/AMP_MediaSoundSourceSetsataus",
+"description":"功放报文 AMP_53B / AMP Media Sound Source Setsataus",
+"domain":"AMP_53B",
+"propertyId":null
+},
+{
+"topic":"APA/AndroidParkingState",
+"description":"自动泊车 / Android Parking State",
+"domain":"APA",
+"propertyId":234881233
+},
+{
+"topic":"APA/APAAvmCarColor",
+"description":"自动泊车 / APAAvm Car Color",
+"domain":"APA",
+"propertyId":234881071
+},
+{
+"topic":"APA/APAAvmLicense",
+"description":"自动泊车 / APAAvm License",
+"domain":"APA",
+"propertyId":234881077
+},
+{
+"topic":"APA/APAAvmTransparentSw",
+"description":"自动泊车 / APAAvm Transparent Sw",
+"domain":"APA",
+"propertyId":234881076
+},
+{
+"topic":"APA/APAAvmTrigbyTurnningSts",
+"description":"自动泊车 / APAAvm Trigby Turnning Sts",
+"domain":"APA",
+"propertyId":234881072
+},
+{
+"topic":"APA/APAButtonPress",
+"description":"自动泊车 / APAButton Press",
+"domain":"APA",
+"propertyId":234881026
+},
+{
+"topic":"APA/APACardPlayRequest",
+"description":"自动泊车 / APACard Play Request",
+"domain":"APA",
+"propertyId":234881223
+},
+{
+"topic":"APA/APAConditionNotice",
+"description":"自动泊车 / APACondition Notice",
+"domain":"APA",
+"propertyId":234881224
+},
+{
+"topic":"APA/APAEnable",
+"description":"自动泊车 / APAEnable",
+"domain":"APA",
+"propertyId":234881117
+},
+{
+"topic":"APA/APAEnableStatus",
+"description":"自动泊车 / APAEnable Status",
+"domain":"APA",
+"propertyId":234881118
+},
+{
+"topic":"APA/APAEnableVoice",
+"description":"自动泊车 / APAEnable Voice",
+"domain":"APA",
+"propertyId":234881078
+},
+{
+"topic":"APA/APAFailure",
+"description":"自动泊车 / APAFailure",
+"domain":"APA",
+"propertyId":234881120
+},
+{
+"topic":"APA/APAHppSopSts",
+"description":"自动泊车 / APAHpp Sop Sts",
+"domain":"APA",
+"propertyId":234881203
+},
+{
+"topic":"APA/ApaMebHandOverReq",
+"description":"自动泊车 / APA Meb Hand Over Req",
+"domain":"APA",
+"propertyId":234881096
+},
+{
+"topic":"APA/ApaMebSts",
+"description":"自动泊车 / APA Meb Sts",
+"domain":"APA",
+"propertyId":234881094
+},
+{
+"topic":"APA/ApaMebSwSts",
+"description":"自动泊车 / APA Meb Sw Sts",
+"domain":"APA",
+"propertyId":234881095
+},
+{
+"topic":"APA/ApaPasFunMode",
+"description":"自动泊车 / APA Pas Fun Mode",
+"domain":"APA",
+"propertyId":234881228
+},
+{
+"topic":"APA/ApaPasWarnTone",
+"description":"自动泊车 / APA Pas Warn Tone",
+"domain":"APA",
+"propertyId":234881033
+},
+{
+"topic":"APA/ApaPdcFailureWarning",
+"description":"自动泊车 / APA Pdc Failure Warning",
+"domain":"APA",
+"propertyId":234881100
+},
+{
+"topic":"APA/ApaPdcObjDisplayReq",
+"description":"自动泊车 / APA Pdc Obj Display Req",
+"domain":"APA",
+"propertyId":234881104
+},
+{
+"topic":"APA/ApaPdcObjFMindist",
+"description":"自动泊车 / APA Pdc Obj FMindist",
+"domain":"APA",
+"propertyId":234881110
+},
+{
+"topic":"APA/ApaPdcObjRMindist",
+"description":"自动泊车 / APA Pdc Obj RMindist",
+"domain":"APA",
+"propertyId":234881111
+},
+{
+"topic":"APA/ApaPdcSdwAudiBLEFrontBeepRate",
+"description":"自动泊车 / APA Pdc Sdw Audi BLEFront Beep Rate",
+"domain":"APA",
+"propertyId":234881102
+},
+{
+"topic":"APA/ApaPdcSdwAudiBLERearBeepRate",
+"description":"自动泊车 / APA Pdc Sdw Audi BLERear Beep Rate",
+"domain":"APA",
+"propertyId":234881103
+},
+{
+"topic":"APA/ApaPdcSysSts",
+"description":"自动泊车 / APA Pdc Sys Sts",
+"domain":"APA",
+"propertyId":234881099
+},
+{
+"topic":"APA/APARecommend",
+"description":"自动泊车 / APARecommend",
+"domain":"APA",
+"propertyId":234881221
+},
+{
+"topic":"APA/ApaSdwFLDistance",
+"description":"自动泊车 / APA Sdw FLDistance",
+"domain":"APA",
+"propertyId":234881105
+},
+{
+"topic":"APA/ApaSdwFRDistance",
+"description":"自动泊车 / APA Sdw FRDistance",
+"domain":"APA",
+"propertyId":234881106
+},
+{
+"topic":"APA/ApaSdwRLDistance",
+"description":"自动泊车 / APA Sdw RLDistance",
+"domain":"APA",
+"propertyId":234881107
+},
+{
+"topic":"APA/ApaSdwRRDistance",
+"description":"自动泊车 / APA Sdw RRDistance",
+"domain":"APA",
+"propertyId":234881108
+},
+{
+"topic":"APA/ApaSdwSysSts",
+"description":"自动泊车 / APA Sdw Sys Sts",
+"domain":"APA",
+"propertyId":234881098
+},
+{
+"topic":"APA/APATouchInfo",
+"description":"自动泊车 / APATouch Info",
+"domain":"APA",
+"propertyId":234881225
+},
+{
+"topic":"APA/APAViewSelect",
+"description":"自动泊车 / APAView Select",
+"domain":"APA",
+"propertyId":234881070
+},
+{
+"topic":"APA/ApaVoiceProcessReq",
+"description":"自动泊车 / APA Voice Process Req",
+"domain":"APA",
+"propertyId":234881092
+},
+{
+"topic":"APA/Avm3d2dViewMode",
+"description":"自动泊车 / AVM 3 d 2 d View Mode",
+"domain":"APA",
+"propertyId":234881088
+},
+{
+"topic":"APA/AvmAutoSwitchingSw",
+"description":"自动泊车 / AVM Auto Switching Sw",
+"domain":"APA",
+"propertyId":234881075
+},
+{
+"topic":"APA/AvmHmiIndex",
+"description":"自动泊车 / AVM Hmi Index",
+"domain":"APA",
+"propertyId":234881089
+},
+{
+"topic":"APA/AvmPdcReqWarn",
+"description":"自动泊车 / AVM Pdc Req Warn",
+"domain":"APA",
+"propertyId":234881090
+},
+{
+"topic":"APA/AvmTrajectorySw",
+"description":"自动泊车 / AVM Trajectory Sw",
+"domain":"APA",
+"propertyId":234881074
+},
+{
+"topic":"APA/AVPMapDownloadRecomend",
+"description":"自动泊车 / AVPMap Download Recomend",
+"domain":"APA",
+"propertyId":234881126
+},
+{
+"topic":"APA/AVPRecomend",
+"description":"自动泊车 / AVPRecomend",
+"domain":"APA",
+"propertyId":234881125
+},
+{
+"topic":"APA/CrossModeSelect",
+"description":"自动泊车 / Cross Mode Select",
+"domain":"APA",
+"propertyId":234881231
+},
+{
+"topic":"APA/CrossParkingMode",
+"description":"自动泊车 / Cross Parking Mode",
+"domain":"APA",
+"propertyId":234881232
+},
+{
+"topic":"APA/CurrentLocation",
+"description":"自动泊车 / Current Location",
+"domain":"APA",
+"propertyId":234881222
+},
+{
+"topic":"APA/DynamicSlotWarning",
+"description":"自动泊车 / Dynamic Slot Warning",
+"domain":"APA",
+"propertyId":234881091
+},
+{
+"topic":"APA/HZPRecomend",
+"description":"自动泊车 / HZPRecomend",
+"domain":"APA",
+"propertyId":234881124
+},
+{
+"topic":"APA/ParkingMode",
+"description":"自动泊车 / Parking Mode",
+"domain":"APA",
+"propertyId":234881127
+},
+{
+"topic":"APA/ParkingNotice",
+"description":"自动泊车 / Parking Notice",
+"domain":"APA",
+"propertyId":234881121
+},
+{
+"topic":"APA/ParkingSlotNumber",
+"description":"自动泊车 / Parking Slot Number",
+"domain":"APA",
+"propertyId":234881122
+},
+{
+"topic":"APA/QNXParkingState",
+"description":"自动泊车 / QNXParking State",
+"domain":"APA",
+"propertyId":234881234
+},
+{
+"topic":"APA/RearAssistDrvNotice",
+"description":"自动泊车 / Rear Assist Drv Notice",
+"domain":"APA",
+"propertyId":234881123
+},
+{
+"topic":"APA/RemoteParkRunDistance",
+"description":"自动泊车 / Remote Park Run Distance",
+"domain":"APA",
+"propertyId":234881114
+},
+{
+"topic":"APA/RemoteParkSafeDistance",
+"description":"自动泊车 / Remote Park Safe Distance",
+"domain":"APA",
+"propertyId":234881115
+},
+{
+"topic":"APA/ScreenTouchControl",
+"description":"自动泊车 / Screen Touch Control",
+"domain":"APA",
+"propertyId":234881112
+},
+{
+"topic":"APA/SideAudioWarning",
+"description":"自动泊车 / Side Audio Warning",
+"domain":"APA",
+"propertyId":234881113
+},
+{
+"topic":"APA/SideViewAssist",
+"description":"自动泊车 / Side View Assist",
+"domain":"APA",
+"propertyId":234881129
+},
+{
+"topic":"APA/SlotNotice",
+"description":"自动泊车 / Slot Notice",
+"domain":"APA",
+"propertyId":234881119
+},
+{
+"topic":"APA/SlotSelectVoice",
+"description":"自动泊车 / Slot Select Voice",
+"domain":"APA",
+"propertyId":234881128
+},
+{
+"topic":"APA/TouchEvent2",
+"description":"自动泊车 / Touch Event 2",
+"domain":"APA",
+"propertyId":234881226
+},
+{
+"topic":"APA/VoiceParkEnable",
+"description":"自动泊车 / Voice Park Enable",
+"domain":"APA",
+"propertyId":234881116
+},
+{
+"topic":"APA/VoiceWarnReq",
+"description":"自动泊车 / Voice Warn Req",
+"domain":"APA",
+"propertyId":234881093
+},
+{
+"topic":"AVM/ApaActiveButtonDisp",
+"description":"全景影像 / APA Active Button Disp",
+"domain":"AVM",
+"propertyId":234881240
+},
+{
+"topic":"AVM/ApaIviDisplayInfo",
+"description":"全景影像 / APA Ivi Display Info",
+"domain":"AVM",
+"propertyId":234881239
+},
+{
+"topic":"AVM/ApaObeSlotPointAng",
+"description":"全景影像 / APA Obe Slot Point Ang",
+"domain":"AVM",
+"propertyId":234881178
+},
+{
+"topic":"AVM/ApaObeSlotPointTypeSts",
+"description":"全景影像 / APA Obe Slot Point Type Sts",
+"domain":"AVM",
+"propertyId":234881179
+},
+{
+"topic":"AVM/ApaOptionalParkingInfo",
+"description":"全景影像 / APA Optional Parking Info",
+"domain":"AVM",
+"propertyId":234881244
+},
+{
+"topic":"AVM/ApaProcessBar",
+"description":"全景影像 / APA Process Bar",
+"domain":"AVM",
+"propertyId":234881242
+},
+{
+"topic":"AVM/ApaReqbleIndicate",
+"description":"全景影像 / APA Reqble Indicate",
+"domain":"AVM",
+"propertyId":234881172
+},
+{
+"topic":"AVM/ApaRpaAbortReason",
+"description":"全景影像 / APA Rpa Abort Reason",
+"domain":"AVM",
+"propertyId":234881165
+},
+{
+"topic":"AVM/ApaRpaButtonDisplay",
+"description":"全景影像 / APA Rpa Button Display",
+"domain":"AVM",
+"propertyId":234881243
+},
+{
+"topic":"AVM/ApaRpaRequest",
+"description":"全景影像 / APA Rpa Request",
+"domain":"AVM",
+"propertyId":234881167
+},
+{
+"topic":"AVM/ApaRpaSuspendReason",
+"description":"全景影像 / APA Rpa Suspend Reason",
+"domain":"AVM",
+"propertyId":234881166
+},
+{
+"topic":"AVM/ApaSlotAngle",
+"description":"全景影像 / APA Slot Angle",
+"domain":"AVM",
+"propertyId":234881173
+},
+{
+"topic":"AVM/ApaSlotLength",
+"description":"全景影像 / APA Slot Length",
+"domain":"AVM",
+"propertyId":234881174
+},
+{
+"topic":"AVM/ApaSlotWidth",
+"description":"全景影像 / APA Slot Width",
+"domain":"AVM",
+"propertyId":234881175
+},
+{
+"topic":"AVM/ApaSlotX",
+"description":"全景影像 / APA Slot X",
+"domain":"AVM",
+"propertyId":234881176
+},
+{
+"topic":"AVM/ApaSlotY",
+"description":"全景影像 / APA Slot Y",
+"domain":"AVM",
+"propertyId":234881177
+},
+{
+"topic":"AVM/ApaSts",
+"description":"全景影像 / APA Sts",
+"domain":"AVM",
+"propertyId":234881162
+},
+{
+"topic":"AVM/ApaSuspendButtonDisp",
+"description":"全景影像 / APA Suspend Button Disp",
+"domain":"AVM",
+"propertyId":234881241
+},
+{
+"topic":"AVM/ApaSwtSts",
+"description":"全景影像 / APA Swt Sts",
+"domain":"AVM",
+"propertyId":234881181
+},
+{
+"topic":"AVM/AVMDetectReq",
+"description":"全景影像 / AVMDetect Req",
+"domain":"AVM",
+"propertyId":234881142
+},
+{
+"topic":"AVM/AVMDisplayReady",
+"description":"全景影像 / AVMDisplay Ready",
+"domain":"AVM",
+"propertyId":234881237
+},
+{
+"topic":"AVM/AVMDisplayReq",
+"description":"全景影像 / AVMDisplay Req",
+"domain":"AVM",
+"propertyId":234881084
+},
+{
+"topic":"AVM/AVMMonSts",
+"description":"全景影像 / AVMMon Sts",
+"domain":"AVM",
+"propertyId":234881157
+},
+{
+"topic":"AVM/AVMMonVideoOutsts",
+"description":"全景影像 / AVMMon Video Outsts",
+"domain":"AVM",
+"propertyId":234881155
+},
+{
+"topic":"AVM/AVMOverspeedWarning",
+"description":"全景影像 / AVMOverspeed Warning",
+"domain":"AVM",
+"propertyId":234881132
+},
+{
+"topic":"AVM/AVMsts",
+"description":"全景影像 / AVMsts",
+"domain":"AVM",
+"propertyId":234881156
+},
+{
+"topic":"AVM/AVMSwitch",
+"description":"全景影像 / AVMSwitch",
+"domain":"AVM",
+"propertyId":234881130
+},
+{
+"topic":"AVM/AVMSwtSts",
+"description":"全景影像 / AVMSwt Sts",
+"domain":"AVM",
+"propertyId":234881158
+},
+{
+"topic":"AVM/AVMTriGbyPdcSw",
+"description":"全景影像 / AVMTri Gby Pdc Sw",
+"domain":"AVM",
+"propertyId":234881151
+},
+{
+"topic":"AVM/AVMTrigger",
+"description":"全景影像 / AVMTrigger",
+"domain":"AVM",
+"propertyId":234881131
+},
+{
+"topic":"AVM/AVMVideoOutputFailed",
+"description":"全景影像 / AVMVideo Output Failed",
+"domain":"AVM",
+"propertyId":234881154
+},
+{
+"topic":"AVM/AVMVoiceFeedback",
+"description":"全景影像 / AVMVoice Feedback",
+"domain":"AVM",
+"propertyId":234881152
+},
+{
+"topic":"AVM/CameraStatus",
+"description":"全景影像 / 相机状态",
+"domain":"AVM",
+"propertyId":234881140
+},
+{
+"topic":"AVM/CameraStatus/Front",
+"description":"全景影像 / 相机状态 / 前排",
+"domain":"AVM",
+"propertyId":234881262
+},
+{
+"topic":"AVM/CameraStatus/Left",
+"description":"全景影像 / 相机状态 / 左侧",
+"domain":"AVM",
+"propertyId":234881264
+},
+{
+"topic":"AVM/CameraStatus/Rear",
+"description":"全景影像 / 相机状态 / 后排",
+"domain":"AVM",
+"propertyId":234881263
+},
+{
+"topic":"AVM/CameraStatus/Right",
+"description":"全景影像 / 相机状态 / 右侧",
+"domain":"AVM",
+"propertyId":234881265
+},
+{
+"topic":"AVM/DVRDisplayVision",
+"description":"全景影像 / DVRDisplay Vision",
+"domain":"AVM",
+"propertyId":234881139
+},
+{
+"topic":"AVM/DVREmergencyRecord",
+"description":"全景影像 / DVREmergency Record",
+"domain":"AVM",
+"propertyId":234881135
+},
+{
+"topic":"AVM/DVREnableStatus",
+"description":"全景影像 / DVREnable Status",
+"domain":"AVM",
+"propertyId":234881134
+},
+{
+"topic":"AVM/DVRMode",
+"description":"全景影像 / DVRMode",
+"domain":"AVM",
+"propertyId":234881133
+},
+{
+"topic":"AVM/DVRPhotoResult",
+"description":"全景影像 / DVRPhoto Result",
+"domain":"AVM",
+"propertyId":234881138
+},
+{
+"topic":"AVM/DVRSdcardErrorStatus",
+"description":"全景影像 / DVRSdcard Error Status",
+"domain":"AVM",
+"propertyId":234881137
+},
+{
+"topic":"AVM/DVRSdcardFullStatus",
+"description":"全景影像 / DVRSdcard Full Status",
+"domain":"AVM",
+"propertyId":234881136
+},
+{
+"topic":"AVM/RadarDistance/FrontLeft",
+"description":"全景影像 / 雷达距离 / 前左",
+"domain":"AVM",
+"propertyId":234881041
+},
+{
+"topic":"AVM/RadarDistance/FrontLeftMiddle",
+"description":"全景影像 / 雷达距离 / 前左中",
+"domain":"AVM",
+"propertyId":234881043
+},
+{
+"topic":"AVM/RadarDistance/FrontLeftSide",
+"description":"全景影像 / 雷达距离 / Front Left Side",
+"domain":"AVM",
+"propertyId":234881045
+},
+{
+"topic":"AVM/RadarDistance/FrontRight",
+"description":"全景影像 / 雷达距离 / 前右",
+"domain":"AVM",
+"propertyId":234881040
+},
+{
+"topic":"AVM/RadarDistance/FrontRightMiddle",
+"description":"全景影像 / 雷达距离 / 前右中",
+"domain":"AVM",
+"propertyId":234881042
+},
+{
+"topic":"AVM/RadarDistance/FrontRightSide",
+"description":"全景影像 / 雷达距离 / Front Right Side",
+"domain":"AVM",
+"propertyId":234881044
+},
+{
+"topic":"AVM/RadarDistance/RearLeft",
+"description":"全景影像 / 雷达距离 / 后左",
+"domain":"AVM",
+"propertyId":234881035
+},
+{
+"topic":"AVM/RadarDistance/RearLeftMiddle",
+"description":"全景影像 / 雷达距离 / 后左中",
+"domain":"AVM",
+"propertyId":234881037
+},
+{
+"topic":"AVM/RadarDistance/RearLeftSide",
+"description":"全景影像 / 雷达距离 / Rear Left Side",
+"domain":"AVM",
+"propertyId":234881039
+},
+{
+"topic":"AVM/RadarDistance/RearRight",
+"description":"全景影像 / 雷达距离 / 后右",
+"domain":"AVM",
+"propertyId":234881034
+},
+{
+"topic":"AVM/RadarDistance/RearRightMiddle",
+"description":"全景影像 / 雷达距离 / 后右中",
+"domain":"AVM",
+"propertyId":234881036
+},
+{
+"topic":"AVM/RadarDistance/RearRightSide",
+"description":"全景影像 / 雷达距离 / Rear Right Side",
+"domain":"AVM",
+"propertyId":234881038
+},
+{
+"topic":"AVM/RdaNmloptMsgVoice",
+"description":"全景影像 / Rda Nmlopt Msg Voice",
+"domain":"AVM",
+"propertyId":234881145
+},
+{
+"topic":"AVM/Rdasts",
+"description":"全景影像 / Rdasts",
+"domain":"AVM",
+"propertyId":234881146
+},
+{
+"topic":"AVM/RdaSwtsts",
+"description":"全景影像 / Rda Swtsts",
+"domain":"AVM",
+"propertyId":234881147
+},
+{
+"topic":"AVM/RemoteDisplay",
+"description":"全景影像 / Remote Display",
+"domain":"AVM",
+"propertyId":234881141
+},
+{
+"topic":"AVM/RpaApaMode",
+"description":"全景影像 / Rpa APA Mode",
+"domain":"AVM",
+"propertyId":234881164
+},
+{
+"topic":"AVM/RpaCompletedDis",
+"description":"全景影像 / Rpa Completed Dis",
+"domain":"AVM",
+"propertyId":234881171
+},
+{
+"topic":"AVM/RpaParkingTypeIndication",
+"description":"全景影像 / Rpa Parking Type Indication",
+"domain":"AVM",
+"propertyId":234881180
+},
+{
+"topic":"AVM/RpaParkOutInhibit",
+"description":"全景影像 / Rpa Park Out Inhibit",
+"domain":"AVM",
+"propertyId":234881168
+},
+{
+"topic":"AVM/RpaParkOutInOut",
+"description":"全景影像 / Rpa Park Out In Out",
+"domain":"AVM",
+"propertyId":234881169
+},
+{
+"topic":"AVM/Rpaprocessbar",
+"description":"全景影像 / Rpaprocessbar",
+"domain":"AVM",
+"propertyId":234881170
+},
+{
+"topic":"AVM/RpaSts",
+"description":"全景影像 / Rpa Sts",
+"domain":"AVM",
+"propertyId":234881163
+},
+{
+"topic":"AVM/RunningStatus/Set",
+"description":"全景影像 / Running Status / Set",
+"domain":"AVM",
+"propertyId":234881236
+},
+{
+"topic":"AVM/TurnLightAVMSwitch",
+"description":"全景影像 / Turn Light AVMSwitch",
+"domain":"AVM",
+"propertyId":234881235
+},
+{
+"topic":"AVMCalibration/Request4SCalib",
+"description":"全景影像标定 / Request 4 SCalib",
+"domain":"AVMCalibration",
+"propertyId":587202597
+},
+{
+"topic":"AVMCalibration/RequestAVMResult",
+"description":"全景影像标定 / Request AVMResult",
+"domain":"AVMCalibration",
+"propertyId":587202571
+},
+{
+"topic":"AVMCalibration/RequestCalibSiteResult",
+"description":"全景影像标定 / Request Calib Site Result",
+"domain":"AVMCalibration",
+"propertyId":587202575
+},
+{
+"topic":"AVMCalibration/RequestCheckDoor",
+"description":"全景影像标定 / Request Check Door",
+"domain":"AVMCalibration",
+"propertyId":587202563
+},
+{
+"topic":"AVMCalibration/RequestCheckDoorResult",
+"description":"全景影像标定 / Request Check Door Result",
+"domain":"AVMCalibration",
+"propertyId":587202569
+},
+{
+"topic":"AVMCalibration/RequestClibResult",
+"description":"全景影像标定 / Request Clib Result",
+"domain":"AVMCalibration",
+"propertyId":587202572
+},
+{
+"topic":"AVMCalibration/RequestClibStart",
+"description":"全景影像标定 / Request Clib Start",
+"domain":"AVMCalibration",
+"propertyId":587202564
+},
+{
+"topic":"AVMCalibration/RequestFeedBackCalibSiteResult",
+"description":"全景影像标定 / Request Feed Back Calib Site Result",
+"domain":"AVMCalibration",
+"propertyId":587202576
+},
+{
+"topic":"AVMCalibration/RequestOpenAVM",
+"description":"全景影像标定 / Request Open AVM",
+"domain":"AVMCalibration",
+"propertyId":587202570
+},
+{
+"topic":"AVMCalibration/ResponseResult",
+"description":"全景影像标定 / Response Result",
+"domain":"AVMCalibration",
+"propertyId":587202565
+},
+{
+"topic":"AVMCalibration/SendCalibSite",
+"description":"全景影像标定 / Send Calib Site",
+"domain":"AVMCalibration",
+"propertyId":587202574
+},
+{
+"topic":"AmbLightAPP/AmbLightFeature",
+"description":"氛围灯 / Amb Light Feature",
+"domain":"AmbLightAPP",
+"propertyId":134217766
+},
+{
+"topic":"AmbLightAPP/ColorSelectType",
+"description":"氛围灯 / Color Select Type",
+"domain":"AmbLightAPP",
+"propertyId":134217763
+},
+{
+"topic":"AmbLightAPP/DriveModeSelectType",
+"description":"氛围灯 / Drive Mode Select Type",
+"domain":"AmbLightAPP",
+"propertyId":134217764
+},
+{
+"topic":"AmbLightAPP/FortifyNotice",
+"description":"氛围灯 / Fortify Notice",
+"domain":"AmbLightAPP",
+"propertyId":134217783
+},
+{
+"topic":"AmbLightAPP/GameMode",
+"description":"氛围灯 / Game Mode",
+"domain":"AmbLightAPP",
+"propertyId":134217781
+},
+{
+"topic":"AmbLightAPP/LightsStatus",
+"description":"氛围灯 / Lights Status",
+"domain":"AmbLightAPP",
+"propertyId":134217745
+},
+{
+"topic":"AmbLightAPP/MusicSelectType",
+"description":"氛围灯 / Music Select Type",
+"domain":"AmbLightAPP",
+"propertyId":134217765
+},
+{
+"topic":"AmbLightAPP/VoiceAssistantFeedbackStatus",
+"description":"氛围灯 / Voice Assistant Feedback Status",
+"domain":"AmbLightAPP",
+"propertyId":134217750
+},
+{
+"topic":"AmbLightAPP/VoiceSpeakStatus",
+"description":"氛围灯 / Voice Speak Status",
+"domain":"AmbLightAPP",
+"propertyId":134217782
+},
+{
+"topic":"Battery/HotWarning",
+"description":"电池 / Hot Warning",
+"domain":"Battery",
+"propertyId":754974729
+},
+{
+"topic":"BodyInfo/AccelerationMode",
+"description":"车身信息 / Acceleration Mode",
+"domain":"BodyInfo",
+"propertyId":67108867
+},
+{
+"topic":"BodyInfo/ArmingSts",
+"description":"车身信息 / Arming Sts",
+"domain":"BodyInfo",
+"propertyId":150995051
+},
+{
+"topic":"BodyInfo/AutoHold",
+"description":"车身信息 / Auto Hold",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/AVM_UpdateStatusFeedback",
+"description":"车身信息 / AVM Update Status Feedback",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/AVM_UpdateStatusFeedback_D",
+"description":"车身信息 / AVM Update Status Feedback D",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/AVM_UpdateStatusFeedback_F",
+"description":"车身信息 / AVM Update Status Feedback F",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/AVM_UpdateStatusFeedback_p",
+"description":"车身信息 / AVM Update Status Feedback p",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/AVM_UpdateStatusFeedback_R",
+"description":"车身信息 / AVM Update Status Feedback R",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/BatteryAutoHeating",
+"description":"车身信息 / Battery Auto Heating",
+"domain":"BodyInfo",
+"propertyId":83886113
+},
+{
+"topic":"BodyInfo/BatteryHeatingRemainTime",
+"description":"车身信息 / 电池加热剩余时间",
+"domain":"BodyInfo",
+"propertyId":83886145
+},
+{
+"topic":"BodyInfo/BatteryHeatingStatus",
+"description":"车身信息 / Battery Heating Status",
+"domain":"BodyInfo",
+"propertyId":83886144
+},
+{
+"topic":"BodyInfo/BatteryHeatingSwitch",
+"description":"车身信息 / Battery Heating Switch",
+"domain":"BodyInfo",
+"propertyId":83886114
+},
+{
+"topic":"BodyInfo/BrakeBoosterMode",
+"description":"车身信息 / Brake Booster Mode",
+"domain":"BodyInfo",
+"propertyId":67108903
+},
+{
+"topic":"BodyInfo/BrakePedal",
+"description":"车身信息 / Brake Pedal",
+"domain":"BodyInfo",
+"propertyId":67108871
+},
+{
+"topic":"BodyInfo/BTKeyPermission",
+"description":"车身信息 / BTKey Permission",
+"domain":"BodyInfo",
+"propertyId":100663329
+},
+{
+"topic":"BodyInfo/ChargeAutoUnlock",
+"description":"车身信息 / Charge Auto Unlock",
+"domain":"BodyInfo",
+"propertyId":83886102
+},
+{
+"topic":"BodyInfo/ControlDimmerLevel",
+"description":"车身信息 / Control Dimmer Level",
+"domain":"BodyInfo",
+"propertyId":50331730
+},
+{
+"topic":"BodyInfo/CrawlControl",
+"description":"车身信息 / Crawl Control",
+"domain":"BodyInfo",
+"propertyId":67108904
+},
+{
+"topic":"BodyInfo/CtrlHillDescent",
+"description":"车身信息 / Ctrl Hill Descent",
+"domain":"BodyInfo",
+"propertyId":167772166
+},
+{
+"topic":"BodyInfo/CueTone",
+"description":"车身信息 / Cue Tone",
+"domain":"BodyInfo",
+"propertyId":117440544
+},
+{
+"topic":"BodyInfo/DimmerLevel",
+"description":"车身信息 / Dimmer Level",
+"domain":"BodyInfo",
+"propertyId":50331666
+},
+{
+"topic":"BodyInfo/DMS",
+"description":"车身信息 / 驾驶员监测",
+"domain":"BodyInfo",
+"propertyId":150994947
+},
+{
+"topic":"BodyInfo/DrvrDoorHandleReq",
+"description":"车身信息 / Drvr Door Handle Req",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/DVR",
+"description":"车身信息 / DVR",
+"domain":"BodyInfo",
+"propertyId":150994948
+},
+{
+"topic":"BodyInfo/EPB",
+"description":"车身信息 / EPB",
+"domain":"BodyInfo",
+"propertyId":167772161
+},
+{
+"topic":"BodyInfo/EPBState",
+"description":"车身信息 / EPBState",
+"domain":"BodyInfo",
+"propertyId":167772163
+},
+{
+"topic":"BodyInfo/EPSMode",
+"description":"车身信息 / EPSMode",
+"domain":"BodyInfo",
+"propertyId":67108869
+},
+{
+"topic":"BodyInfo/ESC",
+"description":"车身信息 / 车身稳定系统",
+"domain":"BodyInfo",
+"propertyId":167772168
+},
+{
+"topic":"BodyInfo/FeulPort",
+"description":"车身信息 / Feul Port",
+"domain":"BodyInfo",
+"propertyId":100663308
+},
+{
+"topic":"BodyInfo/FrontRadar",
+"description":"车身信息 / Front Radar",
+"domain":"BodyInfo",
+"propertyId":234881229
+},
+{
+"topic":"BodyInfo/GasDetection",
+"description":"车身信息 / Gas Detection",
+"domain":"BodyInfo",
+"propertyId":150995026
+},
+{
+"topic":"BodyInfo/KeyLongPressAutoWind",
+"description":"车身信息 / Key Long Press Auto Wind",
+"domain":"BodyInfo",
+"propertyId":33554509
+},
+{
+"topic":"BodyInfo/KeyUnlockAutoWind",
+"description":"车身信息 / Key Unlock Auto Wind",
+"domain":"BodyInfo",
+"propertyId":33554508
+},
+{
+"topic":"BodyInfo/LeReDoorHandleReq",
+"description":"车身信息 / Le Re Door Handle Req",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/LowSpeedPedestrianAlarm",
+"description":"车身信息 / Low Speed Pedestrian Alarm",
+"domain":"BodyInfo",
+"propertyId":167772167
+},
+{
+"topic":"BodyInfo/LowSpeedPedestrianAlarmType",
+"description":"车身信息 / Low Speed Pedestrian Alarm Type",
+"domain":"BodyInfo",
+"propertyId":167772169
+},
+{
+"topic":"BodyInfo/Radar",
+"description":"车身信息 / 雷达",
+"domain":"BodyInfo",
+"propertyId":234881025
+},
+{
+"topic":"BodyInfo/Radar/Back",
+"description":"车身信息 / 雷达 / 后部",
+"domain":"BodyInfo",
+"propertyId":234881251
+},
+{
+"topic":"BodyInfo/Radar/FrontLeft",
+"description":"车身信息 / 雷达 / 前左",
+"domain":"BodyInfo",
+"propertyId":234881254
+},
+{
+"topic":"BodyInfo/Radar/FrontLeftMiddle",
+"description":"车身信息 / 雷达 / 前左中",
+"domain":"BodyInfo",
+"propertyId":234881260
+},
+{
+"topic":"BodyInfo/Radar/FrontRight",
+"description":"车身信息 / 雷达 / 前右",
+"domain":"BodyInfo",
+"propertyId":234881255
+},
+{
+"topic":"BodyInfo/Radar/FrontRightMiddle",
+"description":"车身信息 / 雷达 / 前右中",
+"domain":"BodyInfo",
+"propertyId":234881261
+},
+{
+"topic":"BodyInfo/Radar/Hood",
+"description":"车身信息 / 雷达 / 机舱盖",
+"domain":"BodyInfo",
+"propertyId":234881250
+},
+{
+"topic":"BodyInfo/Radar/Left",
+"description":"车身信息 / 雷达 / 左侧",
+"domain":"BodyInfo",
+"propertyId":234881252
+},
+{
+"topic":"BodyInfo/Radar/RearLeft",
+"description":"车身信息 / 雷达 / 后左",
+"domain":"BodyInfo",
+"propertyId":234881256
+},
+{
+"topic":"BodyInfo/Radar/RearLeftMiddle",
+"description":"车身信息 / 雷达 / 后左中",
+"domain":"BodyInfo",
+"propertyId":234881258
+},
+{
+"topic":"BodyInfo/Radar/RearRight",
+"description":"车身信息 / 雷达 / 后右",
+"domain":"BodyInfo",
+"propertyId":234881257
+},
+{
+"topic":"BodyInfo/Radar/RearRightMiddle",
+"description":"车身信息 / 雷达 / 后右中",
+"domain":"BodyInfo",
+"propertyId":234881259
+},
+{
+"topic":"BodyInfo/Radar/Right",
+"description":"车身信息 / 雷达 / 右侧",
+"domain":"BodyInfo",
+"propertyId":234881253
+},
+{
+"topic":"BodyInfo/RiReDoorHandleReq",
+"description":"车身信息 / Ri Re Door Handle Req",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/SayHiSound",
+"description":"车身信息 / Say Hi Sound",
+"domain":"BodyInfo",
+"propertyId":117440543
+},
+{
+"topic":"BodyInfo/SentryAlarm",
+"description":"车身信息 / Sentry Alarm",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/SideRadar",
+"description":"车身信息 / 侧向雷达",
+"domain":"BodyInfo",
+"propertyId":234881238
+},
+{
+"topic":"BodyInfo/SideRadar/Back",
+"description":"车身信息 / 侧向雷达 / 后部",
+"domain":"BodyInfo",
+"propertyId":234881267
+},
+{
+"topic":"BodyInfo/SideRadar/FrontLeft",
+"description":"车身信息 / 侧向雷达 / 前左",
+"domain":"BodyInfo",
+"propertyId":234881270
+},
+{
+"topic":"BodyInfo/SideRadar/FrontLeftMiddle",
+"description":"车身信息 / 侧向雷达 / 前左中",
+"domain":"BodyInfo",
+"propertyId":234881276
+},
+{
+"topic":"BodyInfo/SideRadar/FrontRight",
+"description":"车身信息 / 侧向雷达 / 前右",
+"domain":"BodyInfo",
+"propertyId":234881271
+},
+{
+"topic":"BodyInfo/SideRadar/FrontRightMiddle",
+"description":"车身信息 / 侧向雷达 / 前右中",
+"domain":"BodyInfo",
+"propertyId":234881277
+},
+{
+"topic":"BodyInfo/SideRadar/Hood",
+"description":"车身信息 / 侧向雷达 / 机舱盖",
+"domain":"BodyInfo",
+"propertyId":234881266
+},
+{
+"topic":"BodyInfo/SideRadar/Left",
+"description":"车身信息 / 侧向雷达 / 左侧",
+"domain":"BodyInfo",
+"propertyId":234881268
+},
+{
+"topic":"BodyInfo/SideRadar/RearLeft",
+"description":"车身信息 / 侧向雷达 / 后左",
+"domain":"BodyInfo",
+"propertyId":234881272
+},
+{
+"topic":"BodyInfo/SideRadar/RearLeftMiddle",
+"description":"车身信息 / 侧向雷达 / 后左中",
+"domain":"BodyInfo",
+"propertyId":234881274
+},
+{
+"topic":"BodyInfo/SideRadar/RearRight",
+"description":"车身信息 / 侧向雷达 / 后右",
+"domain":"BodyInfo",
+"propertyId":234881273
+},
+{
+"topic":"BodyInfo/SideRadar/RearRightMiddle",
+"description":"车身信息 / 侧向雷达 / 后右中",
+"domain":"BodyInfo",
+"propertyId":234881275
+},
+{
+"topic":"BodyInfo/SideRadar/Right",
+"description":"车身信息 / 侧向雷达 / 右侧",
+"domain":"BodyInfo",
+"propertyId":234881269
+},
+{
+"topic":"BodyInfo/SteeringModeSwitch",
+"description":"车身信息 / Steering Mode Switch",
+"domain":"BodyInfo",
+"propertyId":67108975
+},
+{
+"topic":"BodyInfo/TboxSilentUpgReq",
+"description":"车身信息 / Tbox Silent Upg Req",
+"domain":"BodyInfo",
+"propertyId":null
+},
+{
+"topic":"BodyInfo/TrailerMode",
+"description":"车身信息 / Trailer Mode",
+"domain":"BodyInfo",
+"propertyId":167772164
+},
+{
+"topic":"BodyInfo/TrunkAutoMode",
+"description":"车身信息 / Trunk Auto Mode",
+"domain":"BodyInfo",
+"propertyId":100663320
+},
+{
+"topic":"BodyInfo/VolumeWithSpeed",
+"description":"车身信息 / Volume With Speed",
+"domain":"BodyInfo",
+"propertyId":117440522
+},
+{
+"topic":"BodyInfo/WiperServiceMode",
+"description":"车身信息 / Wiper Service Mode",
+"domain":"BodyInfo",
+"propertyId":201326603
+},
+{
+"topic":"BodyInfo/WirelessCharge",
+"description":"车身信息 / 无线充电",
+"domain":"BodyInfo",
+"propertyId":50331672
+},
+{
+"topic":"BodyInfo/WirelessCharge/Status",
+"description":"车身信息 / 无线充电 / 状态",
+"domain":"BodyInfo",
+"propertyId":50331673
+},
+{
+"topic":"C385/ACCModeSpd",
+"description":"C385 报文 / ACCMode Spd",
+"domain":"C385",
+"propertyId":null
+},
+{
+"topic":"C385/ACFrontRunningReq",
+"description":"C385 报文 / ACFront Running Req",
+"domain":"C385",
+"propertyId":33554498
+},
+{
+"topic":"C385/AEBDecActive",
+"description":"C385 报文 / AEBDec Active",
+"domain":"C385",
+"propertyId":218103891
+},
+{
+"topic":"C385/ASE",
+"description":"C385 报文 / ASE",
+"domain":"C385",
+"propertyId":117440550
+},
+{
+"topic":"C385/BSDStatus",
+"description":"C385 报文 / BSDStatus",
+"domain":"C385",
+"propertyId":null
+},
+{
+"topic":"C385/CallingSound",
+"description":"C385 报文 / Calling Sound",
+"domain":"C385",
+"propertyId":117440546
+},
+{
+"topic":"C385/CallingType",
+"description":"C385 报文 / Calling Type",
+"domain":"C385",
+"propertyId":117440547
+},
+{
+"topic":"C385/CampingMode",
+"description":"C385 报文 / Camping Mode",
+"domain":"C385",
+"propertyId":117440549
+},
+{
+"topic":"C385/DriverSeatInfoSave",
+"description":"C385 报文 / Driver Seat Info Save",
+"domain":"C385",
+"propertyId":150994949
+},
+{
+"topic":"C385/DsmDriverSeatInfoCall",
+"description":"C385 报文 / DSM Driver Seat Info Call",
+"domain":"C385",
+"propertyId":150994950
+},
+{
+"topic":"C385/FireMode",
+"description":"C385 报文 / Fire Mode",
+"domain":"C385",
+"propertyId":16777237
+},
+{
+"topic":"C385/IceMode",
+"description":"C385 报文 / Ice Mode",
+"domain":"C385",
+"propertyId":16777238
+},
+{
+"topic":"C385/LowKeyPower",
+"description":"C385 报文 / Low Key Power",
+"domain":"C385",
+"propertyId":null
+},
+{
+"topic":"C385/ParkSpaceStorg",
+"description":"C385 报文 / Park Space Storg",
+"domain":"C385",
+"propertyId":150994951
+},
+{
+"topic":"C385/RearViewMirrorSelect",
+"description":"C385 报文 / 后视镜选择",
+"domain":"C385",
+"propertyId":16777231
+},
+{
+"topic":"C385/RespiteMode",
+"description":"C385 报文 / Respite Mode",
+"domain":"C385",
+"propertyId":117440548
+},
+{
+"topic":"C385/RespiteModeSeatSave",
+"description":"C385 报文 / Respite Mode Seat Save",
+"domain":"C385",
+"propertyId":117440551
+},
+{
+"topic":"C385/Send2Car",
+"description":"C385 报文 / Send 2 Car",
+"domain":"C385",
+"propertyId":872415245
+},
+{
+"topic":"C385/ThermostaticCockpit",
+"description":"C385 报文 / Thermostatic Cockpit",
+"domain":"C385",
+"propertyId":16777233
+},
+{
+"topic":"C385/ThermostaticCockpitNotice",
+"description":"C385 报文 / Thermostatic Cockpit Notice",
+"domain":"C385",
+"propertyId":16777234
+},
+{
+"topic":"C385/ThermostaticCockpitText",
+"description":"C385 报文 / Thermostatic Cockpit Text",
+"domain":"C385",
+"propertyId":16777235
+},
+{
+"topic":"C385/VcuPlantModSts",
+"description":"C385 报文 / 整车动力模式状态",
+"domain":"C385",
+"propertyId":null
+},
+{
+"topic":"C385/VehAvrgEgyCnseIn10km",
+"description":"C385 报文 / 车辆 Avrg Egy Cnse In 10 km",
+"domain":"C385",
+"propertyId":83886156
+},
+{
+"topic":"C385/VehAvrgEgyCnseIn25km",
+"description":"C385 报文 / 车辆 Avrg Egy Cnse In 25 km",
+"domain":"C385",
+"propertyId":83886157
+},
+{
+"topic":"C385/VehAvrgEgyCnseIn50km",
+"description":"C385 报文 / 车辆 Avrg Egy Cnse In 50 km",
+"domain":"C385",
+"propertyId":83886158
+},
+{
+"topic":"C385/VehEgyCnseIn10km",
+"description":"C385 报文 / 车辆 Egy Cnse In 10 km",
+"domain":"C385",
+"propertyId":83886159
+},
+{
+"topic":"C385/VehEgyCnseIn25km",
+"description":"C385 报文 / 车辆 Egy Cnse In 25 km",
+"domain":"C385",
+"propertyId":83886160
+},
+{
+"topic":"C385/VehEgyCnseIn50km",
+"description":"C385 报文 / 车辆 Egy Cnse In 50 km",
+"domain":"C385",
+"propertyId":83886161
+},
+{
+"topic":"C385/VehResiMilgIn10km",
+"description":"C385 报文 / 车辆 Resi Milg In 10 km",
+"domain":"C385",
+"propertyId":83886172
+},
+{
+"topic":"C385/VehResiMilgIn25km",
+"description":"C385 报文 / 车辆 Resi Milg In 25 km",
+"domain":"C385",
+"propertyId":83886173
+},
+{
+"topic":"C385/VehResiMilgIn50km",
+"description":"C385 报文 / 车辆 Resi Milg In 50 km",
+"domain":"C385",
+"propertyId":83886174
+},
+{
+"topic":"C385/WinterMode",
+"description":"C385 报文 / 冬季模式",
+"domain":"C385",
+"propertyId":16777236
+},
+{
+"topic":"C385/WithCarTimeDistance",
+"description":"C385 报文 / With Car Time Distance",
+"domain":"C385",
+"propertyId":null
+},
+{
+"topic":"CDC/AccountId",
+"description":"CDC / Account 编号",
+"domain":"CDC",
+"propertyId":67108892
+},
+{
+"topic":"CDC_245/CdcComfortModeFuncSet",
+"description":"CDC 报文 245 / CDC Comfort Mode Func Set",
+"domain":"CDC_245",
+"propertyId":null
+},
+{
+"topic":"CDC_245/CdcPassSeatInfoCallSig",
+"description":"CDC 报文 245 / CDC Pass Seat Info Call Sig",
+"domain":"CDC_245",
+"propertyId":null
+},
+{
+"topic":"CDC_245/CdcPassSeatInfoSaveSet",
+"description":"CDC 报文 245 / CDC Pass Seat Info Save Set",
+"domain":"CDC_245",
+"propertyId":null
+},
+{
+"topic":"CDC_2D2/CdcMainDrvrSeatInfoCallSig",
+"description":"CDC 报文 2D2 / CDC Main Drvr Seat Info Call Sig",
+"domain":"CDC_2D2",
+"propertyId":null
+},
+{
+"topic":"CDC_2D2/CdcMainDrvrSeatInfoSaveSet",
+"description":"CDC 报文 2D2 / CDC Main Drvr Seat Info Save Set",
+"domain":"CDC_2D2",
+"propertyId":null
+},
+{
+"topic":"CDC_2D2/CdcMirrSeatMemStReq",
+"description":"CDC 报文 2D2 / CDC Mirr Seat Mem St Req",
+"domain":"CDC_2D2",
+"propertyId":null
+},
+{
+"topic":"CDC_319/CdcPsmSpinSet",
+"description":"CDC 报文 319 / CDC PSM Spin Set",
+"domain":"CDC_319",
+"propertyId":null
+},
+{
+"topic":"CDC_324/CdcSuperSavesModeSts",
+"description":"CDC 报文 324 / CDC Super Saves Mode Sts",
+"domain":"CDC_324",
+"propertyId":null
+},
+{
+"topic":"CDC_3BD/HU_BSDLCAMode",
+"description":"CDC 报文 3BD / HU BSDLCAMode",
+"domain":"CDC_3BD",
+"propertyId":null
+},
+{
+"topic":"CDC_507/HU_CSLmode",
+"description":"CDC 报文 507 / HU CSLmode",
+"domain":"CDC_507",
+"propertyId":null
+},
+{
+"topic":"CDC_507/HU_CSLWarnOffsetTp",
+"description":"CDC 报文 507 / HU CSLWarn Offset Tp",
+"domain":"CDC_507",
+"propertyId":null
+},
+{
+"topic":"Chime/AVASPreview",
+"description":"提示音 / AVASPreview",
+"domain":"Chime",
+"propertyId":117440562
+},
+{
+"topic":"Chime/PetMode",
+"description":"提示音 / Pet Mode",
+"domain":"Chime",
+"propertyId":117440560
+},
+{
+"topic":"Chime/Preview",
+"description":"提示音 / Preview",
+"domain":"Chime",
+"propertyId":117440559
+},
+{
+"topic":"ControlScreen/ControlScreenAngle",
+"description":"中控屏 / Control Screen Angle",
+"domain":"ControlScreen",
+"propertyId":150994973
+},
+{
+"topic":"ControlScreen/ControlScreenAngleAuto",
+"description":"中控屏 / Control Screen Angle Auto",
+"domain":"ControlScreen",
+"propertyId":150994974
+},
+{
+"topic":"ControlScreen/ControlScreenAnglePrecision",
+"description":"中控屏 / Control Screen Angle Precision",
+"domain":"ControlScreen",
+"propertyId":150994978
+},
+{
+"topic":"ControlScreen/ControlScreenAngleRangeNegative",
+"description":"中控屏 / Control Screen Angle Range Negative",
+"domain":"ControlScreen",
+"propertyId":150994979
+},
+{
+"topic":"ControlScreen/ControlScreenAngleRangePositive",
+"description":"中控屏 / Control Screen Angle Range Positive",
+"domain":"ControlScreen",
+"propertyId":150994977
+},
+{
+"topic":"ControlScreen/ControlScreenCalibration",
+"description":"中控屏 / Control Screen Calibration",
+"domain":"ControlScreen",
+"propertyId":150995049
+},
+{
+"topic":"ControlScreen/ControlScreenLight",
+"description":"中控屏 / Control Screen Light",
+"domain":"ControlScreen",
+"propertyId":150995011
+},
+{
+"topic":"ControlScreen/ControlScreenMotorError",
+"description":"中控屏 / Control Screen Motor Error",
+"domain":"ControlScreen",
+"propertyId":150995012
+},
+{
+"topic":"ControlScreen/ControlScreenMotorSync",
+"description":"中控屏 / Control Screen Motor Sync",
+"domain":"ControlScreen",
+"propertyId":150994976
+},
+{
+"topic":"ControlScreen/ControlScreenMotorWakeup",
+"description":"中控屏 / Control Screen Motor Wakeup",
+"domain":"ControlScreen",
+"propertyId":150994975
+},
+{
+"topic":"ControlScreen/ICScreenLight",
+"description":"中控屏 / ICScreen Light",
+"domain":"ControlScreen",
+"propertyId":150995021
+},
+{
+"topic":"ControlScreen/ScreenLight/Set",
+"description":"中控屏 / Screen Light / Set",
+"domain":"ControlScreen",
+"propertyId":754974725
+},
+{
+"topic":"DMS/BioassayAcReq",
+"description":"驾驶员监测 / Bioassay Ac Req",
+"domain":"DMS",
+"propertyId":251658283
+},
+{
+"topic":"DMS/BioassayStatus",
+"description":"驾驶员监测 / Bioassay Status",
+"domain":"DMS",
+"propertyId":251658285
+},
+{
+"topic":"DMS/BioassayWindowReq",
+"description":"驾驶员监测 / Bioassay Window Req",
+"domain":"DMS",
+"propertyId":251658284
+},
+{
+"topic":"DMS/CallingDetectSwitch",
+"description":"驾驶员监测 / Calling Detect Switch",
+"domain":"DMS",
+"propertyId":251658270
+},
+{
+"topic":"DMS/CheckLicense",
+"description":"驾驶员监测 / Check License",
+"domain":"DMS",
+"propertyId":251658241
+},
+{
+"topic":"DMS/DeleteAllFace",
+"description":"驾驶员监测 / Delete All Face",
+"domain":"DMS",
+"propertyId":251658246
+},
+{
+"topic":"DMS/DeleteFaceid",
+"description":"驾驶员监测 / Delete Faceid",
+"domain":"DMS",
+"propertyId":251658245
+},
+{
+"topic":"DMS/DetectedStatus",
+"description":"驾驶员监测 / Detected Status",
+"domain":"DMS",
+"propertyId":251658288
+},
+{
+"topic":"DMS/DistractionDetectSwitch",
+"description":"驾驶员监测 / Distraction Detect Switch",
+"domain":"DMS",
+"propertyId":251658253
+},
+{
+"topic":"DMS/DistractionSts",
+"description":"驾驶员监测 / Distraction Sts",
+"domain":"DMS",
+"propertyId":null
+},
+{
+"topic":"DMS/DrinkingDetectSwitch",
+"description":"驾驶员监测 / Drinking Detect Switch",
+"domain":"DMS",
+"propertyId":251658269
+},
+{
+"topic":"DMS/FaceDetectSwitch",
+"description":"驾驶员监测 / Face Detect Switch",
+"domain":"DMS",
+"propertyId":251658260
+},
+{
+"topic":"DMS/FaceRecognizeKeyEvent",
+"description":"驾驶员监测 / Face Recognize Key Event",
+"domain":"DMS",
+"propertyId":251658277
+},
+{
+"topic":"DMS/FaceRegister",
+"description":"驾驶员监测 / Face Register",
+"domain":"DMS",
+"propertyId":251658272
+},
+{
+"topic":"DMS/FaceRegisterChime",
+"description":"驾驶员监测 / Face Register Chime",
+"domain":"DMS",
+"propertyId":251658289
+},
+{
+"topic":"DMS/FaceRegisterKeyEvent",
+"description":"驾驶员监测 / Face Register Key Event",
+"domain":"DMS",
+"propertyId":251658276
+},
+{
+"topic":"DMS/FaceRegisterNotice",
+"description":"驾驶员监测 / Face Register Notice",
+"domain":"DMS",
+"propertyId":251658275
+},
+{
+"topic":"DMS/FaceRegisterStatus",
+"description":"驾驶员监测 / Face Register Status",
+"domain":"DMS",
+"propertyId":251658274
+},
+{
+"topic":"DMS/FatigueDetectDuration",
+"description":"驾驶员监测 / Fatigue Detect Duration",
+"domain":"DMS",
+"propertyId":251658292
+},
+{
+"topic":"DMS/FatigueDetectDurationOut",
+"description":"驾驶员监测 / Fatigue Detect Duration Out",
+"domain":"DMS",
+"propertyId":251658293
+},
+{
+"topic":"DMS/FatigueDetectSwitch",
+"description":"驾驶员监测 / Fatigue Detect Switch",
+"domain":"DMS",
+"propertyId":251658252
+},
+{
+"topic":"DMS/FatigueSts",
+"description":"驾驶员监测 / Fatigue Sts",
+"domain":"DMS",
+"propertyId":null
+},
+{
+"topic":"DMS/GestureDetected",
+"description":"驾驶员监测 / Gesture Detected",
+"domain":"DMS",
+"propertyId":251658259
+},
+{
+"topic":"DMS/GestureDetectSwitch",
+"description":"驾驶员监测 / Gesture Detect Switch",
+"domain":"DMS",
+"propertyId":251658258
+},
+{
+"topic":"DMS/GestureStudy",
+"description":"驾驶员监测 / Gesture Study",
+"domain":"DMS",
+"propertyId":251658268
+},
+{
+"topic":"DMS/GetFaceidNum",
+"description":"驾驶员监测 / Get Faceid Num",
+"domain":"DMS",
+"propertyId":251658247
+},
+{
+"topic":"DMS/KeyEvent",
+"description":"驾驶员监测 / Key Event",
+"domain":"DMS",
+"propertyId":251658273
+},
+{
+"topic":"DMS/LiveDetectActive",
+"description":"驾驶员监测 / Live Detect Active",
+"domain":"DMS",
+"propertyId":251658286
+},
+{
+"topic":"DMS/LiveDetectedStatus",
+"description":"驾驶员监测 / Live Detected Status",
+"domain":"DMS",
+"propertyId":251658287
+},
+{
+"topic":"DMS/LiveDetectSwitch",
+"description":"驾驶员监测 / Live Detect Switch",
+"domain":"DMS",
+"propertyId":251658254
+},
+{
+"topic":"DMS/MatchFaceid",
+"description":"驾驶员监测 / Match Faceid",
+"domain":"DMS",
+"propertyId":251658244
+},
+{
+"topic":"DMS/QnxReply",
+"description":"驾驶员监测 / QNX Reply",
+"domain":"DMS",
+"propertyId":251658251
+},
+{
+"topic":"DMS/RegisterFaceid",
+"description":"驾驶员监测 / Register Faceid",
+"domain":"DMS",
+"propertyId":251658243
+},
+{
+"topic":"DMS/ReplyLicense",
+"description":"驾驶员监测 / Reply License",
+"domain":"DMS",
+"propertyId":251658242
+},
+{
+"topic":"DMS/SmokeMode",
+"description":"驾驶员监测 / Smoke Mode",
+"domain":"DMS",
+"propertyId":251658278
+},
+{
+"topic":"DMS/SmokeModeAcoustWarn",
+"description":"驾驶员监测 / Smoke Mode Acoust Warn",
+"domain":"DMS",
+"propertyId":251658280
+},
+{
+"topic":"DMS/SmokeModeAirClean",
+"description":"驾驶员监测 / Smoke Mode Air Clean",
+"domain":"DMS",
+"propertyId":251658281
+},
+{
+"topic":"DMS/SmokeModeWindowDown",
+"description":"驾驶员监测 / Smoke Mode Window Down",
+"domain":"DMS",
+"propertyId":251658279
+},
+{
+"topic":"DMS/SmokeSts",
+"description":"驾驶员监测 / Smoke Sts",
+"domain":"DMS",
+"propertyId":null
+},
+{
+"topic":"DMS/SmokingDetectSwitch",
+"description":"驾驶员监测 / Smoking Detect Switch",
+"domain":"DMS",
+"propertyId":251658271
+},
+{
+"topic":"DMS/Stop",
+"description":"驾驶员监测 / Stop",
+"domain":"DMS",
+"propertyId":251658248
+},
+{
+"topic":"DMS/Test",
+"description":"驾驶员监测 / Test",
+"domain":"DMS",
+"propertyId":251658249
+},
+{
+"topic":"DMS/UiSetting",
+"description":"驾驶员监测 / Ui Setting",
+"domain":"DMS",
+"propertyId":251658250
+},
+{
+"topic":"DMS/VisionSdkSwitch",
+"description":"驾驶员监测 / Vision Sdk Switch",
+"domain":"DMS",
+"propertyId":null
+},
+{
+"topic":"Diagnosis/VehicleDiagnosisNotification",
+"description":"诊断 / Vehicle Diagnosis Notification",
+"domain":"Diagnosis",
+"propertyId":150995023
+},
+{
+"topic":"Diagnosis/VehicleDiagnosisRequest",
+"description":"诊断 / Vehicle Diagnosis Request",
+"domain":"Diagnosis",
+"propertyId":150995022
+},
+{
+"topic":"DidControlRgbShow",
+"description":"Did Control Rgb Show",
+"domain":"DidControlRgbShow",
+"propertyId":721420290
+},
+{
+"topic":"Display/InstantPower",
+"description":"显示 / 瞬时功率",
+"domain":"Display",
+"propertyId":null
+},
+{
+"topic":"Display/InstantPowerPercent",
+"description":"显示 / 瞬时功率百分比",
+"domain":"Display",
+"propertyId":null
+},
+{
+"topic":"Driving/ChassisModeset",
+"description":"驾驶 / Chassis Modeset",
+"domain":"Driving",
+"propertyId":67108921
+},
+{
+"topic":"Driving/DrvAutoConvenient",
+"description":"驾驶 / Drv Auto Convenient",
+"domain":"Driving",
+"propertyId":67108907
+},
+{
+"topic":"Driving/DrvComfortParking",
+"description":"驾驶 / Drv Comfort Parking",
+"domain":"Driving",
+"propertyId":67108906
+},
+{
+"topic":"Driving/DrvCoolLiquid",
+"description":"驾驶 / Drv Cool Liquid",
+"domain":"Driving",
+"propertyId":67108911
+},
+{
+"topic":"Driving/DrvEpsModeset",
+"description":"驾驶 / Drv Eps Modeset",
+"domain":"Driving",
+"propertyId":67108919
+},
+{
+"topic":"Driving/DrvHighWay",
+"description":"驾驶 / Drv High Way",
+"domain":"Driving",
+"propertyId":67108905
+},
+{
+"topic":"Driving/DrvManualConvenient",
+"description":"驾驶 / Drv Manual Convenient",
+"domain":"Driving",
+"propertyId":67108908
+},
+{
+"topic":"Driving/PROPMODESET",
+"description":"驾驶 / PROPMODESET",
+"domain":"Driving",
+"propertyId":67108920
+},
+{
+"topic":"Driving/SuspensionAdjustStatus",
+"description":"驾驶 / Suspension Adjust Status",
+"domain":"Driving",
+"propertyId":67108909
+},
+{
+"topic":"Driving/SuspensionCurrentLevel",
+"description":"驾驶 / Suspension Current Level",
+"domain":"Driving",
+"propertyId":67108912
+},
+{
+"topic":"Driving/SuspensionMaintain",
+"description":"驾驶 / Suspension Maintain",
+"domain":"Driving",
+"propertyId":67108910
+},
+{
+"topic":"DrivingInfo/AccPedal",
+"description":"行车信息 / ACC Pedal",
+"domain":"DrivingInfo",
+"propertyId":67108954
+},
+{
+"topic":"DrivingInfo/AccumulativeAverageSpeed",
+"description":"行车信息 / Accumulative Average Speed",
+"domain":"DrivingInfo",
+"propertyId":67108900
+},
+{
+"topic":"DrivingInfo/AccumulativeDriveRange",
+"description":"行车信息 / Accumulative Drive Range",
+"domain":"DrivingInfo",
+"propertyId":67108877
+},
+{
+"topic":"DrivingInfo/AccumulativeDriveTime",
+"description":"行车信息 / Accumulative Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108890
+},
+{
+"topic":"DrivingInfo/BreakPositon",
+"description":"行车信息 / Break Positon",
+"domain":"DrivingInfo",
+"propertyId":67108960
+},
+{
+"topic":"DrivingInfo/ControlLock",
+"description":"行车信息 / Control Lock",
+"domain":"DrivingInfo",
+"propertyId":67108974
+},
+{
+"topic":"DrivingInfo/DepartureReminder",
+"description":"行车信息 / Departure Reminder",
+"domain":"DrivingInfo",
+"propertyId":67108964
+},
+{
+"topic":"DrivingInfo/DrivingInfoType",
+"description":"行车信息 / Driving Info Type",
+"domain":"DrivingInfo",
+"propertyId":67108876
+},
+{
+"topic":"DrivingInfo/DrivingMode",
+"description":"行车信息 / 驾驶模式",
+"domain":"DrivingInfo",
+"propertyId":67108870
+},
+{
+"topic":"DrivingInfo/DrivingModeExchange",
+"description":"行车信息 / Driving Mode Exchange",
+"domain":"DrivingInfo",
+"propertyId":67108979
+},
+{
+"topic":"DrivingInfo/DrivingModeOut",
+"description":"行车信息 / Driving Mode Out",
+"domain":"DrivingInfo",
+"propertyId":67108978
+},
+{
+"topic":"DrivingInfo/EnergyMode",
+"description":"行车信息 / Energy Mode",
+"domain":"DrivingInfo",
+"propertyId":83886129
+},
+{
+"topic":"DrivingInfo/EnginePower",
+"description":"行车信息 / 发动机功率",
+"domain":"DrivingInfo",
+"propertyId":83886128
+},
+{
+"topic":"DrivingInfo/EVDriveCycleAverageConsumption",
+"description":"行车信息 / 电驱循环平均能耗",
+"domain":"DrivingInfo",
+"propertyId":67108951
+},
+{
+"topic":"DrivingInfo/EVLastChargeAverageConsumption",
+"description":"行车信息 / 上次充电平均能耗",
+"domain":"DrivingInfo",
+"propertyId":67108952
+},
+{
+"topic":"DrivingInfo/EVLastChargeDriveRange",
+"description":"行车信息 / 上次充电行驶里程",
+"domain":"DrivingInfo",
+"propertyId":67108942
+},
+{
+"topic":"DrivingInfo/EVLastChargeDriveTime",
+"description":"行车信息 / 上次充电行驶时长",
+"domain":"DrivingInfo",
+"propertyId":67108947
+},
+{
+"topic":"DrivingInfo/EVLongAverageConsumption",
+"description":"行车信息 / 长期平均电耗",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/EVLongDriveRange",
+"description":"行车信息 / 长期纯电续航",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/EVTotalAverageConsumption",
+"description":"行车信息 / EVTotal Average Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108948
+},
+{
+"topic":"DrivingInfo/EVTotalDriveRange",
+"description":"行车信息 / 总纯电续航",
+"domain":"DrivingInfo",
+"propertyId":67108938
+},
+{
+"topic":"DrivingInfo/EVTotalDriveTime",
+"description":"行车信息 / EVTotal Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108943
+},
+{
+"topic":"DrivingInfo/EVTripAAverageConsumption",
+"description":"行车信息 / Trip A 平均电耗",
+"domain":"DrivingInfo",
+"propertyId":67108949
+},
+{
+"topic":"DrivingInfo/EVTripADriveRange",
+"description":"行车信息 / EVTrip ADrive Range",
+"domain":"DrivingInfo",
+"propertyId":67108939
+},
+{
+"topic":"DrivingInfo/EVTripADriveTime",
+"description":"行车信息 / EVTrip ADrive Time",
+"domain":"DrivingInfo",
+"propertyId":67108945
+},
+{
+"topic":"DrivingInfo/EVTripBAverageConsumption",
+"description":"行车信息 / EVTrip BAverage Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108950
+},
+{
+"topic":"DrivingInfo/EVTripBDriveRange",
+"description":"行车信息 / EVTrip BDrive Range",
+"domain":"DrivingInfo",
+"propertyId":67108940
+},
+{
+"topic":"DrivingInfo/EVTripBDriveTime",
+"description":"行车信息 / EVTrip BDrive Time",
+"domain":"DrivingInfo",
+"propertyId":67108946
+},
+{
+"topic":"DrivingInfo/EVTripDriveRange",
+"description":"行车信息 / 单次纯电续航",
+"domain":"DrivingInfo",
+"propertyId":67108941
+},
+{
+"topic":"DrivingInfo/EVTripDriveTime",
+"description":"行车信息 / 单次纯电时长",
+"domain":"DrivingInfo",
+"propertyId":67108944
+},
+{
+"topic":"DrivingInfo/FuelDriveCycleAverageConsumption",
+"description":"行车信息 / Fuel Drive Cycle Average Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108936
+},
+{
+"topic":"DrivingInfo/FuelLastRefuelAverageConsumption",
+"description":"行车信息 / Fuel Last Refuel Average Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108937
+},
+{
+"topic":"DrivingInfo/FuelLastRefuelDriveRange",
+"description":"行车信息 / Fuel Last Refuel Drive Range",
+"domain":"DrivingInfo",
+"propertyId":67108927
+},
+{
+"topic":"DrivingInfo/FuelLastRefuelDriveTime",
+"description":"行车信息 / Fuel Last Refuel Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108932
+},
+{
+"topic":"DrivingInfo/FuelLongAverageConsumption",
+"description":"行车信息 / 长期平均油耗",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/FuelLongDriveRange",
+"description":"行车信息 / 长期燃油续航",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/FuelTotalAverageConsumption",
+"description":"行车信息 / Fuel Total Average Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108933
+},
+{
+"topic":"DrivingInfo/FuelTotalDriveRange",
+"description":"行车信息 / 燃油总续航",
+"domain":"DrivingInfo",
+"propertyId":67108923
+},
+{
+"topic":"DrivingInfo/FuelTotalDriveTime",
+"description":"行车信息 / Fuel Total Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108928
+},
+{
+"topic":"DrivingInfo/FuelTripAAverageConsumption",
+"description":"行车信息 / Fuel Trip AAverage Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108934
+},
+{
+"topic":"DrivingInfo/FuelTripADriveRange",
+"description":"行车信息 / Fuel Trip ADrive Range",
+"domain":"DrivingInfo",
+"propertyId":67108924
+},
+{
+"topic":"DrivingInfo/FuelTripADriveTime",
+"description":"行车信息 / Fuel Trip ADrive Time",
+"domain":"DrivingInfo",
+"propertyId":67108929
+},
+{
+"topic":"DrivingInfo/FuelTripBAverageConsumption",
+"description":"行车信息 / Fuel Trip BAverage Consumption",
+"domain":"DrivingInfo",
+"propertyId":67108935
+},
+{
+"topic":"DrivingInfo/FuelTripBDriveRange",
+"description":"行车信息 / Fuel Trip BDrive Range",
+"domain":"DrivingInfo",
+"propertyId":67108925
+},
+{
+"topic":"DrivingInfo/FuelTripBDriveTime",
+"description":"行车信息 / Fuel Trip BDrive Time",
+"domain":"DrivingInfo",
+"propertyId":67108930
+},
+{
+"topic":"DrivingInfo/FuelTripDriveRange",
+"description":"行车信息 / Fuel Trip Drive Range",
+"domain":"DrivingInfo",
+"propertyId":67108926
+},
+{
+"topic":"DrivingInfo/FuelTripDriveTime",
+"description":"行车信息 / Fuel Trip Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108931
+},
+{
+"topic":"DrivingInfo/Gear",
+"description":"行车信息 / 档位",
+"domain":"DrivingInfo",
+"propertyId":67108874
+},
+{
+"topic":"DrivingInfo/IntelligentAvoidance",
+"description":"行车信息 / Intelligent Avoidance",
+"domain":"DrivingInfo",
+"propertyId":67108968
+},
+{
+"topic":"DrivingInfo/IntelligentSpeedControl",
+"description":"行车信息 / Intelligent Speed Control",
+"domain":"DrivingInfo",
+"propertyId":67108965
+},
+{
+"topic":"DrivingInfo/LaneAssistIntervention",
+"description":"行车信息 / Lane Assist Intervention",
+"domain":"DrivingInfo",
+"propertyId":67108961
+},
+{
+"topic":"DrivingInfo/LaneAssistWarning",
+"description":"行车信息 / Lane Assist Warning",
+"domain":"DrivingInfo",
+"propertyId":67108969
+},
+{
+"topic":"DrivingInfo/Language",
+"description":"行车信息 / 语言",
+"domain":"DrivingInfo",
+"propertyId":67108956
+},
+{
+"topic":"DrivingInfo/MaintenanceMileage",
+"description":"行车信息 / Maintenance Mileage",
+"domain":"DrivingInfo",
+"propertyId":150995036
+},
+{
+"topic":"DrivingInfo/MaintenanceNotice",
+"description":"行车信息 / Maintenance Notice",
+"domain":"DrivingInfo",
+"propertyId":150995035
+},
+{
+"topic":"DrivingInfo/MaintenanceTime",
+"description":"行车信息 / Maintenance Time",
+"domain":"DrivingInfo",
+"propertyId":150995037
+},
+{
+"topic":"DrivingInfo/MotorSpeed",
+"description":"行车信息 / Motor Speed",
+"domain":"DrivingInfo",
+"propertyId":83886140
+},
+{
+"topic":"DrivingInfo/Odometer/Total",
+"description":"行车信息 / 里程 / 总计",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/Odometer/TripA",
+"description":"行车信息 / 里程 / Trip A",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/Odometer/TripB",
+"description":"行车信息 / 里程 / Trip B",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/PowerStatus",
+"description":"行车信息 / Power Status",
+"domain":"DrivingInfo",
+"propertyId":67108891
+},
+{
+"topic":"DrivingInfo/RealPowerStatus",
+"description":"行车信息 / 实际动力状态",
+"domain":"DrivingInfo",
+"propertyId":null
+},
+{
+"topic":"DrivingInfo/RearApproachWarning",
+"description":"行车信息 / Rear Approach Warning",
+"domain":"DrivingInfo",
+"propertyId":67108962
+},
+{
+"topic":"DrivingInfo/RearCrossCollisionWarning",
+"description":"行车信息 / Rear Cross Collision Warning",
+"domain":"DrivingInfo",
+"propertyId":67108963
+},
+{
+"topic":"DrivingInfo/RemainingMileageMode",
+"description":"行车信息 / Remaining Mileage Mode",
+"domain":"DrivingInfo",
+"propertyId":67108953
+},
+{
+"topic":"DrivingInfo/ResetTotalDrivingInfo",
+"description":"行车信息 / Reset Total Driving Info",
+"domain":"DrivingInfo",
+"propertyId":67108957
+},
+{
+"topic":"DrivingInfo/ResetTripA",
+"description":"行车信息 / Reset Trip A",
+"domain":"DrivingInfo",
+"propertyId":67108958
+},
+{
+"topic":"DrivingInfo/ResetTripB",
+"description":"行车信息 / Reset Trip B",
+"domain":"DrivingInfo",
+"propertyId":67108959
+},
+{
+"topic":"DrivingInfo/Speed",
+"description":"行车信息 / 车速",
+"domain":"DrivingInfo",
+"propertyId":67108875
+},
+{
+"topic":"DrivingInfo/SpeedUnit",
+"description":"行车信息 / Speed Unit",
+"domain":"DrivingInfo",
+"propertyId":67108872
+},
+{
+"topic":"DrivingInfo/SteeringWheelAngle",
+"description":"行车信息 / 方向盘角度",
+"domain":"DrivingInfo",
+"propertyId":67108887
+},
+{
+"topic":"DrivingInfo/Theme",
+"description":"行车信息 / 主题",
+"domain":"DrivingInfo",
+"propertyId":50331703
+},
+{
+"topic":"DrivingInfo/TotalDriveDistance",
+"description":"行车信息 / 总行驶距离",
+"domain":"DrivingInfo",
+"propertyId":67108883
+},
+{
+"topic":"DrivingInfo/TotalDriveTime",
+"description":"行车信息 / Total Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108884
+},
+{
+"topic":"DrivingInfo/TrafficSignalRecognition",
+"description":"行车信息 / Traffic Signal Recognition",
+"domain":"DrivingInfo",
+"propertyId":67108967
+},
+{
+"topic":"DrivingInfo/TrafficSignRecognition",
+"description":"行车信息 / Traffic Sign Recognition",
+"domain":"DrivingInfo",
+"propertyId":67108966
+},
+{
+"topic":"DrivingInfo/TripAAverageSpeed",
+"description":"行车信息 / Trip AAverage Speed",
+"domain":"DrivingInfo",
+"propertyId":67108980
+},
+{
+"topic":"DrivingInfo/TripAverageSpeed",
+"description":"行车信息 / Trip Average Speed",
+"domain":"DrivingInfo",
+"propertyId":67108889
+},
+{
+"topic":"DrivingInfo/TripBAverageSpeed",
+"description":"行车信息 / Trip BAverage Speed",
+"domain":"DrivingInfo",
+"propertyId":67108981
+},
+{
+"topic":"DrivingInfo/TripConsumptionUnit",
+"description":"行车信息 / Trip Consumption Unit",
+"domain":"DrivingInfo",
+"propertyId":67108922
+},
+{
+"topic":"DrivingInfo/TripDistantUnit",
+"description":"行车信息 / Trip Distant Unit",
+"domain":"DrivingInfo",
+"propertyId":67108873
+},
+{
+"topic":"DrivingInfo/TripDriveRange",
+"description":"行车信息 / Trip Drive Range",
+"domain":"DrivingInfo",
+"propertyId":67108898
+},
+{
+"topic":"DrivingInfo/TripDriveTime",
+"description":"行车信息 / Trip Drive Time",
+"domain":"DrivingInfo",
+"propertyId":67108897
+},
+{
+"topic":"DrivingInfo/TripElectricUnit",
+"description":"行车信息 / Trip Electric Unit",
+"domain":"DrivingInfo",
+"propertyId":67108982
+},
+{
+"topic":"DrivingInfo/V2xEnable",
+"description":"行车信息 / V 2 x Enable",
+"domain":"DrivingInfo",
+"propertyId":218103881
+},
+{
+"topic":"DrivingInfo/WindowLock",
+"description":"行车信息 / 车窗锁",
+"domain":"DrivingInfo",
+"propertyId":67108973
+},
+{
+"topic":"EnergyInfo/ACChargeCurrentLimit",
+"description":"能源信息 / ACCharge Current Limit",
+"domain":"EnergyInfo",
+"propertyId":83886099
+},
+{
+"topic":"EnergyInfo/AverageEnergyConsumption",
+"description":"能源信息 / Average Energy Consumption",
+"domain":"EnergyInfo",
+"propertyId":83886155
+},
+{
+"topic":"EnergyInfo/BatteryHeatingActiveStatus",
+"description":"能源信息 / 电池加热激活状态",
+"domain":"EnergyInfo",
+"propertyId":83886168
+},
+{
+"topic":"EnergyInfo/BatteryHeatingRemainTime",
+"description":"能源信息 / 电池加热剩余时间（兼容映射到：车身信息 / 电池加热剩余时间）",
+"domain":"EnergyInfo",
+"propertyId":83886145
+},
+{
+"topic":"EnergyInfo/BatterySOC",
+"description":"能源信息 / Battery SOC",
+"domain":"EnergyInfo",
+"propertyId":83886148
+},
+{
+"topic":"EnergyInfo/BatterySOCStatus",
+"description":"能源信息 / Battery SOCStatus",
+"domain":"EnergyInfo",
+"propertyId":83886147
+},
+{
+"topic":"EnergyInfo/BatteryTempratureMin",
+"description":"能源信息 / 电池最低温度",
+"domain":"EnergyInfo",
+"propertyId":83886169
+},
+{
+"topic":"EnergyInfo/CdcDataTskGin",
+"description":"能源信息 / CDC Data Tsk Gin",
+"domain":"EnergyInfo",
+"propertyId":null
+},
+{
+"topic":"EnergyInfo/ChargeConnectLamp",
+"description":"能源信息 / Charge Connect Lamp",
+"domain":"EnergyInfo",
+"propertyId":83886153
+},
+{
+"topic":"EnergyInfo/ChargeCurrent",
+"description":"能源信息 / 充电电流",
+"domain":"EnergyInfo",
+"propertyId":83886092
+},
+{
+"topic":"EnergyInfo/ChargeIncreasedRange",
+"description":"能源信息 / 充电增加续航",
+"domain":"EnergyInfo",
+"propertyId":83886090
+},
+{
+"topic":"EnergyInfo/ChargekWh",
+"description":"能源信息 / Chargek Wh",
+"domain":"EnergyInfo",
+"propertyId":83886089
+},
+{
+"topic":"EnergyInfo/ChargePower",
+"description":"能源信息 / 充电功率",
+"domain":"EnergyInfo",
+"propertyId":83886093
+},
+{
+"topic":"EnergyInfo/ChargeRemainTime",
+"description":"能源信息 / 充电剩余时间",
+"domain":"EnergyInfo",
+"propertyId":83886094
+},
+{
+"topic":"EnergyInfo/ChargeSocThreshold",
+"description":"能源信息 / Charge SOC Threshold",
+"domain":"EnergyInfo",
+"propertyId":83886087
+},
+{
+"topic":"EnergyInfo/ChargeState",
+"description":"能源信息 / 充电状态",
+"domain":"EnergyInfo",
+"propertyId":83886151
+},
+{
+"topic":"EnergyInfo/ChargeStateLamp",
+"description":"能源信息 / Charge State Lamp",
+"domain":"EnergyInfo",
+"propertyId":83886152
+},
+{
+"topic":"EnergyInfo/ChargeStatus",
+"description":"能源信息 / 充电状态",
+"domain":"EnergyInfo",
+"propertyId":83886085
+},
+{
+"topic":"EnergyInfo/ChargeType",
+"description":"能源信息 / 充电类型",
+"domain":"EnergyInfo",
+"propertyId":83886088
+},
+{
+"topic":"EnergyInfo/ChargeVoltage",
+"description":"能源信息 / Charge Voltage",
+"domain":"EnergyInfo",
+"propertyId":83886091
+},
+{
+"topic":"EnergyInfo/DischargeCurrent",
+"description":"能源信息 / Discharge Current",
+"domain":"EnergyInfo",
+"propertyId":83886107
+},
+{
+"topic":"EnergyInfo/DischargePower",
+"description":"能源信息 / 放电功率",
+"domain":"EnergyInfo",
+"propertyId":83886163
+},
+{
+"topic":"EnergyInfo/DischargeSocThreshold",
+"description":"能源信息 / Discharge SOC Threshold",
+"domain":"EnergyInfo",
+"propertyId":83886103
+},
+{
+"topic":"EnergyInfo/DischargeStatus",
+"description":"能源信息 / 放电状态",
+"domain":"EnergyInfo",
+"propertyId":83886162
+},
+{
+"topic":"EnergyInfo/DischargeVoltage",
+"description":"能源信息 / 放电电压",
+"domain":"EnergyInfo",
+"propertyId":83886106
+},
+{
+"topic":"EnergyInfo/DRVMAXFUELCONSUMPTIONMODESW",
+"description":"能源信息 / DRVMAXFUELCONSUMPTIONMODESW",
+"domain":"EnergyInfo",
+"propertyId":67108917
+},
+{
+"topic":"EnergyInfo/DRVSOCSET",
+"description":"能源信息 / DRVSOCSET",
+"domain":"EnergyInfo",
+"propertyId":67108918
+},
+{
+"topic":"EnergyInfo/EnergyConsumptionModel",
+"description":"能源信息 / Energy Consumption Model",
+"domain":"EnergyInfo",
+"propertyId":83886126
+},
+{
+"topic":"EnergyInfo/EnergyManagementMode",
+"description":"能源信息 / Energy Management Mode",
+"domain":"EnergyInfo",
+"propertyId":67108885
+},
+{
+"topic":"EnergyInfo/EnergyManagementModeMemory",
+"description":"能源信息 / Energy Management Mode Memory",
+"domain":"EnergyInfo",
+"propertyId":67108913
+},
+{
+"topic":"EnergyInfo/EnergyRecoveryMode",
+"description":"能源信息 / Energy Recovery Mode",
+"domain":"EnergyInfo",
+"propertyId":67108868
+},
+{
+"topic":"EnergyInfo/EngineStatus",
+"description":"能源信息 / Engine Status",
+"domain":"EnergyInfo",
+"propertyId":83886146
+},
+{
+"topic":"EnergyInfo/FuelLevel",
+"description":"能源信息 / Fuel Level",
+"domain":"EnergyInfo",
+"propertyId":83886170
+},
+{
+"topic":"EnergyInfo/FuelPercent",
+"description":"能源信息 / 燃油百分比",
+"domain":"EnergyInfo",
+"propertyId":83886130
+},
+{
+"topic":"EnergyInfo/FuelResidualRange",
+"description":"能源信息 / Fuel Residual Range",
+"domain":"EnergyInfo",
+"propertyId":83886131
+},
+{
+"topic":"EnergyInfo/HighVoltBatteryCurrent",
+"description":"能源信息 / High Volt Battery Current",
+"domain":"EnergyInfo",
+"propertyId":83886082
+},
+{
+"topic":"EnergyInfo/HighVoltBatteryVoltage",
+"description":"能源信息 / High Volt Battery Voltage",
+"domain":"EnergyInfo",
+"propertyId":83886081
+},
+{
+"topic":"EnergyInfo/HydrogenPercent",
+"description":"能源信息 / Hydrogen Percent",
+"domain":"EnergyInfo",
+"propertyId":83886132
+},
+{
+"topic":"EnergyInfo/HydrogenRemainRange",
+"description":"能源信息 / Hydrogen Remain Range",
+"domain":"EnergyInfo",
+"propertyId":83886133
+},
+{
+"topic":"EnergyInfo/KeyBatteryLevel",
+"description":"能源信息 / Key Battery Level",
+"domain":"EnergyInfo",
+"propertyId":83886134
+},
+{
+"topic":"EnergyInfo/LowVoltBatteryCurrent",
+"description":"能源信息 / Low Volt Battery Current",
+"domain":"EnergyInfo",
+"propertyId":83886084
+},
+{
+"topic":"EnergyInfo/LowVoltBatteryVoltage",
+"description":"能源信息 / Low Volt Battery Voltage",
+"domain":"EnergyInfo",
+"propertyId":83886083
+},
+{
+"topic":"EnergyInfo/MAXFUELCONSUMPTIONSW",
+"description":"能源信息 / MAXFUELCONSUMPTIONSW",
+"domain":"EnergyInfo",
+"propertyId":67108916
+},
+{
+"topic":"EnergyInfo/PowerBatteryWorkingMode",
+"description":"能源信息 / 动力电池工作模式",
+"domain":"EnergyInfo",
+"propertyId":83886167
+},
+{
+"topic":"EnergyInfo/PowerConsumption",
+"description":"能源信息 / Power Consumption",
+"domain":"EnergyInfo",
+"propertyId":67108878
+},
+{
+"topic":"EnergyInfo/PowerFlowDirection",
+"description":"能源信息 / 能量流向",
+"domain":"EnergyInfo",
+"propertyId":83886127
+},
+{
+"topic":"EnergyInfo/RemainingMileage",
+"description":"能源信息 / Remaining Mileage",
+"domain":"EnergyInfo",
+"propertyId":83886164
+},
+{
+"topic":"EnergyInfo/RemainingMileageStandard",
+"description":"能源信息 / Remaining Mileage Standard",
+"domain":"EnergyInfo",
+"propertyId":83886165
+},
+{
+"topic":"EnergyInfo/RemoteStartReq",
+"description":"能源信息 / Remote Start Req",
+"domain":"EnergyInfo",
+"propertyId":83886149
+},
+{
+"topic":"EnergyInfo/ResidualEnergyDisplayMode",
+"description":"能源信息 / 剩余能量显示模式",
+"domain":"EnergyInfo",
+"propertyId":83886125
+},
+{
+"topic":"EnergyInfo/ResidualRange",
+"description":"能源信息 / 剩余续航",
+"domain":"EnergyInfo",
+"propertyId":83886135
+},
+{
+"topic":"EnergyInfo/ResidualRangeBy10km",
+"description":"能源信息 / Residual Range By 10 km",
+"domain":"EnergyInfo",
+"propertyId":83886136
+},
+{
+"topic":"EnergyInfo/ResidualRangeBy25km",
+"description":"能源信息 / Residual Range By 25 km",
+"domain":"EnergyInfo",
+"propertyId":83886137
+},
+{
+"topic":"EnergyInfo/ResidualRangeBy50km",
+"description":"能源信息 / Residual Range By 50 km",
+"domain":"EnergyInfo",
+"propertyId":83886138
+},
+{
+"topic":"EnergyInfo/ScheduledChargeMode",
+"description":"能源信息 / Scheduled Charge Mode",
+"domain":"EnergyInfo",
+"propertyId":83886095
+},
+{
+"topic":"EnergyInfo/ScheduledChargeStartTime",
+"description":"能源信息 / Scheduled Charge Start Time",
+"domain":"EnergyInfo",
+"propertyId":83886096
+},
+{
+"topic":"EnergyInfo/ScheduledChargeStopTime",
+"description":"能源信息 / Scheduled Charge Stop Time",
+"domain":"EnergyInfo",
+"propertyId":83886097
+},
+{
+"topic":"EnergyInfo/ScheduledChargeTime",
+"description":"能源信息 / Scheduled Charge Time",
+"domain":"EnergyInfo",
+"propertyId":83886171
+},
+{
+"topic":"EnergyInfo/ScheduledChargeTimeMode",
+"description":"能源信息 / Scheduled Charge Time Mode",
+"domain":"EnergyInfo",
+"propertyId":83886100
+},
+{
+"topic":"EnergyInfo/SmartEnergyManager",
+"description":"能源信息 / 智能能量管理",
+"domain":"EnergyInfo",
+"propertyId":83886154
+},
+{
+"topic":"EnergyInfo/SocHolding",
+"description":"能源信息 / SOC 保持",
+"domain":"EnergyInfo",
+"propertyId":83886104
+},
+{
+"topic":"EnergyInfo/SocPercent",
+"description":"能源信息 / SOC 百分比",
+"domain":"EnergyInfo",
+"propertyId":83886109
+},
+{
+"topic":"EnergyInfo/SocResidualRange",
+"description":"能源信息 / SOC 剩余续航",
+"domain":"EnergyInfo",
+"propertyId":83886110
+},
+{
+"topic":"EnergyInfo/SoundEqualizerEffectLow",
+"description":"能源信息 / 音效均衡器低频（兼容映射到：媒体 / 音效均衡器低频）",
+"domain":"EnergyInfo",
+"propertyId":117440525
+},
+{
+"topic":"EnergyInfo/UseCarBook",
+"description":"能源信息 / Use Car Book",
+"domain":"EnergyInfo",
+"propertyId":83886150
+},
+{
+"topic":"EngineeringMode/Battery",
+"description":"工程模式 / 电池",
+"domain":"EngineeringMode",
+"propertyId":721420292
+},
+{
+"topic":"EngineeringMode/KeyInput/MFS_Start_Pause",
+"description":"工程模式 / 按键输入 / MFS Start Pause",
+"domain":"EngineeringMode",
+"propertyId":721420294
+},
+{
+"topic":"FactoryTest/ICScreenTest",
+"description":"Factory Test / ICScreen Test",
+"domain":"FactoryTest",
+"propertyId":721420289
+},
+{
+"topic":"Fault/ABS",
+"description":"故障信息 / ABS",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/AirBag",
+"description":"故障信息 / Air Bag",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/BrakeSystem",
+"description":"故障信息 / Brake System",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/Engine",
+"description":"故障信息 / Engine",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/ESC",
+"description":"故障信息 / 车身稳定系统",
+"domain":"Fault",
+"propertyId":167772173
+},
+{
+"topic":"Fault/LowVoltBattery",
+"description":"故障信息 / Low Volt Battery",
+"domain":"Fault",
+"propertyId":184549405
+},
+{
+"topic":"Fault/Motor",
+"description":"故障信息 / Motor",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/ParkingBrake",
+"description":"故障信息 / Parking Brake",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/PowerBattery",
+"description":"故障信息 / Power Battery",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/PowerSystem",
+"description":"故障信息 / Power System",
+"domain":"Fault",
+"propertyId":null
+},
+{
+"topic":"Fault/VehicleBreakdown",
+"description":"故障信息 / Vehicle Breakdown",
+"domain":"Fault",
+"propertyId":184549401
+},
+{
+"topic":"Fault/VehicleSerious",
+"description":"故障信息 / Vehicle Serious",
+"domain":"Fault",
+"propertyId":184549400
+},
+{
+"topic":"Fragrance/Cct",
+"description":"香氛 / Cct",
+"domain":"Fragrance",
+"propertyId":50331701
+},
+{
+"topic":"Fragrance/Name",
+"description":"香氛 / Name",
+"domain":"Fragrance",
+"propertyId":50331720
+},
+{
+"topic":"Fragrance/Status",
+"description":"香氛 / 状态",
+"domain":"Fragrance",
+"propertyId":50331696
+},
+{
+"topic":"Fragrance/Tat",
+"description":"香氛 / Tat",
+"domain":"Fragrance",
+"propertyId":50331700
+},
+{
+"topic":"Front/SeatBelt",
+"description":"前排 / 安全带",
+"domain":"Front",
+"propertyId":null
+},
+{
+"topic":"FuelBar/Notice",
+"description":"Fuel Bar / Notice",
+"domain":"FuelBar",
+"propertyId":184549416
+},
+{
+"topic":"GPS/altitude",
+"description":"GPS / altitude",
+"domain":"GPS",
+"propertyId":null
+},
+{
+"topic":"GPS/bearing",
+"description":"GPS / bearing",
+"domain":"GPS",
+"propertyId":null
+},
+{
+"topic":"GPS/latitude",
+"description":"GPS / latitude",
+"domain":"GPS",
+"propertyId":null
+},
+{
+"topic":"GPS/longitude",
+"description":"GPS / longitude",
+"domain":"GPS",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/ESP_RollerbenchEnable",
+"description":"网关报文 GW_1C2 / ESP Rollerbench Enable",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/ESP_RollerbenchType",
+"description":"网关报文 GW_1C2 / ESP Rollerbench Type",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/EspBrkLiOnReq",
+"description":"网关报文 GW_1C2 / Esp Brk Li On Req",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/EspHdcOperSts",
+"description":"网关报文 GW_1C2 / Esp Hdc Oper Sts",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/EspVehSpd",
+"description":"网关报文 GW_1C2 / Esp 车辆 Spd",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/IBCU_BDC_Status",
+"description":"网关报文 GW_1C2 / IBCU BDC Status",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/IBCU_BrakeDiscHighTempWarning",
+"description":"网关报文 GW_1C2 / IBCU Brake Disc High Temp Warning",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/IbcuBDCAvlblSts",
+"description":"网关报文 GW_1C2 / IBCU BDCAvlbl Sts",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1C2/IbcuHDCAvlblSts",
+"description":"网关报文 GW_1C2 / IBCU HDCAvlbl Sts",
+"domain":"GW_1C2",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/BcuBattNoFuChargReq",
+"description":"网关报文 GW_1E5 / BCU Batt No Fu Charg Req",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/BcuBattPlsHeagStsFb",
+"description":"网关报文 GW_1E5 / BCU Batt Pls Heag Sts Fb",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/BcuBattSocUnderLamp",
+"description":"网关报文 GW_1E5 / BCU Batt SOC Under Lamp",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/BcuDcCharVinSetSts",
+"description":"网关报文 GW_1E5 / BCU Dc Char Vin Set Sts",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/BcuDcTextDispReq",
+"description":"网关报文 GW_1E5 / BCU Dc Text Disp Req",
+"domain":"GW_1E5",
+"propertyId":184549415
+},
+{
+"topic":"GW_1E5/BcuPlsHeatTiRem",
+"description":"网关报文 GW_1E5 / BCU Pls Heat Ti Rem",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/BcuTextDispReq",
+"description":"网关报文 GW_1E5 / BCU Text Disp Req",
+"domain":"GW_1E5",
+"propertyId":184549412
+},
+{
+"topic":"GW_1E5/EmsEngSts",
+"description":"网关报文 GW_1E5 / Ems Eng Sts",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/ItmsACEnergyModSetFb",
+"description":"网关报文 GW_1E5 / Itms ACEnergy Mod Set Fb",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/RmipuPlsHeatgSts",
+"description":"网关报文 GW_1E5 / Rmipu Pls Heatg Sts",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/TmsAcEnvtlT",
+"description":"网关报文 GW_1E5 / Tms Ac Envtl T",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_1E5/TmsOperMod",
+"description":"网关报文 GW_1E5 / Tms Oper Mod",
+"domain":"GW_1E5",
+"propertyId":null
+},
+{
+"topic":"GW_244/ACC_ACCMode",
+"description":"网关报文 GW_244 / ACC 模式",
+"domain":"GW_244",
+"propertyId":null
+},
+{
+"topic":"GW_244/ACC_ADCNotice",
+"description":"网关报文 GW_244 / ACC 提示信息",
+"domain":"GW_244",
+"propertyId":null
+},
+{
+"topic":"GW_244/ACC_AEBActive",
+"description":"网关报文 GW_244 / ACC AEB 激活状态",
+"domain":"GW_244",
+"propertyId":null
+},
+{
+"topic":"GW_244/ACC_EmergencyDataRrdReq",
+"description":"网关报文 GW_244 / ACC 紧急数据请求",
+"domain":"GW_244",
+"propertyId":null
+},
+{
+"topic":"GW_266/BdcFollowGohomeSetSts",
+"description":"网关报文 GW_266 / Bdc Follow Gohome Set Sts",
+"domain":"GW_266",
+"propertyId":null
+},
+{
+"topic":"GW_266/BdcReceptionLampSetSts",
+"description":"网关报文 GW_266 / Bdc Reception Lamp Set Sts",
+"domain":"GW_266",
+"propertyId":null
+},
+{
+"topic":"GW_288/BcmDrvrDoorLckSts",
+"description":"网关报文 GW_288 / BCM Drvr Door Lck Sts",
+"domain":"GW_288",
+"propertyId":null
+},
+{
+"topic":"GW_288/BcmHiBeamSts",
+"description":"网关报文 GW_288 / BCM Hi Beam Sts",
+"domain":"GW_288",
+"propertyId":null
+},
+{
+"topic":"GW_288/BcmLoBeamSts",
+"description":"网关报文 GW_288 / BCM Lo Beam Sts（兼容映射到：灯光 / 近光灯）",
+"domain":"GW_288",
+"propertyId":134217755
+},
+{
+"topic":"GW_288/BcmPassDoorLckSts",
+"description":"网关报文 GW_288 / BCM Pass Door Lck Sts",
+"domain":"GW_288",
+"propertyId":null
+},
+{
+"topic":"GW_288/BdcLeReChildLockSts",
+"description":"网关报文 GW_288 / Bdc Le Re Child Lock Sts",
+"domain":"GW_288",
+"propertyId":null
+},
+{
+"topic":"GW_288/BdcRiReChildLockSts",
+"description":"网关报文 GW_288 / Bdc Ri Re Child Lock Sts",
+"domain":"GW_288",
+"propertyId":null
+},
+{
+"topic":"GW_2A4/LCDAR_BSD_LCAAlert",
+"description":"网关报文 GW_2A4 / LCDAR BSD LCAAlert",
+"domain":"GW_2A4",
+"propertyId":null
+},
+{
+"topic":"GW_2A4/LCDAR_Left_BSD_LCAAlert",
+"description":"网关报文 GW_2A4 / LCDAR Left BSD LCAAlert",
+"domain":"GW_2A4",
+"propertyId":null
+},
+{
+"topic":"GW_2A4/LCDAR_Left_RCTAAlert",
+"description":"网关报文 GW_2A4 / LCDAR Left RCTAAlert",
+"domain":"GW_2A4",
+"propertyId":null
+},
+{
+"topic":"GW_2A4/LCDAR_RCTAAlert",
+"description":"网关报文 GW_2A4 / LCDAR RCTAAlert",
+"domain":"GW_2A4",
+"propertyId":null
+},
+{
+"topic":"GW_2AD/LCDAL_SEAEnableStatus",
+"description":"网关 报文 2AD / LCDAL SEAEnable Status",
+"domain":"GW_2AD",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/LFC_Sector_Dist",
+"description":"网关报文 GW_2E1 / LFC Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/LFM_Sector_Dist",
+"description":"网关报文 GW_2E1 / LFM Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/LRC_Sector_Dist",
+"description":"网关报文 GW_2E1 / LRC Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/LRM_Sector_Dist",
+"description":"网关报文 GW_2E1 / LRM Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/RFM_Sector_Dist",
+"description":"网关报文 GW_2E1 / RFM Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/RRC_Sector_Dist",
+"description":"网关报文 GW_2E1 / RRC Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_2E1/RRM_Sector_Dist",
+"description":"网关报文 GW_2E1 / RRM Sector Dist",
+"domain":"GW_2E1",
+"propertyId":null
+},
+{
+"topic":"GW_307/ACC_DistanceLevel",
+"description":"网关报文 GW_307 / ACC 跟车距离等级",
+"domain":"GW_307",
+"propertyId":null
+},
+{
+"topic":"GW_307/ACC_LngTakeOverReq",
+"description":"网关报文 GW_307 / ACC 纵向 Take Over Req",
+"domain":"GW_307",
+"propertyId":null
+},
+{
+"topic":"GW_307/ACC_SetSpeed",
+"description":"网关报文 GW_307 / ACC Set Speed",
+"domain":"GW_307",
+"propertyId":null
+},
+{
+"topic":"GW_307/ADS_AutoDriveState",
+"description":"网关报文 GW_307 / ADS Auto Drive State",
+"domain":"GW_307",
+"propertyId":null
+},
+{
+"topic":"GW_31A/ACC_HandsOnReq",
+"description":"网关报文 GW_31A / ACC 扶手握持请求",
+"domain":"GW_31A",
+"propertyId":null
+},
+{
+"topic":"GW_31A/ACC_IACCHWAMode",
+"description":"网关报文 GW_31A / ACC/IACC/HWA 模式",
+"domain":"GW_31A",
+"propertyId":null
+},
+{
+"topic":"GW_31A/ACC_LatTakeoverReq",
+"description":"网关报文 GW_31A / ACC 横向 Takeover Req",
+"domain":"GW_31A",
+"propertyId":null
+},
+{
+"topic":"GW_352/BdcTrDoorSetStsFb",
+"description":"网关报文 GW_352 / Bdc Tr Door Set Sts Fb",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmBackFwdAdjstSts",
+"description":"网关报文 GW_352 / DSM Back Fwd Adjst Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmDrvrLegAdjSts",
+"description":"网关报文 GW_352 / DSM Drvr Leg Adj Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmHrzntlAdjstSts",
+"description":"网关报文 GW_352 / DSM Hrzntl Adjst Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmParkMassageStrSts",
+"description":"网关报文 GW_352 / DSM Park Massage Str Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmRespitePosSaveSetFb",
+"description":"网关报文 GW_352 / DSM Respite Pos Save Set Fb",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmSeatAdjSts",
+"description":"网关报文 GW_352 / DSM Seat Adj Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmTextDispReq",
+"description":"网关报文 GW_352 / DSM Text Disp Req",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmVrtclAdjsrSts",
+"description":"网关报文 GW_352 / DSM Vrtcl Adjsr Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmZeroGSts",
+"description":"网关报文 GW_352 / DSM Zero GSts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/DsmZeroSaveSts",
+"description":"网关报文 GW_352 / DSM Zero Save Sts",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_352/PSMBacktTouchTextDispReq",
+"description":"网关报文 GW_352 / PSMBackt Touch Text Disp Req",
+"domain":"GW_352",
+"propertyId":null
+},
+{
+"topic":"GW_36C/SLCM_DriverWinMotor",
+"description":"网关报文 GW_36C / SLCM Driver Win Motor",
+"domain":"GW_36C",
+"propertyId":null
+},
+{
+"topic":"GW_36C/SLCM_FRWinMotor",
+"description":"网关报文 GW_36C / SLCM FRWin Motor",
+"domain":"GW_36C",
+"propertyId":null
+},
+{
+"topic":"GW_36C/SLCM_RLWinMotor",
+"description":"网关报文 GW_36C / SLCM RLWin Motor",
+"domain":"GW_36C",
+"propertyId":null
+},
+{
+"topic":"GW_36C/SLCM_RRWinMotor",
+"description":"网关报文 GW_36C / SLCM RRWin Motor",
+"domain":"GW_36C",
+"propertyId":null
+},
+{
+"topic":"GW_36C/SLCM_WindowSaftySet",
+"description":"网关报文 GW_36C / SLCM Window Safty Set",
+"domain":"GW_36C",
+"propertyId":null
+},
+{
+"topic":"GW_384/BdcReWiprSts",
+"description":"网关报文 GW_384 / Bdc Re Wipr Sts",
+"domain":"GW_384",
+"propertyId":null
+},
+{
+"topic":"GW_384/BdcSrchCarFuncSts",
+"description":"网关报文 GW_384 / Bdc Srch Car Func Sts",
+"domain":"GW_384",
+"propertyId":null
+},
+{
+"topic":"GW_384/PsmParkMassageModSts",
+"description":"网关报文 GW_384 / PSM Park Massage Mod Sts",
+"domain":"GW_384",
+"propertyId":null
+},
+{
+"topic":"GW_39A/LAS_TSREnable",
+"description":"网关报文 GW_39A / LAS TSREnable",
+"domain":"GW_39A",
+"propertyId":null
+},
+{
+"topic":"GW_39A/LAS_TSRHostSpdLimit",
+"description":"网关报文 GW_39A / LAS TSRHost Spd Limit",
+"domain":"GW_39A",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmBackFwdAdjstSts",
+"description":"网关报文 GW_3B1 / PSM Back Fwd Adjst Sts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmHrzntlAdjstSts",
+"description":"网关报文 GW_3B1 / PSM Hrzntl Adjst Sts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmParkMassageStrSts",
+"description":"网关报文 GW_3B1 / PSM Park Massage Str Sts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmRespiteModSeatStorgSts",
+"description":"网关报文 GW_3B1 / PSM Respite Mod Seat Storg Sts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmTVModSvSts",
+"description":"网关报文 GW_3B1 / PSM TVMod Sv Sts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmZeroGSts",
+"description":"网关报文 GW_3B1 / PSM Zero GSts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmZeroResetFb",
+"description":"网关报文 GW_3B1 / PSM Zero Reset Fb",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B1/PsmZeroSaveSts",
+"description":"网关报文 GW_3B1 / PSM Zero Save Sts",
+"domain":"GW_3B1",
+"propertyId":null
+},
+{
+"topic":"GW_3B5/BleChrgPileCnctSetSts",
+"description":"网关报文 GW_3B5 / Ble Chrg Pile Cnct Set Sts",
+"domain":"GW_3B5",
+"propertyId":null
+},
+{
+"topic":"GW_3B5/PsmPassLegAdjSts",
+"description":"网关报文 GW_3B5 / PSM Pass Leg Adj Sts",
+"domain":"GW_3B5",
+"propertyId":null
+},
+{
+"topic":"GW_3B5/PsmTextDispReq",
+"description":"网关报文 GW_3B5 / PSM Text Disp Req",
+"domain":"GW_3B5",
+"propertyId":null
+},
+{
+"topic":"GW_3B5/WLCM_WirelessChargingSetStatus",
+"description":"网关报文 GW_3B5 / WLCM Wireless Charging Set Status",
+"domain":"GW_3B5",
+"propertyId":null
+},
+{
+"topic":"GW_5F1/BdcBattlowUPowerOffDispReq",
+"description":"网关报文 GW_5F1 / Bdc Battlow UPower Off Disp Req",
+"domain":"GW_5F1",
+"propertyId":null
+},
+{
+"topic":"GW_5F1/BdcSeatBeltAuxRecycleSts",
+"description":"网关报文 GW_5F1 / Bdc Seat Belt Aux Recycle Sts",
+"domain":"GW_5F1",
+"propertyId":null
+},
+{
+"topic":"GW_5F1/BdcSeatBeltAuxTightenSts",
+"description":"网关报文 GW_5F1 / Bdc Seat Belt Aux Tighten Sts",
+"domain":"GW_5F1",
+"propertyId":null
+},
+{
+"topic":"GW_5F1/RLSLightSwitchRequest",
+"description":"网关报文 GW_5F1 / RLSLight Switch Request",
+"domain":"GW_5F1",
+"propertyId":null
+},
+{
+"topic":"GW_5F1/RLSWiperSpeed",
+"description":"网关报文 GW_5F1 / RLSWiper Speed",
+"domain":"GW_5F1",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BDC_DrvrDoorHndSts",
+"description":"网关报文 GW_5FF / BDC Drvr Door Hnd Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BDC_LeReDoorHndSts",
+"description":"网关报文 GW_5FF / BDC Le Re Door Hnd Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BDC_PassDoorHndSts",
+"description":"网关报文 GW_5FF / BDC Pass Door Hnd Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BDC_RiReDoorHndSts",
+"description":"网关报文 GW_5FF / BDC Ri Re Door Hnd Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BdcBleCloVehUnLckSetSts",
+"description":"网关报文 GW_5FF / Bdc Ble Clo 车辆 Un Lck Set Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BdcBleLeaVehLckSetSts",
+"description":"网关报文 GW_5FF / Bdc Ble Lea 车辆 Lck Set Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BdcFrntWiperSensitivity",
+"description":"网关报文 GW_5FF / Bdc Frnt Wiper Sensitivity",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BdcPepCloVehUnLckSetSts",
+"description":"网关报文 GW_5FF / Bdc Pep Clo 车辆 Un Lck Set Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BdcPepLeaVehLckSetSts",
+"description":"网关报文 GW_5FF / Bdc Pep Lea 车辆 Lck Set Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GW_5FF/BdcWiperSwtSts",
+"description":"网关报文 GW_5FF / Bdc Wiper Swt Sts",
+"domain":"GW_5FF",
+"propertyId":null
+},
+{
+"topic":"GeneralSts/Android",
+"description":"General Sts / Android",
+"domain":"GeneralSts",
+"propertyId":117440561
+},
+{
+"topic":"HUD/ADASDisplay",
+"description":"抬头显示 / ADASDisplay",
+"domain":"HUD",
+"propertyId":50331732
+},
+{
+"topic":"HUD/BluetoothDisplay",
+"description":"抬头显示 / Bluetooth Display",
+"domain":"HUD",
+"propertyId":50331734
+},
+{
+"topic":"HUD/HUD",
+"description":"抬头显示 / 抬头显示",
+"domain":"HUD",
+"propertyId":50331661
+},
+{
+"topic":"HUD/HudBoardIndicatorSwt",
+"description":"抬头显示 / HUD 边界指示开关",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HUDBrightness",
+"description":"抬头显示 / HUD 亮度",
+"domain":"HUD",
+"propertyId":50331662
+},
+{
+"topic":"HUD/HUDBrightnessAutoAdjustment",
+"description":"抬头显示 / HUDBrightness Auto Adjustment",
+"domain":"HUD",
+"propertyId":50331664
+},
+{
+"topic":"HUD/HUDDisplayMode",
+"description":"抬头显示 / HUD 显示模式",
+"domain":"HUD",
+"propertyId":50331692
+},
+{
+"topic":"HUD/HudDrivingPowerSwt",
+"description":"抬头显示 / HUD 驾驶功率开关",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HUDHeight",
+"description":"抬头显示 / HUD 高度",
+"domain":"HUD",
+"propertyId":50331663
+},
+{
+"topic":"HUD/HudHeightAutoSwt",
+"description":"抬头显示 / HUD 高度自动开关",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HudResetFactory",
+"description":"抬头显示 / HUD 恢复出厂",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HudScenceRebuildSwt",
+"description":"抬头显示 / HUD Scence Rebuild Swt",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HudSpeedWarnSwt",
+"description":"抬头显示 / HUD 车速预警开关",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HUDSteerpan",
+"description":"抬头显示 / HUDSteerpan",
+"domain":"HUD",
+"propertyId":50331735
+},
+{
+"topic":"HUD/HUDTheme",
+"description":"抬头显示 / HUDTheme",
+"domain":"HUD",
+"propertyId":50331691
+},
+{
+"topic":"HUD/HudTotalRangeTime",
+"description":"抬头显示 / HUD 总续航时间",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/HUDVideo",
+"description":"抬头显示 / HUDVideo",
+"domain":"HUD",
+"propertyId":50331693
+},
+{
+"topic":"HUD/HudWatchDogSwt",
+"description":"抬头显示 / HUD 看门狗开关",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/MusicLyricSts",
+"description":"抬头显示 / 歌词显示状态",
+"domain":"HUD",
+"propertyId":null
+},
+{
+"topic":"HUD/NavigationDisplay",
+"description":"抬头显示 / Navigation Display",
+"domain":"HUD",
+"propertyId":50331733
+},
+{
+"topic":"HUD_3E9/HudBlindZoneSts",
+"description":"HUD 报文 3E9 / HUD 盲区状态",
+"domain":"HUD_3E9",
+"propertyId":null
+},
+{
+"topic":"HUD_3E9/HudLaneDisDepartSts",
+"description":"HUD 报文 3E9 / HUD 车道偏离状态",
+"domain":"HUD_3E9",
+"propertyId":null
+},
+{
+"topic":"HUD_3E9/HudNavigationDisSts",
+"description":"HUD 报文 3E9 / HUD 导航显示状态",
+"domain":"HUD_3E9",
+"propertyId":null
+},
+{
+"topic":"HUD_3E9/HudPedVehSts",
+"description":"HUD 报文 3E9 / HUD 行人车辆状态",
+"domain":"HUD_3E9",
+"propertyId":null
+},
+{
+"topic":"IC/PlayStartupVideo",
+"description":"仪表 / Play Startup Video",
+"domain":"IC",
+"propertyId":721420291
+},
+{
+"topic":"IC/Visible",
+"description":"仪表 / 可见",
+"domain":"IC",
+"propertyId":587202582
+},
+{
+"topic":"IPC_POWER_VOLTAGE",
+"description":"IPC POWER VOLTAGE",
+"domain":"IPC_POWER_VOLTAGE",
+"propertyId":754974728
+},
+{
+"topic":"IcTelltale/SelfCheckStatus",
+"description":"IC Telltale / Self Check Status",
+"domain":"IcTelltale",
+"propertyId":null
+},
+{
+"topic":"IcWarning/TipInfo",
+"description":"仪表告警 / Tip Info",
+"domain":"IcWarning",
+"propertyId":null
+},
+{
+"topic":"IcWarning/WarningInfo",
+"description":"仪表告警 / Warning Info",
+"domain":"IcWarning",
+"propertyId":null
+},
+{
+"topic":"Ictelltale/Visible",
+"description":"Ictelltale / 可见",
+"domain":"Ictelltale",
+"propertyId":null
+},
+{
+"topic":"Info/Discharge",
+"description":"信息 / Discharge",
+"domain":"Info",
+"propertyId":184549399
+},
+{
+"topic":"Infotainment/KeyCustom",
+"description":"座舱娱乐 / Key Custom",
+"domain":"Infotainment",
+"propertyId":117440529
+},
+{
+"topic":"Infotainment/KeyInfo",
+"description":"座舱娱乐 / Key Info",
+"domain":"Infotainment",
+"propertyId":117440533
+},
+{
+"topic":"Infotainment/KeyNext",
+"description":"座舱娱乐 / Key Next",
+"domain":"Infotainment",
+"propertyId":117440531
+},
+{
+"topic":"Infotainment/KeyPhone",
+"description":"座舱娱乐 / Key Phone",
+"domain":"Infotainment",
+"propertyId":117440528
+},
+{
+"topic":"Infotainment/KeyPlay",
+"description":"座舱娱乐 / Key Play",
+"domain":"Infotainment",
+"propertyId":117440534
+},
+{
+"topic":"Infotainment/KeyPrevious",
+"description":"座舱娱乐 / Key Previous",
+"domain":"Infotainment",
+"propertyId":117440530
+},
+{
+"topic":"Infotainment/KeyVoice",
+"description":"座舱娱乐 / Key Voice",
+"domain":"Infotainment",
+"propertyId":117440532
+},
+{
+"topic":"Infotainment/VolumeDown",
+"description":"座舱娱乐 / Volume Down",
+"domain":"Infotainment",
+"propertyId":117440527
+},
+{
+"topic":"Infotainment/VolumeUp",
+"description":"座舱娱乐 / Volume Up",
+"domain":"Infotainment",
+"propertyId":117440526
+},
+{
+"topic":"KeyInput/CurrentView",
+"description":"按键输入 / Current View",
+"domain":"KeyInput",
+"propertyId":738197508
+},
+{
+"topic":"KeyInput/Event",
+"description":"按键输入 / Event",
+"domain":"KeyInput",
+"propertyId":385875969
+},
+{
+"topic":"KeyInput/MFS_Customize",
+"description":"按键输入 / MFS Customize",
+"domain":"KeyInput",
+"propertyId":738197509
+},
+{
+"topic":"KeyInput/MFS_ICMFctChg",
+"description":"按键输入 / MFS ICMFct Chg",
+"domain":"KeyInput",
+"propertyId":738197516
+},
+{
+"topic":"KeyInput/MFS_SeekDown",
+"description":"按键输入 / MFS Seek Down",
+"domain":"KeyInput",
+"propertyId":738197510
+},
+{
+"topic":"KeyInput/MFS_SeekUp",
+"description":"按键输入 / MFS Seek Up",
+"domain":"KeyInput",
+"propertyId":738197511
+},
+{
+"topic":"KeyInput/MFS_Start_Pause",
+"description":"按键输入 / MFS Start Pause",
+"domain":"KeyInput",
+"propertyId":738197514
+},
+{
+"topic":"KeyInput/MFS_VoiceRecognition",
+"description":"按键输入 / MFS Voice Recognition",
+"domain":"KeyInput",
+"propertyId":738197515
+},
+{
+"topic":"KeyInput/MFS_VolumeDown",
+"description":"按键输入 / MFS Volume Down",
+"domain":"KeyInput",
+"propertyId":738197513
+},
+{
+"topic":"KeyInput/MFS_VolumeUp",
+"description":"按键输入 / MFS Volume Up",
+"domain":"KeyInput",
+"propertyId":738197512
+},
+{
+"topic":"KeyInput/RotaryEvent",
+"description":"按键输入 / Rotary Event",
+"domain":"KeyInput",
+"propertyId":385875970
+},
+{
+"topic":"KeyInput/SCREEN_TOUCH_AVM",
+"description":"按键输入 / SCREEN TOUCH AVM",
+"domain":"KeyInput",
+"propertyId":738197518
+},
+{
+"topic":"KeyInput/SCREEN_TOUCH_ESP",
+"description":"按键输入 / SCREEN TOUCH ESP",
+"domain":"KeyInput",
+"propertyId":738197519
+},
+{
+"topic":"KeyInput/SCREEN_TOUCH_HDC",
+"description":"按键输入 / SCREEN TOUCH HDC",
+"domain":"KeyInput",
+"propertyId":738197517
+},
+{
+"topic":"KeyInput/SteerWheelControlMode",
+"description":"按键输入 / Steer Wheel Control Mode",
+"domain":"KeyInput",
+"propertyId":738197506
+},
+{
+"topic":"KeyInput/ViewChooseMode",
+"description":"按键输入 / View Choose Mode",
+"domain":"KeyInput",
+"propertyId":738197507
+},
+{
+"topic":"Light/AmbientLightBrightness",
+"description":"灯光 / Ambient Light Brightness",
+"domain":"Light",
+"propertyId":134217806
+},
+{
+"topic":"Light/AmbientLightBrightnessIflyShow",
+"description":"灯光 / Ambient Light Brightness Ifly Show",
+"domain":"Light",
+"propertyId":134217740
+},
+{
+"topic":"Light/AmbientLightColor",
+"description":"灯光 / Ambient Light Color",
+"domain":"Light",
+"propertyId":134217807
+},
+{
+"topic":"Light/AmbientLightColorIflyShow",
+"description":"灯光 / Ambient Light Color Ifly Show",
+"domain":"Light",
+"propertyId":134217741
+},
+{
+"topic":"Light/AmbientLightColorMode",
+"description":"灯光 / Ambient Light Color Mode",
+"domain":"Light",
+"propertyId":null
+},
+{
+"topic":"Light/AmbientLightDoorOpenWarning",
+"description":"灯光 / 开门氛围灯提醒",
+"domain":"Light",
+"propertyId":null
+},
+{
+"topic":"Light/AmbientLightMode",
+"description":"灯光 / Ambient Light Mode",
+"domain":"Light",
+"propertyId":134217735
+},
+{
+"topic":"Light/AmbientLightSoundEffectsSwitch",
+"description":"灯光 / Ambient Light Sound Effects Switch",
+"domain":"Light",
+"propertyId":null
+},
+{
+"topic":"Light/AmbientLightSwitch",
+"description":"灯光 / Ambient Light Switch",
+"domain":"Light",
+"propertyId":134217736
+},
+{
+"topic":"Light/AmbientLightThemeColor",
+"description":"灯光 / Ambient Light Theme Color",
+"domain":"Light",
+"propertyId":null
+},
+{
+"topic":"Light/AutoHeadLamp",
+"description":"灯光 / Auto Head Lamp",
+"domain":"Light",
+"propertyId":134217744
+},
+{
+"topic":"Light/AutoHighBeam",
+"description":"灯光 / Auto High Beam",
+"domain":"Light",
+"propertyId":134217734
+},
+{
+"topic":"Light/CourtesyPed",
+"description":"灯光 / Courtesy Ped",
+"domain":"Light",
+"propertyId":134217779
+},
+{
+"topic":"Light/DaytimeRunningLamp",
+"description":"灯光 / Daytime Running Lamp",
+"domain":"Light",
+"propertyId":134217738
+},
+{
+"topic":"Light/DoorLight/OpenWithDoor",
+"description":"灯光 / Door Light / Open With Door",
+"domain":"Light",
+"propertyId":134217751
+},
+{
+"topic":"Light/EmergencyLightSwitchStatus",
+"description":"灯光 / Emergency Light Switch Status",
+"domain":"Light",
+"propertyId":134217771
+},
+{
+"topic":"Light/FogLamp",
+"description":"灯光 / 雾灯",
+"domain":"Light",
+"propertyId":134217753
+},
+{
+"topic":"Light/FogLamp/All",
+"description":"灯光 / 雾灯 / 全部",
+"domain":"Light",
+"propertyId":134217805
+},
+{
+"topic":"Light/FogLamp/Front",
+"description":"灯光 / 雾灯 / 前排",
+"domain":"Light",
+"propertyId":134217803
+},
+{
+"topic":"Light/FogLamp/Rear",
+"description":"灯光 / 雾灯 / 后排",
+"domain":"Light",
+"propertyId":134217804
+},
+{
+"topic":"Light/HazardWarning",
+"description":"灯光 / Hazard Warning",
+"domain":"Light",
+"propertyId":134217758
+},
+{
+"topic":"Light/HazardWarningAcoust",
+"description":"灯光 / Hazard Warning Acoust",
+"domain":"Light",
+"propertyId":134217784
+},
+{
+"topic":"Light/HighBeam",
+"description":"灯光 / 远光灯",
+"domain":"Light",
+"propertyId":134217757
+},
+{
+"topic":"Light/HighBeamDelay",
+"description":"灯光 / High Beam Delay",
+"domain":"Light",
+"propertyId":134217743
+},
+{
+"topic":"Light/HighBeamSwitchStatus",
+"description":"灯光 / High Beam Switch Status",
+"domain":"Light",
+"propertyId":134217773
+},
+{
+"topic":"Light/LightDetected",
+"description":"灯光 / Light Detected",
+"domain":"Light",
+"propertyId":134217785
+},
+{
+"topic":"Light/LightedRoofRack",
+"description":"灯光 / Lighted Roof Rack",
+"domain":"Light",
+"propertyId":134217787
+},
+{
+"topic":"Light/LightHeight",
+"description":"灯光 / Light Height",
+"domain":"Light",
+"propertyId":134217756
+},
+{
+"topic":"Light/LightShowDayLight",
+"description":"灯光 / Light Show Day Light",
+"domain":"Light",
+"propertyId":134217774
+},
+{
+"topic":"Light/LightShowHighBeam",
+"description":"灯光 / Light Show High Beam",
+"domain":"Light",
+"propertyId":134217776
+},
+{
+"topic":"Light/LightShowInteractiveLight",
+"description":"灯光 / Light Show Interactive Light",
+"domain":"Light",
+"propertyId":134217772
+},
+{
+"topic":"Light/LightShowInteractiveMode",
+"description":"灯光 / Light Show Interactive Mode",
+"domain":"Light",
+"propertyId":134217762
+},
+{
+"topic":"Light/LightShowLightMode",
+"description":"灯光 / Light Show Light Mode",
+"domain":"Light",
+"propertyId":134217761
+},
+{
+"topic":"Light/LightShowLowBeam",
+"description":"灯光 / Light Show Low Beam",
+"domain":"Light",
+"propertyId":134217778
+},
+{
+"topic":"Light/LightShowOutSwitch",
+"description":"灯光 / Light Show Out Switch",
+"domain":"Light",
+"propertyId":134217775
+},
+{
+"topic":"Light/LightShowPositionLight",
+"description":"灯光 / Light Show Position Light",
+"domain":"Light",
+"propertyId":134217777
+},
+{
+"topic":"Light/LightShowSwitch",
+"description":"灯光 / Light Show Switch",
+"domain":"Light",
+"propertyId":134217760
+},
+{
+"topic":"Light/LightWelcome",
+"description":"灯光 / Light Welcome",
+"domain":"Light",
+"propertyId":134217733
+},
+{
+"topic":"Light/LowBeam",
+"description":"灯光 / 近光灯",
+"domain":"Light",
+"propertyId":134217755
+},
+{
+"topic":"Light/Mode",
+"description":"灯光 / 模式",
+"domain":"Light",
+"propertyId":134217759
+},
+{
+"topic":"Light/OvertakeLight",
+"description":"灯光 / Overtake Light",
+"domain":"Light",
+"propertyId":134217769
+},
+{
+"topic":"Light/ParkLightSts",
+"description":"灯光 / Park Light Sts",
+"domain":"Light",
+"propertyId":134217786
+},
+{
+"topic":"Light/PositionLamp",
+"description":"灯光 / Position Lamp",
+"domain":"Light",
+"propertyId":134217746
+},
+{
+"topic":"Light/PositionLampType",
+"description":"灯光 / Position Lamp Type",
+"domain":"Light",
+"propertyId":134217780
+},
+{
+"topic":"Light/Turn",
+"description":"灯光 / Turn",
+"domain":"Light",
+"propertyId":null
+},
+{
+"topic":"Light/TurnLeft",
+"description":"灯光 / Turn Left",
+"domain":"Light",
+"propertyId":134217729
+},
+{
+"topic":"Light/TurnLightStatus",
+"description":"灯光 / 转向灯状态",
+"domain":"Light",
+"propertyId":134217770
+},
+{
+"topic":"Light/TurnRight",
+"description":"灯光 / Turn Right",
+"domain":"Light",
+"propertyId":134217730
+},
+{
+"topic":"List/FaultIndication",
+"description":"List / Fault Indication",
+"domain":"List",
+"propertyId":184549414
+},
+{
+"topic":"MIC/Mute",
+"description":"MIC / 静音",
+"domain":"MIC",
+"propertyId":771751939
+},
+{
+"topic":"Media/ASESwitch",
+"description":"媒体 / ASESwitch",
+"domain":"Media",
+"propertyId":553648135
+},
+{
+"topic":"Media/AssistantVolume",
+"description":"媒体 / Assistant Volume",
+"domain":"Media",
+"propertyId":553648141
+},
+{
+"topic":"Media/AudioAmplifierMode",
+"description":"媒体 / Audio Amplifier Mode",
+"domain":"Media",
+"propertyId":117440514
+},
+{
+"topic":"Media/BootMusic",
+"description":"媒体 / Boot Music",
+"domain":"Media",
+"propertyId":553648148
+},
+{
+"topic":"Media/BootMusicVolume",
+"description":"媒体 / Boot Music Volume",
+"domain":"Media",
+"propertyId":553648149
+},
+{
+"topic":"Media/BTCallVolume",
+"description":"媒体 / BTCall Volume",
+"domain":"Media",
+"propertyId":553648140
+},
+{
+"topic":"Media/ChimeType",
+"description":"媒体 / Chime Type",
+"domain":"Media",
+"propertyId":553648147
+},
+{
+"topic":"Media/ChimeVolume",
+"description":"媒体 / Chime Volume",
+"domain":"Media",
+"propertyId":553648139
+},
+{
+"topic":"Media/CurrentVolume",
+"description":"媒体 / Current Volume",
+"domain":"Media",
+"propertyId":117440552
+},
+{
+"topic":"Media/DeviceState",
+"description":"媒体 / Device State",
+"domain":"Media",
+"propertyId":553648150
+},
+{
+"topic":"Media/DRIVEMODE",
+"description":"媒体 / DRIVEMODE",
+"domain":"Media",
+"propertyId":117440557
+},
+{
+"topic":"Media/HeadrestSpeakerBalance",
+"description":"媒体 / Headrest Speaker Balance",
+"domain":"Media",
+"propertyId":117440554
+},
+{
+"topic":"Media/HeadrestSpeakerBluetooth",
+"description":"媒体 / Headrest Speaker Bluetooth",
+"domain":"Media",
+"propertyId":117440556
+},
+{
+"topic":"Media/HeadrestSpeakerChannel",
+"description":"媒体 / Headrest Speaker Channel",
+"domain":"Media",
+"propertyId":117440553
+},
+{
+"topic":"Media/HeadrestSpeakerNavigation",
+"description":"媒体 / Headrest Speaker Navigation",
+"domain":"Media",
+"propertyId":117440555
+},
+{
+"topic":"Media/LockAlarmSwitch",
+"description":"媒体 / Lock Alarm Switch",
+"domain":"Media",
+"propertyId":553648137
+},
+{
+"topic":"Media/MediaData/Set",
+"description":"媒体 / Media Data / Set",
+"domain":"Media",
+"propertyId":553648131
+},
+{
+"topic":"Media/MediaInfo",
+"description":"媒体 / Media Info",
+"domain":"Media",
+"propertyId":67108976
+},
+{
+"topic":"Media/MediaState",
+"description":"媒体 / Media State",
+"domain":"Media",
+"propertyId":67108977
+},
+{
+"topic":"Media/MediaVolume",
+"description":"媒体 / 媒体音量",
+"domain":"Media",
+"propertyId":553648138
+},
+{
+"topic":"Media/Mute",
+"description":"媒体 / 静音",
+"domain":"Media",
+"propertyId":553648144
+},
+{
+"topic":"Media/NavigationVolume",
+"description":"媒体 / 导航音量",
+"domain":"Media",
+"propertyId":553648143
+},
+{
+"topic":"Media/NotificationVolume",
+"description":"媒体 / Notification Volume",
+"domain":"Media",
+"propertyId":553648142
+},
+{
+"topic":"Media/Picture/Set",
+"description":"媒体 / Picture / Set",
+"domain":"Media",
+"propertyId":553648133
+},
+{
+"topic":"Media/PlaybackState/Set",
+"description":"媒体 / Playback State / Set",
+"domain":"Media",
+"propertyId":553648132
+},
+{
+"topic":"Media/RESPITE_MODE",
+"description":"媒体 / RESPITE MODE",
+"domain":"Media",
+"propertyId":117440548
+},
+{
+"topic":"Media/ScreenCast",
+"description":"媒体 / Screen Cast",
+"domain":"Media",
+"propertyId":553648146
+},
+{
+"topic":"Media/SoundEqualizer",
+"description":"媒体 / Sound Equalizer",
+"domain":"Media",
+"propertyId":117440516
+},
+{
+"topic":"Media/SoundEqualizerEffectHigh",
+"description":"媒体 / Sound Equalizer Effect High",
+"domain":"Media",
+"propertyId":117440523
+},
+{
+"topic":"Media/SoundEqualizerEffectLow",
+"description":"媒体 / 音效均衡器低频",
+"domain":"Media",
+"propertyId":117440525
+},
+{
+"topic":"Media/SoundEqualizerEffectMiddle",
+"description":"媒体 / Sound Equalizer Effect Middle",
+"domain":"Media",
+"propertyId":117440524
+},
+{
+"topic":"Media/SoundEqualizerSony",
+"description":"媒体 / Sound Equalizer Sony",
+"domain":"Media",
+"propertyId":117440558
+},
+{
+"topic":"Media/SoundField",
+"description":"媒体 / Sound Field",
+"domain":"Media",
+"propertyId":117440537
+},
+{
+"topic":"Media/SoundFieldFrontRear",
+"description":"媒体 / Sound Field Front Rear",
+"domain":"Media",
+"propertyId":117440518
+},
+{
+"topic":"Media/SoundFieldLeftRight",
+"description":"媒体 / Sound Field Left Right",
+"domain":"Media",
+"propertyId":117440517
+},
+{
+"topic":"Media/SoundSource",
+"description":"媒体 / Sound Source",
+"domain":"Media",
+"propertyId":553648145
+},
+{
+"topic":"Media/StereoSpeaker",
+"description":"媒体 / Stereo Speaker",
+"domain":"Media",
+"propertyId":553648134
+},
+{
+"topic":"Media/UnlockAlarmSwitch",
+"description":"媒体 / Unlock Alarm Switch",
+"domain":"Media",
+"propertyId":553648136
+},
+{
+"topic":"Media/Volume",
+"description":"媒体 / Volume",
+"domain":"Media",
+"propertyId":null
+},
+{
+"topic":"Media/WarningVolume",
+"description":"媒体 / Warning Volume",
+"domain":"Media",
+"propertyId":117440545
+},
+{
+"topic":"MeiXing/Av2Metadata",
+"description":"美行导航 / Av 2 Metadata",
+"domain":"MeiXing",
+"propertyId":872415264
+},
+{
+"topic":"MeiXing/Av2Position",
+"description":"美行导航 / Av 2 Position",
+"domain":"MeiXing",
+"propertyId":872415259
+},
+{
+"topic":"MeiXing/Av2ProfileLong",
+"description":"美行导航 / Av 2 Profile Long",
+"domain":"MeiXing",
+"propertyId":872415263
+},
+{
+"topic":"MeiXing/Av2ProfileShort",
+"description":"美行导航 / Av 2 Profile Short",
+"domain":"MeiXing",
+"propertyId":872415262
+},
+{
+"topic":"MeiXing/Av2Segment",
+"description":"美行导航 / Av 2 Segment",
+"domain":"MeiXing",
+"propertyId":872415261
+},
+{
+"topic":"MeiXing/Av2Stub",
+"description":"美行导航 / Av 2 Stub",
+"domain":"MeiXing",
+"propertyId":872415260
+},
+{
+"topic":"MeiXing/SceneReconstruct",
+"description":"美行导航 / Scene Reconstruct",
+"domain":"MeiXing",
+"propertyId":872415268
+},
+{
+"topic":"Navigation/CarPosition",
+"description":"导航 / Car Position",
+"domain":"Navigation",
+"propertyId":872415233
+},
+{
+"topic":"Navigation/CurrentRoadCondition",
+"description":"导航 / Current Road Condition",
+"domain":"Navigation",
+"propertyId":872415254
+},
+{
+"topic":"Navigation/DirectPoint",
+"description":"导航 / Direct Point",
+"domain":"Navigation",
+"propertyId":872415239
+},
+{
+"topic":"Navigation/EstimatedDuration",
+"description":"导航 / Estimated Duration",
+"domain":"Navigation",
+"propertyId":872415242
+},
+{
+"topic":"Navigation/IsInTheRoundabout",
+"description":"导航 / Is In The Roundabout",
+"domain":"Navigation",
+"propertyId":872415240
+},
+{
+"topic":"Navigation/IsNavi/Set",
+"description":"导航 / Is Navi / Set",
+"domain":"Navigation",
+"propertyId":872415241
+},
+{
+"topic":"Navigation/LimitSpeed",
+"description":"导航 / Limit Speed",
+"domain":"Navigation",
+"propertyId":872415266
+},
+{
+"topic":"Navigation/LimitSpeedStatus",
+"description":"导航 / Limit Speed Status",
+"domain":"Navigation",
+"propertyId":872415267
+},
+{
+"topic":"Navigation/NavAdas",
+"description":"导航 / Nav ADAS",
+"domain":"Navigation",
+"propertyId":872415265
+},
+{
+"topic":"Navigation/NavCongestionLengthCal",
+"description":"导航 / Nav Congestion Length Cal",
+"domain":"Navigation",
+"propertyId":872415249
+},
+{
+"topic":"Navigation/NavCongestionLevelCal",
+"description":"导航 / Nav Congestion Level Cal",
+"domain":"Navigation",
+"propertyId":872415251
+},
+{
+"topic":"Navigation/NavDisplayReq",
+"description":"导航 / Nav Display Req",
+"domain":"Navigation",
+"propertyId":872415248
+},
+{
+"topic":"Navigation/NavHighWayLengthCal",
+"description":"导航 / Nav High Way Length Cal",
+"domain":"Navigation",
+"propertyId":872415250
+},
+{
+"topic":"Navigation/NaviCamera",
+"description":"导航 / Navi Camera",
+"domain":"Navigation",
+"propertyId":872415237
+},
+{
+"topic":"Navigation/NaviInfo/Set",
+"description":"导航 / Navi Info / Set",
+"domain":"Navigation",
+"propertyId":872415234
+},
+{
+"topic":"Navigation/NaviLane",
+"description":"导航 / Navi Lane",
+"domain":"Navigation",
+"propertyId":872415235
+},
+{
+"topic":"Navigation/NaviRoadFacility",
+"description":"导航 / Navi Road Facility",
+"domain":"Navigation",
+"propertyId":872415236
+},
+{
+"topic":"Navigation/NaviRoutePlan",
+"description":"导航 / Navi Route Plan",
+"domain":"Navigation",
+"propertyId":872415238
+},
+{
+"topic":"Navigation/NaviVersion",
+"description":"导航 / Navi Version",
+"domain":"Navigation",
+"propertyId":872415269
+},
+{
+"topic":"Navigation/NavJourneySet",
+"description":"导航 / Nav Journey Set",
+"domain":"Navigation",
+"propertyId":872415253
+},
+{
+"topic":"Navigation/NavMapState",
+"description":"导航 / Nav Map State",
+"domain":"Navigation",
+"propertyId":872415271
+},
+{
+"topic":"Navigation/NavProjector",
+"description":"导航 / Nav Projector",
+"domain":"Navigation",
+"propertyId":872415272
+},
+{
+"topic":"Navigation/NavRoadCdnIntervalCal",
+"description":"导航 / Nav Road Cdn Interval Cal",
+"domain":"Navigation",
+"propertyId":872415252
+},
+{
+"topic":"Navigation/NextRoadCondition1",
+"description":"导航 / Next Road Condition 1",
+"domain":"Navigation",
+"propertyId":872415255
+},
+{
+"topic":"Navigation/NextRoadCondition2",
+"description":"导航 / Next Road Condition 2",
+"domain":"Navigation",
+"propertyId":872415256
+},
+{
+"topic":"Navigation/NextRoadCondition3",
+"description":"导航 / Next Road Condition 3",
+"domain":"Navigation",
+"propertyId":872415257
+},
+{
+"topic":"Navigation/RoadConfluencePoint",
+"description":"导航 / Road Confluence Point",
+"domain":"Navigation",
+"propertyId":872415243
+},
+{
+"topic":"Navigation/RoadLaneInfo",
+"description":"导航 / Road Lane Info",
+"domain":"Navigation",
+"propertyId":872415244
+},
+{
+"topic":"PilotLamp/HillDescent",
+"description":"Pilot Lamp / Hill Descent",
+"domain":"PilotLamp",
+"propertyId":null
+},
+{
+"topic":"Power/Abnormal/ShutdownTimer",
+"description":"功率 / Abnormal / Shutdown Timer",
+"domain":"Power",
+"propertyId":184549410
+},
+{
+"topic":"Power/EFSM/mode",
+"description":"功率 / EFSM / 模式",
+"domain":"Power",
+"propertyId":754974726
+},
+{
+"topic":"Power/EnableSTR/Set",
+"description":"功率 / Enable STR / Set",
+"domain":"Power",
+"propertyId":754974722
+},
+{
+"topic":"PowerOff/Delayed",
+"description":"Power Off / Delayed",
+"domain":"PowerOff",
+"propertyId":null
+},
+{
+"topic":"PsmTVMod/TurnCdcAngPos",
+"description":"PSM TVMod / Turn CDC Ang Pos",
+"domain":"PsmTVMod",
+"propertyId":null
+},
+{
+"topic":"QuickSet/SetTimeShowType",
+"description":"快捷设置 / Set Time Show Type",
+"domain":"QuickSet",
+"propertyId":587202577
+},
+{
+"topic":"QuickSet/SettingStsAVM",
+"description":"快捷设置 / Setting Sts AVM",
+"domain":"QuickSet",
+"propertyId":587202579
+},
+{
+"topic":"QuickSet/SettingStsESPOFF",
+"description":"快捷设置 / Setting Sts ESPOFF",
+"domain":"QuickSet",
+"propertyId":587202580
+},
+{
+"topic":"QuickSet/SettingStsHDC",
+"description":"快捷设置 / Setting Sts HDC",
+"domain":"QuickSet",
+"propertyId":587202578
+},
+{
+"topic":"QuickSet/SyncSts",
+"description":"快捷设置 / Sync Sts",
+"domain":"QuickSet",
+"propertyId":587202581
+},
+{
+"topic":"RRS_2E1/RRS_LoudspeakersPosition",
+"description":"RRS 报文 2E1 / RRS Loudspeakers Position",
+"domain":"RRS_2E1",
+"propertyId":null
+},
+{
+"topic":"RainLightInfo/AMB_BRIGHTNESS",
+"description":"雨量光照信息 / AMB BRIGHTNESS",
+"domain":"RainLightInfo",
+"propertyId":50331722
+},
+{
+"topic":"RainLightInfo/DAY_NIGHT_MODE",
+"description":"雨量光照信息 / DAY NIGHT MODE",
+"domain":"RainLightInfo",
+"propertyId":134217767
+},
+{
+"topic":"RainLightInfo/FW_BRIGHTNESS",
+"description":"雨量光照信息 / 前挡 BRIGHTNESS",
+"domain":"RainLightInfo",
+"propertyId":50331723
+},
+{
+"topic":"RainLightInfo/HUD_BRIGHTNESS",
+"description":"雨量光照信息 / HUD BRIGHTNESS",
+"domain":"RainLightInfo",
+"propertyId":50331721
+},
+{
+"topic":"RainLightInfo/IR_BRIGHTNESS",
+"description":"雨量光照信息 / IR BRIGHTNESS",
+"domain":"RainLightInfo",
+"propertyId":50331724
+},
+{
+"topic":"RainLightInfo/RAIN_INTENSITY",
+"description":"雨量光照信息 / RAIN INTENSITY",
+"domain":"RainLightInfo",
+"propertyId":50331725
+},
+{
+"topic":"SOS/CallEmergencyContact",
+"description":"SOS / Call Emergency Contact",
+"domain":"SOS",
+"propertyId":150995019
+},
+{
+"topic":"SOS/CallServiceParam",
+"description":"SOS / Call Service Param",
+"domain":"SOS",
+"propertyId":150995020
+},
+{
+"topic":"SOS/EmergencyAssistance",
+"description":"SOS / Emergency Assistance",
+"domain":"SOS",
+"propertyId":150994968
+},
+{
+"topic":"SOS/EmergencyAssistanceAcoustReq",
+"description":"SOS / Emergency Assistance Acoust Req",
+"domain":"SOS",
+"propertyId":150994969
+},
+{
+"topic":"SOS/EmergencyAssistanceAudio",
+"description":"SOS / Emergency Assistance Audio",
+"domain":"SOS",
+"propertyId":150995030
+},
+{
+"topic":"SOS/EmergencyAssistanceCallbackReq",
+"description":"SOS / Emergency Assistance Callback Req",
+"domain":"SOS",
+"propertyId":150994970
+},
+{
+"topic":"SOS/EmergencyAssistancePhoneNumber",
+"description":"SOS / Emergency Assistance Phone Number",
+"domain":"SOS",
+"propertyId":150995016
+},
+{
+"topic":"SOS/EmergencyAssistanceSpeakerReq",
+"description":"SOS / Emergency Assistance Speaker Req",
+"domain":"SOS",
+"propertyId":150994971
+},
+{
+"topic":"SOS/OneKeyService",
+"description":"SOS / One Key Service",
+"domain":"SOS",
+"propertyId":150995017
+},
+{
+"topic":"SOS/OneKeyServicePhoneNumber",
+"description":"SOS / One Key Service Phone Number",
+"domain":"SOS",
+"propertyId":150995018
+},
+{
+"topic":"SOS/RoadsideAssistance",
+"description":"SOS / Roadside Assistance",
+"domain":"SOS",
+"propertyId":150994964
+},
+{
+"topic":"SOS/RoadsideAssistanceAcoustReq",
+"description":"SOS / Roadside Assistance Acoust Req",
+"domain":"SOS",
+"propertyId":150994965
+},
+{
+"topic":"SOS/RoadsideAssistanceAudio",
+"description":"SOS / Roadside Assistance Audio",
+"domain":"SOS",
+"propertyId":150995029
+},
+{
+"topic":"SOS/RoadsideAssistanceCallbackReq",
+"description":"SOS / Roadside Assistance Callback Req",
+"domain":"SOS",
+"propertyId":150994966
+},
+{
+"topic":"SOS/RoadsideAssistancePhoneNumber",
+"description":"SOS / Roadside Assistance Phone Number",
+"domain":"SOS",
+"propertyId":150995015
+},
+{
+"topic":"SOS/RoadsideAssistanceSpeakerReq",
+"description":"SOS / Roadside Assistance Speaker Req",
+"domain":"SOS",
+"propertyId":150994967
+},
+{
+"topic":"SOS/RoadsideBCall",
+"description":"SOS / Roadside BCall",
+"domain":"SOS",
+"propertyId":150995052
+},
+{
+"topic":"SOS/RoadsideECall",
+"description":"SOS / Roadside ECall",
+"domain":"SOS",
+"propertyId":150995053
+},
+{
+"topic":"Screen/Info",
+"description":"Screen / 信息",
+"domain":"Screen",
+"propertyId":721420296
+},
+{
+"topic":"Sensor/AirQualityAutoNotification",
+"description":"传感器 / Air Quality Auto Notification",
+"domain":"Sensor",
+"propertyId":33554526
+},
+{
+"topic":"Sensor/AirQualityNotification",
+"description":"传感器 / Air Quality Notification",
+"domain":"Sensor",
+"propertyId":33554525
+},
+{
+"topic":"Sensor/InsideAirLevel",
+"description":"传感器 / Inside Air Level",
+"domain":"Sensor",
+"propertyId":33554516
+},
+{
+"topic":"Sensor/InsideAirQuality",
+"description":"传感器 / 车内空气质量",
+"domain":"Sensor",
+"propertyId":33554447
+},
+{
+"topic":"Sensor/InsideTemperature",
+"description":"传感器 / 车内温度",
+"domain":"Sensor",
+"propertyId":33554497
+},
+{
+"topic":"Sensor/LightIntensity",
+"description":"传感器 / Light Intensity",
+"domain":"Sensor",
+"propertyId":33554445
+},
+{
+"topic":"Sensor/OutsideAirLevel",
+"description":"传感器 / Outside Air Level",
+"domain":"Sensor",
+"propertyId":33554515
+},
+{
+"topic":"Sensor/OutsideAirQuality",
+"description":"传感器 / 车外空气质量",
+"domain":"Sensor",
+"propertyId":33554444
+},
+{
+"topic":"Sensor/OutsideTemperature",
+"description":"传感器 / 车外温度",
+"domain":"Sensor",
+"propertyId":33554496
+},
+{
+"topic":"SoC/AbnormalEvent/Report",
+"description":"So C / Abnormal Event / Report",
+"domain":"SoC",
+"propertyId":771751938
+},
+{
+"topic":"SunShade/Movement",
+"description":"遮阳帘 / Movement",
+"domain":"SunShade",
+"propertyId":null
+},
+{
+"topic":"SunShade/PosVitFl",
+"description":"遮阳帘 / Pos Vit Fl",
+"domain":"SunShade",
+"propertyId":null
+},
+{
+"topic":"SystemMonitor/CpuFreq",
+"description":"系统监控 / Cpu Freq",
+"domain":"SystemMonitor",
+"propertyId":285212674
+},
+{
+"topic":"SystemMonitor/CpuMaxFreq",
+"description":"系统监控 / Cpu Max Freq",
+"domain":"SystemMonitor",
+"propertyId":285212675
+},
+{
+"topic":"SystemMonitor/CpuTemperature",
+"description":"系统监控 / Cpu Temperature",
+"domain":"SystemMonitor",
+"propertyId":285212679
+},
+{
+"topic":"SystemMonitor/CpuUsage/QNX",
+"description":"系统监控 / Cpu Usage / QNX 系统",
+"domain":"SystemMonitor",
+"propertyId":285212673
+},
+{
+"topic":"SystemMonitor/MemOccupy/QNX",
+"description":"系统监控 / Mem Occupy / QNX 系统",
+"domain":"SystemMonitor",
+"propertyId":285212676
+},
+{
+"topic":"SystemMonitor/MemOccupyPercent/QNX",
+"description":"系统监控 / Mem Occupy Percent / QNX 系统",
+"domain":"SystemMonitor",
+"propertyId":285212677
+},
+{
+"topic":"SystemMonitor/TotalMem/QNX",
+"description":"系统监控 / Total Mem / QNX 系统",
+"domain":"SystemMonitor",
+"propertyId":285212678
+},
+{
+"topic":"SystemSetting/AlarmVolume",
+"description":"系统设置 / Alarm Volume",
+"domain":"SystemSetting",
+"propertyId":587202590
+},
+{
+"topic":"SystemSetting/AndroidReady",
+"description":"系统设置 / Android Ready",
+"domain":"SystemSetting",
+"propertyId":587202562
+},
+{
+"topic":"SystemSetting/AssistantVolume",
+"description":"系统设置 / Assistant Volume",
+"domain":"SystemSetting",
+"propertyId":587202587
+},
+{
+"topic":"SystemSetting/CanData",
+"description":"系统设置 / Can Data",
+"domain":"SystemSetting",
+"propertyId":587202566
+},
+{
+"topic":"SystemSetting/CarSpeedVolumeLevel",
+"description":"系统设置 / Car Speed Volume Level",
+"domain":"SystemSetting",
+"propertyId":587202592
+},
+{
+"topic":"SystemSetting/DayNightMode",
+"description":"系统设置 / Day Night Mode",
+"domain":"SystemSetting",
+"propertyId":587202583
+},
+{
+"topic":"SystemSetting/DefaultVolume",
+"description":"系统设置 / Default Volume",
+"domain":"SystemSetting",
+"propertyId":587202585
+},
+{
+"topic":"SystemSetting/DisplayUnit",
+"description":"系统设置 / Display Unit",
+"domain":"SystemSetting",
+"propertyId":null
+},
+{
+"topic":"SystemSetting/Language",
+"description":"系统设置 / 语言",
+"domain":"SystemSetting",
+"propertyId":587202561
+},
+{
+"topic":"SystemSetting/LoudnessSwitch",
+"description":"系统设置 / Loudness Switch",
+"domain":"SystemSetting",
+"propertyId":587202593
+},
+{
+"topic":"SystemSetting/MediaVolume",
+"description":"系统设置 / 媒体音量",
+"domain":"SystemSetting",
+"propertyId":587202588
+},
+{
+"topic":"SystemSetting/NavigationVolume",
+"description":"系统设置 / 导航音量",
+"domain":"SystemSetting",
+"propertyId":587202586
+},
+{
+"topic":"SystemSetting/PhoneVolume",
+"description":"系统设置 / Phone Volume",
+"domain":"SystemSetting",
+"propertyId":587202589
+},
+{
+"topic":"SystemSetting/ScreenShot",
+"description":"系统设置 / Screen Shot",
+"domain":"SystemSetting",
+"propertyId":587202567
+},
+{
+"topic":"SystemSetting/SoundFieldBalance",
+"description":"系统设置 / Sound Field Balance",
+"domain":"SystemSetting",
+"propertyId":587202595
+},
+{
+"topic":"SystemSetting/SoundFieldFader",
+"description":"系统设置 / Sound Field Fader",
+"domain":"SystemSetting",
+"propertyId":587202594
+},
+{
+"topic":"SystemSetting/Theme",
+"description":"系统设置 / 主题",
+"domain":"SystemSetting",
+"propertyId":587202584
+},
+{
+"topic":"SystemSetting/TimeFormat",
+"description":"系统设置 / Time Format",
+"domain":"SystemSetting",
+"propertyId":587202568
+},
+{
+"topic":"SystemSetting/VolumeEffectAdjust",
+"description":"系统设置 / Volume Effect Adjust",
+"domain":"SystemSetting",
+"propertyId":587202591
+},
+{
+"topic":"TBOX_2F7/TboxBokgHeatReqSts",
+"description":"TBOX 报文 2F7 / Tbox Bokg Heat Req Sts",
+"domain":"TBOX_2F7",
+"propertyId":null
+},
+{
+"topic":"TBOX_2F7/TboxHeatReq",
+"description":"TBOX 报文 2F7 / Tbox Heat Req",
+"domain":"TBOX_2F7",
+"propertyId":null
+},
+{
+"topic":"TBOX_2F7/TboxSetStandyMode",
+"description":"TBOX 报文 2F7 / Tbox Set Standy Mode",
+"domain":"TBOX_2F7",
+"propertyId":null
+},
+{
+"topic":"TBox/ConnectState",
+"description":"TBox / Connect State",
+"domain":"TBox",
+"propertyId":150995027
+},
+{
+"topic":"TBox/Iccid",
+"description":"TBox / Iccid",
+"domain":"TBox",
+"propertyId":150995043
+},
+{
+"topic":"TBox/NetworkInfo",
+"description":"TBox / Network Info",
+"domain":"TBox",
+"propertyId":150995042
+},
+{
+"topic":"TBox/SignalStrength",
+"description":"TBox / Signal Strength",
+"domain":"TBox",
+"propertyId":150995041
+},
+{
+"topic":"TBox/SimStatus",
+"description":"TBox / Sim Status",
+"domain":"TBox",
+"propertyId":150995034
+},
+{
+"topic":"TBox/Sn",
+"description":"TBox / Sn",
+"domain":"TBox",
+"propertyId":150995040
+},
+{
+"topic":"TBox/Version",
+"description":"TBox / Version",
+"domain":"TBox",
+"propertyId":150995028
+},
+{
+"topic":"TBox/Vin",
+"description":"TBox / Vin",
+"domain":"TBox",
+"propertyId":150995039
+},
+{
+"topic":"TURN_54B/TurnCdcTvModSts",
+"description":"TURN 报文 54B / Turn CDC Tv Mod Sts",
+"domain":"TURN_54B",
+"propertyId":null
+},
+{
+"topic":"Telltale/ChargeConnection",
+"description":"指示灯 / Charge Connection",
+"domain":"Telltale",
+"propertyId":null
+},
+{
+"topic":"Telltale/ChargeState",
+"description":"指示灯 / 充电状态",
+"domain":"Telltale",
+"propertyId":null
+},
+{
+"topic":"Telltale/DischargeState",
+"description":"指示灯 / Discharge State",
+"domain":"Telltale",
+"propertyId":83886108
+},
+{
+"topic":"Telltale/EPSFail",
+"description":"指示灯 / EPSFail",
+"domain":"Telltale",
+"propertyId":null
+},
+{
+"topic":"Telltale/ESC/Status",
+"description":"指示灯 / 车身稳定系统 / 状态",
+"domain":"Telltale",
+"propertyId":167772172
+},
+{
+"topic":"Telltale/FaultQuantityIndicator",
+"description":"指示灯 / Fault Quantity Indicator",
+"domain":"Telltale",
+"propertyId":184549413
+},
+{
+"topic":"Telltale/PowerBatteryHeating",
+"description":"指示灯 / Power Battery Heating",
+"domain":"Telltale",
+"propertyId":83886139
+},
+{
+"topic":"Telltale/Ready",
+"description":"指示灯 / Ready",
+"domain":"Telltale",
+"propertyId":134217752
+},
+{
+"topic":"Telltale/WinterMode",
+"description":"指示灯 / 冬季模式",
+"domain":"Telltale",
+"propertyId":null
+},
+{
+"topic":"TurnLight/State",
+"description":"转向灯 / State（兼容映射到：灯光 / 转向灯状态）",
+"domain":"TurnLight",
+"propertyId":134217770
+},
+{
+"topic":"Uuid/info",
+"description":"Uuid / info",
+"domain":"Uuid",
+"propertyId":587202596
+},
+{
+"topic":"VCU_1A1/VcuExtHvPwrCnsAct",
+"description":"VCU 报文 1A1 / VCU Ext Hv Pwr Cns Act",
+"domain":"VCU_1A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/APA_VerticalRPASwithEnable",
+"description":"整车控制器报文 VCU_2A1 / APA Vertical RPASwith Enable",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuAccrPedlPosn",
+"description":"整车控制器报文 VCU_2A1 / 加速踏板开度",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuBrkLiOnReq",
+"description":"整车控制器报文 VCU_2A1 / VCU Brk Li On Req",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuExhiHalModSts",
+"description":"整车控制器报文 VCU_2A1 / VCU Exhi Hal Mod Sts",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuExhiHalModStsOverseas",
+"description":"整车控制器报文 VCU_2A1 / VCU Exhi Hal Mod Sts Overseas",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuFEveAvaSin",
+"description":"整车控制器报文 VCU_2A1 / VCU FEve Ava Sin",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuFEveExitTextDisp",
+"description":"整车控制器报文 VCU_2A1 / VCU FEve Exit Text Disp",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuFEveSetSts",
+"description":"整车控制器报文 VCU_2A1 / VCU FEve Set Sts",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuFuelrechargeFlag",
+"description":"整车控制器报文 VCU_2A1 / VCU Fuelrecharge Flag",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuFuelrechargePosnSetSts",
+"description":"整车控制器报文 VCU_2A1 / VCU Fuelrecharge Posn Set Sts",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuFuelrechargeSetSts",
+"description":"整车控制器报文 VCU_2A1 / VCU Fuelrecharge Set Sts",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_2A1/VcuVehErrInfo",
+"description":"整车控制器报文 VCU_2A1 / VCU 车辆 Err Info",
+"domain":"VCU_2A1",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuFuelLow",
+"description":"整车控制器报文 VCU_309 / VCU Fuel Low",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuVehChrgAvrgEgyCnse",
+"description":"整车控制器报文 VCU_309 / VCU 车辆 Chrg Avrg Egy Cnse",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuVehChrgEgyCnseAcce",
+"description":"整车控制器报文 VCU_309 / VCU 车辆 Chrg Egy Cnse Acce",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuVehEgyCnseInTripA",
+"description":"整车控制器报文 VCU_309 / VCU 车辆 Egy Cnse In Trip A",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuVehEgyCnseInTripAAcce",
+"description":"整车控制器报文 VCU_309 / VCU 车辆 Egy Cnse In Trip AAcce",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuVehEgyCnseLongTime",
+"description":"整车控制器报文 VCU_309 / VCU 车辆 Egy Cnse Long Time",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"VCU_309/VcuVehEgyCnseLongTimeAcce",
+"description":"整车控制器报文 VCU_309 / VCU 车辆 Egy Cnse Long Time Acce",
+"domain":"VCU_309",
+"propertyId":null
+},
+{
+"topic":"Vehicle/DoorLockStatus",
+"description":"整车 / 门锁状态",
+"domain":"Vehicle",
+"propertyId":null
+},
+{
+"topic":"Vehicle/SeatBelt",
+"description":"整车 / 安全带",
+"domain":"Vehicle",
+"propertyId":null
+},
+{
+"topic":"VehicleBody/InsideTemperature",
+"description":"车身 / 车内温度",
+"domain":"VehicleBody",
+"propertyId":150995013
+},
+{
+"topic":"VehicleBody/OutsideTemperature",
+"description":"车身 / 车外温度",
+"domain":"VehicleBody",
+"propertyId":150995014
+},
+{
+"topic":"VehicleBody/VehicleMaintenance/ACFilterChangeTips",
+"description":"车身 / 车辆维护 / ACFilter Change Tips",
+"domain":"VehicleBody",
+"propertyId":33554527
+},
+{
+"topic":"VehicleCharge/ACChargePlugged",
+"description":"充电系统 / ACCharge Plugged",
+"domain":"VehicleCharge",
+"propertyId":100663310
+},
+{
+"topic":"VehicleCharge/ACChargePort",
+"description":"充电系统 / ACCharge Port",
+"domain":"VehicleCharge",
+"propertyId":100663312
+},
+{
+"topic":"VehicleCharge/ChargeHood",
+"description":"充电系统 / Charge Hood",
+"domain":"VehicleCharge",
+"propertyId":100663309
+},
+{
+"topic":"VehicleCharge/ChargePileBTConnectRequest",
+"description":"充电系统 / Charge Pile BTConnect Request",
+"domain":"VehicleCharge",
+"propertyId":83886122
+},
+{
+"topic":"VehicleCharge/ChargePileBTConnectStatus",
+"description":"充电系统 / Charge Pile BTConnect Status",
+"domain":"VehicleCharge",
+"propertyId":83886124
+},
+{
+"topic":"VehicleCharge/ChargePileBTCurrentId",
+"description":"充电系统 / Charge Pile BTCurrent 编号",
+"domain":"VehicleCharge",
+"propertyId":83886123
+},
+{
+"topic":"VehicleCharge/ChargePileBTDeletePairRequest",
+"description":"充电系统 / Charge Pile BTDelete Pair Request",
+"domain":"VehicleCharge",
+"propertyId":83886120
+},
+{
+"topic":"VehicleCharge/ChargePileBTDisconnectRequest",
+"description":"充电系统 / Charge Pile BTDisconnect Request",
+"domain":"VehicleCharge",
+"propertyId":83886121
+},
+{
+"topic":"VehicleCharge/ChargePileBTSwitch",
+"description":"充电系统 / Charge Pile BTSwitch",
+"domain":"VehicleCharge",
+"propertyId":83886119
+},
+{
+"topic":"VehicleCharge/DCChargePlugged",
+"description":"充电系统 / DCCharge Plugged",
+"domain":"VehicleCharge",
+"propertyId":100663311
+},
+{
+"topic":"VehicleCharge/DCChargePort",
+"description":"充电系统 / DCCharge Port",
+"domain":"VehicleCharge",
+"propertyId":100663313
+},
+{
+"topic":"VehicleDoor/ChildSafetyLock",
+"description":"车门 / 儿童锁",
+"domain":"VehicleDoor",
+"propertyId":100663303
+},
+{
+"topic":"VehicleDoor/ChildSafetyLock/All",
+"description":"车门 / 儿童锁 / 全部",
+"domain":"VehicleDoor",
+"propertyId":100663339
+},
+{
+"topic":"VehicleDoor/ChildSafetyLock/FrontLeft",
+"description":"车门 / 儿童锁 / 前左",
+"domain":"VehicleDoor",
+"propertyId":100663335
+},
+{
+"topic":"VehicleDoor/ChildSafetyLock/FrontRight",
+"description":"车门 / 儿童锁 / 前右",
+"domain":"VehicleDoor",
+"propertyId":100663336
+},
+{
+"topic":"VehicleDoor/ChildSafetyLock/RearLeft",
+"description":"车门 / 儿童锁 / 后左",
+"domain":"VehicleDoor",
+"propertyId":100663337
+},
+{
+"topic":"VehicleDoor/ChildSafetyLock/RearRight",
+"description":"车门 / 儿童锁 / 后右",
+"domain":"VehicleDoor",
+"propertyId":100663338
+},
+{
+"topic":"VehicleDoor/Door",
+"description":"车门 / 车门",
+"domain":"VehicleDoor",
+"propertyId":100663305
+},
+{
+"topic":"VehicleDoor/Door/Back",
+"description":"车门 / 车门 / 后部",
+"domain":"VehicleDoor",
+"propertyId":100663345
+},
+{
+"topic":"VehicleDoor/Door/FrontLeft",
+"description":"车门 / 车门 / 前左",
+"domain":"VehicleDoor",
+"propertyId":100663340
+},
+{
+"topic":"VehicleDoor/Door/FrontRight",
+"description":"车门 / 车门 / 前右",
+"domain":"VehicleDoor",
+"propertyId":100663341
+},
+{
+"topic":"VehicleDoor/Door/Hood",
+"description":"车门 / 车门 / 机舱盖",
+"domain":"VehicleDoor",
+"propertyId":100663344
+},
+{
+"topic":"VehicleDoor/Door/RearLeft",
+"description":"车门 / 车门 / 后左",
+"domain":"VehicleDoor",
+"propertyId":100663342
+},
+{
+"topic":"VehicleDoor/Door/RearRight",
+"description":"车门 / 车门 / 后右",
+"domain":"VehicleDoor",
+"propertyId":100663343
+},
+{
+"topic":"VehicleDoor/DoorLock",
+"description":"车门 / 门锁",
+"domain":"VehicleDoor",
+"propertyId":100663306
+},
+{
+"topic":"VehicleDoor/DoorLock/Back",
+"description":"车门 / 门锁 / 后部",
+"domain":"VehicleDoor",
+"propertyId":100663351
+},
+{
+"topic":"VehicleDoor/DoorLock/FrontLeft",
+"description":"车门 / 门锁 / 前左",
+"domain":"VehicleDoor",
+"propertyId":100663346
+},
+{
+"topic":"VehicleDoor/DoorLock/FrontRight",
+"description":"车门 / 门锁 / 前右",
+"domain":"VehicleDoor",
+"propertyId":100663347
+},
+{
+"topic":"VehicleDoor/DoorLock/Hood",
+"description":"车门 / 门锁 / 机舱盖",
+"domain":"VehicleDoor",
+"propertyId":100663350
+},
+{
+"topic":"VehicleDoor/DoorLock/RearLeft",
+"description":"车门 / 门锁 / 后左",
+"domain":"VehicleDoor",
+"propertyId":100663348
+},
+{
+"topic":"VehicleDoor/DoorLock/RearRight",
+"description":"车门 / 门锁 / 后右",
+"domain":"VehicleDoor",
+"propertyId":100663349
+},
+{
+"topic":"VehicleDoor/DoorUnlockMode",
+"description":"车门 / Door Unlock Mode",
+"domain":"VehicleDoor",
+"propertyId":100663321
+},
+{
+"topic":"VehicleDoor/DrivingAutoLock",
+"description":"车门 / Driving Auto Lock",
+"domain":"VehicleDoor",
+"propertyId":100663322
+},
+{
+"topic":"VehicleDoor/GloveCase",
+"description":"车门 / Glove Case",
+"domain":"VehicleDoor",
+"propertyId":100663332
+},
+{
+"topic":"VehicleDoor/InductionUnlock",
+"description":"车门 / Induction Unlock",
+"domain":"VehicleDoor",
+"propertyId":100663298
+},
+{
+"topic":"VehicleDoor/LeavingAutoLock",
+"description":"车门 / Leaving Auto Lock",
+"domain":"VehicleDoor",
+"propertyId":100663299
+},
+{
+"topic":"VehicleDoor/LocksTrunkLock",
+"description":"车门 / Locks Trunk Lock",
+"domain":"VehicleDoor",
+"propertyId":100663297
+},
+{
+"topic":"VehicleDoor/ParkingAutoUnlock",
+"description":"车门 / Parking Auto Unlock",
+"domain":"VehicleDoor",
+"propertyId":100663302
+},
+{
+"topic":"VehicleDoor/TrunkDoorDegree",
+"description":"车门 / Trunk Door Degree",
+"domain":"VehicleDoor",
+"propertyId":100663333
+},
+{
+"topic":"VehicleDoor/TrunkDoorOpenDegree",
+"description":"车门 / 尾门开启角度",
+"domain":"VehicleDoor",
+"propertyId":100663307
+},
+{
+"topic":"VehicleDoor/TrunkSts",
+"description":"车门 / Trunk Sts",
+"domain":"VehicleDoor",
+"propertyId":150995050
+},
+{
+"topic":"VehicleInfo/VehicleColor",
+"description":"Vehicle Info / Vehicle Color",
+"domain":"VehicleInfo",
+"propertyId":150995054
+},
+{
+"topic":"VehicleMaintenance/ACFilterRepairLastKM",
+"description":"车辆维护 / ACFilter Repair Last KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994995
+},
+{
+"topic":"VehicleMaintenance/ACFilterRepairLastTime",
+"description":"车辆维护 / ACFilter Repair Last Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994994
+},
+{
+"topic":"VehicleMaintenance/ACFilterRepairNextKM",
+"description":"车辆维护 / ACFilter Repair Next KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994997
+},
+{
+"topic":"VehicleMaintenance/ACFilterRepairNextTime",
+"description":"车辆维护 / ACFilter Repair Next Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994996
+},
+{
+"topic":"VehicleMaintenance/AirFilterRepairLastKM",
+"description":"车辆维护 / Air Filter Repair Last KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994999
+},
+{
+"topic":"VehicleMaintenance/AirFilterRepairLastTime",
+"description":"车辆维护 / Air Filter Repair Last Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994998
+},
+{
+"topic":"VehicleMaintenance/AirFilterRepairNextKM",
+"description":"车辆维护 / Air Filter Repair Next KM",
+"domain":"VehicleMaintenance",
+"propertyId":150995001
+},
+{
+"topic":"VehicleMaintenance/AirFilterRepairNextTime",
+"description":"车辆维护 / Air Filter Repair Next Time",
+"domain":"VehicleMaintenance",
+"propertyId":150995000
+},
+{
+"topic":"VehicleMaintenance/BrakeFluidRepairLastKM",
+"description":"车辆维护 / Brake Fluid Repair Last KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994991
+},
+{
+"topic":"VehicleMaintenance/BrakeFluidRepairLastTime",
+"description":"车辆维护 / Brake Fluid Repair Last Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994990
+},
+{
+"topic":"VehicleMaintenance/BrakeFluidRepairNextKM",
+"description":"车辆维护 / Brake Fluid Repair Next KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994993
+},
+{
+"topic":"VehicleMaintenance/BrakeFluidRepairNextTime",
+"description":"车辆维护 / Brake Fluid Repair Next Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994992
+},
+{
+"topic":"VehicleMaintenance/OilFilterRepairLastKM",
+"description":"车辆维护 / Oil Filter Repair Last KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994983
+},
+{
+"topic":"VehicleMaintenance/OilFilterRepairLastTime",
+"description":"车辆维护 / Oil Filter Repair Last Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994982
+},
+{
+"topic":"VehicleMaintenance/OilFilterRepairNextKM",
+"description":"车辆维护 / Oil Filter Repair Next KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994985
+},
+{
+"topic":"VehicleMaintenance/OilFilterRepairNextTime",
+"description":"车辆维护 / Oil Filter Repair Next Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994984
+},
+{
+"topic":"VehicleMaintenance/SparkPlugRepairLastKM",
+"description":"车辆维护 / Spark Plug Repair Last KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994987
+},
+{
+"topic":"VehicleMaintenance/SparkPlugRepairLastTime",
+"description":"车辆维护 / Spark Plug Repair Last Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994986
+},
+{
+"topic":"VehicleMaintenance/SparkPlugRepairNextKM",
+"description":"车辆维护 / Spark Plug Repair Next KM",
+"domain":"VehicleMaintenance",
+"propertyId":150994989
+},
+{
+"topic":"VehicleMaintenance/SparkPlugRepairNextTime",
+"description":"车辆维护 / Spark Plug Repair Next Time",
+"domain":"VehicleMaintenance",
+"propertyId":150994988
+},
+{
+"topic":"VehicleMaintenance/VehicleMaintenanceNextKM",
+"description":"车辆维护 / Vehicle Maintenance Next KM",
+"domain":"VehicleMaintenance",
+"propertyId":150995009
+},
+{
+"topic":"VehicleMaintenance/VehicleMaintenanceNextTime",
+"description":"车辆维护 / Vehicle Maintenance Next Time",
+"domain":"VehicleMaintenance",
+"propertyId":150995008
+},
+{
+"topic":"VehicleMaintenance/VehicleMaintenanceNotice/Set",
+"description":"车辆维护 / Vehicle Maintenance Notice / Set",
+"domain":"VehicleMaintenance",
+"propertyId":150994980
+},
+{
+"topic":"VehicleMaintenance/VehicleMaintenanceSave",
+"description":"车辆维护 / Vehicle Maintenance Save",
+"domain":"VehicleMaintenance",
+"propertyId":150994981
+},
+{
+"topic":"VehicleSeat/CopilotHeat",
+"description":"座椅 / Copilot Heat",
+"domain":"VehicleSeat",
+"propertyId":50331729
+},
+{
+"topic":"VehicleSeat/CopilotVentilation",
+"description":"座椅 / Copilot Ventilation",
+"domain":"VehicleSeat",
+"propertyId":50331728
+},
+{
+"topic":"VehicleSeat/EasyEntry",
+"description":"座椅 / 便捷进出",
+"domain":"VehicleSeat",
+"propertyId":150994952
+},
+{
+"topic":"VehicleSeat/EasyEntry/FrontLeft",
+"description":"座椅 / 便捷进出 / 前左",
+"domain":"VehicleSeat",
+"propertyId":150995068
+},
+{
+"topic":"VehicleSeat/EasyEntry/FrontRight",
+"description":"座椅 / 便捷进出 / 前右",
+"domain":"VehicleSeat",
+"propertyId":150995069
+},
+{
+"topic":"VehicleSeat/EasyEntry/RearLeft",
+"description":"座椅 / 便捷进出 / 后左",
+"domain":"VehicleSeat",
+"propertyId":150995070
+},
+{
+"topic":"VehicleSeat/EasyEntry/RearMiddle",
+"description":"座椅 / 便捷进出 / 后中",
+"domain":"VehicleSeat",
+"propertyId":150995071
+},
+{
+"topic":"VehicleSeat/EasyEntry/RearRight",
+"description":"座椅 / 便捷进出 / 后右",
+"domain":"VehicleSeat",
+"propertyId":150995072
+},
+{
+"topic":"VehicleSeat/MainDriverHeat",
+"description":"座椅 / Main Driver Heat",
+"domain":"VehicleSeat",
+"propertyId":50331727
+},
+{
+"topic":"VehicleSeat/MainDriverVentilation",
+"description":"座椅 / Main Driver Ventilation",
+"domain":"VehicleSeat",
+"propertyId":50331726
+},
+{
+"topic":"VehicleSeat/MemoryResult",
+"description":"座椅 / Memory Result",
+"domain":"VehicleSeat",
+"propertyId":50331705
+},
+{
+"topic":"VehicleSeat/PhoneLeaveAlert",
+"description":"座椅 / Phone Leave Alert",
+"domain":"VehicleSeat",
+"propertyId":50331719
+},
+{
+"topic":"VehicleSeat/SeatBack",
+"description":"座椅 / 靠背",
+"domain":"VehicleSeat",
+"propertyId":50331688
+},
+{
+"topic":"VehicleSeat/SeatBack/FrontLeft",
+"description":"座椅 / 靠背 / 前左",
+"domain":"VehicleSeat",
+"propertyId":50331745
+},
+{
+"topic":"VehicleSeat/SeatBack/FrontRight",
+"description":"座椅 / 靠背 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331746
+},
+{
+"topic":"VehicleSeat/SeatBack/RearLeft",
+"description":"座椅 / 靠背 / 后左",
+"domain":"VehicleSeat",
+"propertyId":50331747
+},
+{
+"topic":"VehicleSeat/SeatBack/RearMiddle",
+"description":"座椅 / 靠背 / 后中",
+"domain":"VehicleSeat",
+"propertyId":50331748
+},
+{
+"topic":"VehicleSeat/SeatBack/RearRight",
+"description":"座椅 / 靠背 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331749
+},
+{
+"topic":"VehicleSeat/SeatBelt",
+"description":"座椅 / 安全带",
+"domain":"VehicleSeat",
+"propertyId":134217747
+},
+{
+"topic":"VehicleSeat/SeatBelt/FrontLeft",
+"description":"座椅 / 安全带 / 前左",
+"domain":"VehicleSeat",
+"propertyId":134217793
+},
+{
+"topic":"VehicleSeat/SeatBelt/FrontRight",
+"description":"座椅 / 安全带 / 前右",
+"domain":"VehicleSeat",
+"propertyId":134217794
+},
+{
+"topic":"VehicleSeat/SeatBelt/RearLeft",
+"description":"座椅 / 安全带 / 后左",
+"domain":"VehicleSeat",
+"propertyId":134217795
+},
+{
+"topic":"VehicleSeat/SeatBelt/RearMiddle",
+"description":"座椅 / 安全带 / 后中",
+"domain":"VehicleSeat",
+"propertyId":134217796
+},
+{
+"topic":"VehicleSeat/SeatBelt/RearRight",
+"description":"座椅 / 安全带 / 后右",
+"domain":"VehicleSeat",
+"propertyId":134217797
+},
+{
+"topic":"VehicleSeat/SeatBelt/SecondRowLeft",
+"description":"座椅 / 安全带 / 第二排左侧",
+"domain":"VehicleSeat",
+"propertyId":null
+},
+{
+"topic":"VehicleSeat/SeatBelt/SecondRowMiddle",
+"description":"座椅 / 安全带 / 第二排中间",
+"domain":"VehicleSeat",
+"propertyId":null
+},
+{
+"topic":"VehicleSeat/SeatBelt/SecondRowRight",
+"description":"座椅 / 安全带 / 第二排右侧",
+"domain":"VehicleSeat",
+"propertyId":null
+},
+{
+"topic":"VehicleSeat/SeatBelt/Warning",
+"description":"座椅 / 安全带 / 警告",
+"domain":"VehicleSeat",
+"propertyId":50331731
+},
+{
+"topic":"VehicleSeat/SeatBeltCheck",
+"description":"座椅 / 安全带检查",
+"domain":"VehicleSeat",
+"propertyId":50331706
+},
+{
+"topic":"VehicleSeat/SeatBeltCheck/Front",
+"description":"座椅 / 安全带检查 / 前排",
+"domain":"VehicleSeat",
+"propertyId":50331767
+},
+{
+"topic":"VehicleSeat/SeatBeltCheck/Rear",
+"description":"座椅 / 安全带检查 / 后排",
+"domain":"VehicleSeat",
+"propertyId":50331768
+},
+{
+"topic":"VehicleSeat/SeatCtrlWelomeMode",
+"description":"座椅 / Seat Ctrl Welome Mode",
+"domain":"VehicleSeat",
+"propertyId":50331680
+},
+{
+"topic":"VehicleSeat/SeatCushion",
+"description":"座椅 / 坐垫",
+"domain":"VehicleSeat",
+"propertyId":50331689
+},
+{
+"topic":"VehicleSeat/SeatCushion/FrontLeft",
+"description":"座椅 / 坐垫 / 前左",
+"domain":"VehicleSeat",
+"propertyId":50331750
+},
+{
+"topic":"VehicleSeat/SeatCushion/FrontRight",
+"description":"座椅 / 坐垫 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331751
+},
+{
+"topic":"VehicleSeat/SeatCushion/RearLeft",
+"description":"座椅 / 坐垫 / 后左",
+"domain":"VehicleSeat",
+"propertyId":50331752
+},
+{
+"topic":"VehicleSeat/SeatCushion/RearMiddle",
+"description":"座椅 / 坐垫 / 后中",
+"domain":"VehicleSeat",
+"propertyId":50331753
+},
+{
+"topic":"VehicleSeat/SeatCushion/RearRight",
+"description":"座椅 / 坐垫 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331754
+},
+{
+"topic":"VehicleSeat/SeatLeg",
+"description":"座椅 / 腿托",
+"domain":"VehicleSeat",
+"propertyId":50331655
+},
+{
+"topic":"VehicleSeat/SeatLeg/RearRight",
+"description":"座椅 / 腿托 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331739
+},
+{
+"topic":"VehicleSeat/SeatLumbarSupport",
+"description":"座椅 / 腰托",
+"domain":"VehicleSeat",
+"propertyId":50331698
+},
+{
+"topic":"VehicleSeat/SeatLumbarSupport/FrontLeft",
+"description":"座椅 / 腰托 / 前左",
+"domain":"VehicleSeat",
+"propertyId":50331763
+},
+{
+"topic":"VehicleSeat/SeatLumbarSupport/FrontRight",
+"description":"座椅 / 腰托 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331769
+},
+{
+"topic":"VehicleSeat/SeatMassage",
+"description":"座椅 / 座椅按摩",
+"domain":"VehicleSeat",
+"propertyId":50331694
+},
+{
+"topic":"VehicleSeat/SeatMassage/FrontLeft",
+"description":"座椅 / 座椅按摩 / 前左",
+"domain":"VehicleSeat",
+"propertyId":50331755
+},
+{
+"topic":"VehicleSeat/SeatMassage/FrontRight",
+"description":"座椅 / 座椅按摩 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331756
+},
+{
+"topic":"VehicleSeat/SeatMassage/RearLeft",
+"description":"座椅 / 座椅按摩 / 后左",
+"domain":"VehicleSeat",
+"propertyId":50331757
+},
+{
+"topic":"VehicleSeat/SeatMassage/RearRight",
+"description":"座椅 / 座椅按摩 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331758
+},
+{
+"topic":"VehicleSeat/SeatMassageMode",
+"description":"座椅 / 座椅按摩模式",
+"domain":"VehicleSeat",
+"propertyId":50331695
+},
+{
+"topic":"VehicleSeat/SeatMassageMode/FrontLeft",
+"description":"座椅 / 座椅按摩模式 / 前左",
+"domain":"VehicleSeat",
+"propertyId":50331759
+},
+{
+"topic":"VehicleSeat/SeatMassageMode/FrontRight",
+"description":"座椅 / 座椅按摩模式 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331760
+},
+{
+"topic":"VehicleSeat/SeatMassageMode/RearLeft",
+"description":"座椅 / 座椅按摩模式 / 后左",
+"domain":"VehicleSeat",
+"propertyId":50331761
+},
+{
+"topic":"VehicleSeat/SeatMassageMode/RearRight",
+"description":"座椅 / 座椅按摩模式 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331762
+},
+{
+"topic":"VehicleSeat/SeatMemory",
+"description":"座椅 / Seat Memory",
+"domain":"VehicleSeat",
+"propertyId":50331690
+},
+{
+"topic":"VehicleSeat/SeatMemoryName",
+"description":"座椅 / Seat Memory Name",
+"domain":"VehicleSeat",
+"propertyId":50331704
+},
+{
+"topic":"VehicleSeat/SeatMemoryPos",
+"description":"座椅 / Seat Memory Pos",
+"domain":"VehicleSeat",
+"propertyId":50331707
+},
+{
+"topic":"VehicleSeat/SeatMemoryRead",
+"description":"座椅 / Seat Memory Read",
+"domain":"VehicleSeat",
+"propertyId":50331697
+},
+{
+"topic":"VehicleSeat/SeatOccupied",
+"description":"座椅 / 座椅占用",
+"domain":"VehicleSeat",
+"propertyId":134217748
+},
+{
+"topic":"VehicleSeat/SeatOccupied/FrontLeft",
+"description":"座椅 / 座椅占用 / 前左",
+"domain":"VehicleSeat",
+"propertyId":134217798
+},
+{
+"topic":"VehicleSeat/SeatOccupied/FrontRight",
+"description":"座椅 / 座椅占用 / 前右",
+"domain":"VehicleSeat",
+"propertyId":134217799
+},
+{
+"topic":"VehicleSeat/SeatOccupied/RearLeft",
+"description":"座椅 / 座椅占用 / 后左",
+"domain":"VehicleSeat",
+"propertyId":134217800
+},
+{
+"topic":"VehicleSeat/SeatOccupied/RearMiddle",
+"description":"座椅 / 座椅占用 / 后中",
+"domain":"VehicleSeat",
+"propertyId":134217801
+},
+{
+"topic":"VehicleSeat/SeatOccupied/RearRight",
+"description":"座椅 / 座椅占用 / 后右",
+"domain":"VehicleSeat",
+"propertyId":134217802
+},
+{
+"topic":"VehicleSeat/SeatOnekeyReset",
+"description":"座椅 / 座椅一键复位",
+"domain":"VehicleSeat",
+"propertyId":50331699
+},
+{
+"topic":"VehicleSeat/SeatOnekeyReset/FrontRight",
+"description":"座椅 / 座椅一键复位 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331764
+},
+{
+"topic":"VehicleSeat/SeatOnekeyReset/RearLeft",
+"description":"座椅 / 座椅一键复位 / 后左",
+"domain":"VehicleSeat",
+"propertyId":50331765
+},
+{
+"topic":"VehicleSeat/SeatOnekeyReset/RearRight",
+"description":"座椅 / 座椅一键复位 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331766
+},
+{
+"topic":"VehicleSeat/SeatPosition",
+"description":"座椅 / 座椅位置",
+"domain":"VehicleSeat",
+"propertyId":50331687
+},
+{
+"topic":"VehicleSeat/SeatPosition/FrontLeft",
+"description":"座椅 / 座椅位置 / 前左",
+"domain":"VehicleSeat",
+"propertyId":50331740
+},
+{
+"topic":"VehicleSeat/SeatPosition/FrontRight",
+"description":"座椅 / 座椅位置 / 前右",
+"domain":"VehicleSeat",
+"propertyId":50331741
+},
+{
+"topic":"VehicleSeat/SeatPosition/RearLeft",
+"description":"座椅 / 座椅位置 / 后左",
+"domain":"VehicleSeat",
+"propertyId":50331742
+},
+{
+"topic":"VehicleSeat/SeatPosition/RearMiddle",
+"description":"座椅 / 座椅位置 / 后中",
+"domain":"VehicleSeat",
+"propertyId":50331743
+},
+{
+"topic":"VehicleSeat/SeatPosition/RearRight",
+"description":"座椅 / 座椅位置 / 后右",
+"domain":"VehicleSeat",
+"propertyId":50331744
+},
+{
+"topic":"VehicleSettings/Default",
+"description":"Vehicle Settings / Default",
+"domain":"VehicleSettings",
+"propertyId":150995059
+},
+{
+"topic":"VehicleWheel/TyrePressure",
+"description":"车轮 / 胎压",
+"domain":"VehicleWheel",
+"propertyId":150994945
+},
+{
+"topic":"VehicleWheel/TyrePressure/FrontLeft",
+"description":"车轮 / 胎压 / 前左",
+"domain":"VehicleWheel",
+"propertyId":150995060
+},
+{
+"topic":"VehicleWheel/TyrePressure/FrontLeft_DiSABLE",
+"description":"车轮 / 胎压 / Front Left Di SABLE",
+"domain":"VehicleWheel",
+"propertyId":150995055
+},
+{
+"topic":"VehicleWheel/TyrePressure/FrontRight",
+"description":"车轮 / 胎压 / 前右",
+"domain":"VehicleWheel",
+"propertyId":150995061
+},
+{
+"topic":"VehicleWheel/TyrePressure/FrontRight_DiSABLE",
+"description":"车轮 / 胎压 / Front Right Di SABLE",
+"domain":"VehicleWheel",
+"propertyId":150995056
+},
+{
+"topic":"VehicleWheel/TyrePressure/RearLeft",
+"description":"车轮 / 胎压 / 后左",
+"domain":"VehicleWheel",
+"propertyId":150995062
+},
+{
+"topic":"VehicleWheel/TyrePressure/RearLeft_DiSABLE",
+"description":"车轮 / 胎压 / Rear Left Di SABLE",
+"domain":"VehicleWheel",
+"propertyId":150995057
+},
+{
+"topic":"VehicleWheel/TyrePressure/RearRight",
+"description":"车轮 / 胎压 / 后右",
+"domain":"VehicleWheel",
+"propertyId":150995063
+},
+{
+"topic":"VehicleWheel/TyrePressure/RearRight_DiSABLE",
+"description":"车轮 / 胎压 / Rear Right Di SABLE",
+"domain":"VehicleWheel",
+"propertyId":150995058
+},
+{
+"topic":"VehicleWheel/TyreTemperature",
+"description":"车轮 / 胎温",
+"domain":"VehicleWheel",
+"propertyId":150994946
+},
+{
+"topic":"VehicleWheel/TyreTemperature/FrontLeft",
+"description":"车轮 / 胎温 / 前左",
+"domain":"VehicleWheel",
+"propertyId":150995064
+},
+{
+"topic":"VehicleWheel/TyreTemperature/FrontRight",
+"description":"车轮 / 胎温 / 前右",
+"domain":"VehicleWheel",
+"propertyId":150995065
+},
+{
+"topic":"VehicleWheel/TyreTemperature/RearLeft",
+"description":"车轮 / 胎温 / 后左",
+"domain":"VehicleWheel",
+"propertyId":150995066
+},
+{
+"topic":"VehicleWheel/TyreTemperature/RearRight",
+"description":"车轮 / 胎温 / 后右",
+"domain":"VehicleWheel",
+"propertyId":150995067
+},
+{
+"topic":"VehicleWindow/FrontLeftWindow",
+"description":"车窗与后视镜 / Front Left Window",
+"domain":"VehicleWindow",
+"propertyId":201326622
+},
+{
+"topic":"VehicleWindow/FrontRightWindow",
+"description":"车窗与后视镜 / Front Right Window",
+"domain":"VehicleWindow",
+"propertyId":201326623
+},
+{
+"topic":"VehicleWindow/MirrorMemResult",
+"description":"车窗与后视镜 / Mirror Mem Result",
+"domain":"VehicleWindow",
+"propertyId":16777240
+},
+{
+"topic":"VehicleWindow/RearLeftWindow",
+"description":"车窗与后视镜 / Rear Left Window",
+"domain":"VehicleWindow",
+"propertyId":201326624
+},
+{
+"topic":"VehicleWindow/RearMirrorPositionAdjust",
+"description":"车窗与后视镜 / Rear Mirror Position Adjust",
+"domain":"VehicleWindow",
+"propertyId":16777247
+},
+{
+"topic":"VehicleWindow/RearMirrorRotationAdjust",
+"description":"车窗与后视镜 / Rear Mirror Rotation Adjust",
+"domain":"VehicleWindow",
+"propertyId":16777246
+},
+{
+"topic":"VehicleWindow/RearRightWindow",
+"description":"车窗与后视镜 / Rear Right Window",
+"domain":"VehicleWindow",
+"propertyId":201326625
+},
+{
+"topic":"VehicleWindow/RearViewMirror",
+"description":"车窗与后视镜 / 后视镜",
+"domain":"VehicleWindow",
+"propertyId":16777219
+},
+{
+"topic":"VehicleWindow/RearViewMirror/Left",
+"description":"车窗与后视镜 / 后视镜 / 左侧",
+"domain":"VehicleWindow",
+"propertyId":16777252
+},
+{
+"topic":"VehicleWindow/RearViewMirror/Right",
+"description":"车窗与后视镜 / 后视镜 / 右侧",
+"domain":"VehicleWindow",
+"propertyId":16777253
+},
+{
+"topic":"VehicleWindow/RearViewMirrorAcoust",
+"description":"车窗与后视镜 / 后视镜提示音",
+"domain":"VehicleWindow",
+"propertyId":16777241
+},
+{
+"topic":"VehicleWindow/RearViewMirrorAcoust/Left",
+"description":"车窗与后视镜 / 后视镜提示音 / 左侧",
+"domain":"VehicleWindow",
+"propertyId":16777258
+},
+{
+"topic":"VehicleWindow/RearViewMirrorAcoust/Right",
+"description":"车窗与后视镜 / 后视镜提示音 / 右侧",
+"domain":"VehicleWindow",
+"propertyId":16777259
+},
+{
+"topic":"VehicleWindow/RearViewMirrorAutoFold",
+"description":"车窗与后视镜 / 后视镜自动折叠",
+"domain":"VehicleWindow",
+"propertyId":16777218
+},
+{
+"topic":"VehicleWindow/RearViewMirrorAutoTurnDown",
+"description":"车窗与后视镜 / 后视镜自动下翻",
+"domain":"VehicleWindow",
+"propertyId":16777217
+},
+{
+"topic":"VehicleWindow/RearViewMirrorAutoTurnDown/Set",
+"description":"车窗与后视镜 / 后视镜自动下翻 / Set",
+"domain":"VehicleWindow",
+"propertyId":1694498817
+},
+{
+"topic":"VehicleWindow/RearViewMirrorFold",
+"description":"车窗与后视镜 / Rear View Mirror Fold",
+"domain":"VehicleWindow",
+"propertyId":16777223
+},
+{
+"topic":"VehicleWindow/RearViewMirrorHorizontalPosition",
+"description":"车窗与后视镜 / 后视镜水平位置",
+"domain":"VehicleWindow",
+"propertyId":16777220
+},
+{
+"topic":"VehicleWindow/RearViewMirrorHorizontalPosition/Left",
+"description":"车窗与后视镜 / 后视镜水平位置 / 左侧",
+"domain":"VehicleWindow",
+"propertyId":16777254
+},
+{
+"topic":"VehicleWindow/RearViewMirrorHorizontalPosition/Right",
+"description":"车窗与后视镜 / 后视镜水平位置 / 右侧",
+"domain":"VehicleWindow",
+"propertyId":16777255
+},
+{
+"topic":"VehicleWindow/RearViewMirrorMemory",
+"description":"车窗与后视镜 / 后视镜记忆",
+"domain":"VehicleWindow",
+"propertyId":16777222
+},
+{
+"topic":"VehicleWindow/RearViewMirrorMemoryRead",
+"description":"车窗与后视镜 / Rear View Mirror Memory Read",
+"domain":"VehicleWindow",
+"propertyId":16777232
+},
+{
+"topic":"VehicleWindow/RearViewMirrorVerticalPosition",
+"description":"车窗与后视镜 / 后视镜垂直位置",
+"domain":"VehicleWindow",
+"propertyId":16777221
+},
+{
+"topic":"VehicleWindow/RearViewMirrorVerticalPosition/Left",
+"description":"车窗与后视镜 / 后视镜垂直位置 / 左侧",
+"domain":"VehicleWindow",
+"propertyId":16777256
+},
+{
+"topic":"VehicleWindow/RearViewMirrorVerticalPosition/Right",
+"description":"车窗与后视镜 / 后视镜垂直位置 / 右侧",
+"domain":"VehicleWindow",
+"propertyId":16777257
+},
+{
+"topic":"VehicleWindow/RelateKeyOrFaceID",
+"description":"车窗与后视镜 / Relate Key Or Face 编号",
+"domain":"VehicleWindow",
+"propertyId":16777250
+},
+{
+"topic":"VehicleWindow/RlsClose",
+"description":"车窗与后视镜 / Rls Close",
+"domain":"VehicleWindow",
+"propertyId":201326619
+},
+{
+"topic":"VehicleWindow/SeatAndRearMirrorEnableSave",
+"description":"车窗与后视镜 / Seat And Rear Mirror Enable Save",
+"domain":"VehicleWindow",
+"propertyId":16777249
+},
+{
+"topic":"VehicleWindow/SeatAndRearMirrorPosition",
+"description":"车窗与后视镜 / Seat And Rear Mirror Position",
+"domain":"VehicleWindow",
+"propertyId":16777242
+},
+{
+"topic":"VehicleWindow/SeatAndRearMirrorPositionStore",
+"description":"车窗与后视镜 / Seat And Rear Mirror Position Store",
+"domain":"VehicleWindow",
+"propertyId":16777251
+},
+{
+"topic":"VehicleWindow/SeatForeBackAdjust",
+"description":"车窗与后视镜 / Seat Fore Back Adjust",
+"domain":"VehicleWindow",
+"propertyId":16777244
+},
+{
+"topic":"VehicleWindow/SeatPositionAndKey",
+"description":"车窗与后视镜 / Seat Position And Key",
+"domain":"VehicleWindow",
+"propertyId":16777248
+},
+{
+"topic":"VehicleWindow/SeatRotationAngleAdjust",
+"description":"车窗与后视镜 / Seat Rotation Angle Adjust",
+"domain":"VehicleWindow",
+"propertyId":16777245
+},
+{
+"topic":"VehicleWindow/SeatUpDownAdjust",
+"description":"车窗与后视镜 / Seat Up Down Adjust",
+"domain":"VehicleWindow",
+"propertyId":16777243
+},
+{
+"topic":"VehicleWindow/SetLookup",
+"description":"车窗与后视镜 / Set Lookup",
+"domain":"VehicleWindow",
+"propertyId":201326618
+},
+{
+"topic":"VehicleWindow/SunRoofPosition",
+"description":"车窗与后视镜 / Sun Roof Position",
+"domain":"VehicleWindow",
+"propertyId":201326626
+},
+{
+"topic":"VehicleWindow/SunShade",
+"description":"车窗与后视镜 / 遮阳帘",
+"domain":"VehicleWindow",
+"propertyId":201326594
+},
+{
+"topic":"VehicleWindow/SunShade/Front",
+"description":"车窗与后视镜 / 遮阳帘 / 前排",
+"domain":"VehicleWindow",
+"propertyId":201326632
+},
+{
+"topic":"VehicleWindow/SunShade/Rear",
+"description":"车窗与后视镜 / 遮阳帘 / 后排",
+"domain":"VehicleWindow",
+"propertyId":201326633
+},
+{
+"topic":"VehicleWindow/SunShade/Top",
+"description":"车窗与后视镜 / 遮阳帘 / 顶部",
+"domain":"VehicleWindow",
+"propertyId":201326634
+},
+{
+"topic":"VehicleWindow/TopWindow",
+"description":"车窗与后视镜 / Top Window",
+"domain":"VehicleWindow",
+"propertyId":201326621
+},
+{
+"topic":"VehicleWindow/Window",
+"description":"车窗与后视镜 / 车窗",
+"domain":"VehicleWindow",
+"propertyId":201326593
+},
+{
+"topic":"VehicleWindow/Window/All",
+"description":"车窗与后视镜 / 车窗 / 全部",
+"domain":"VehicleWindow",
+"propertyId":201326620
+},
+{
+"topic":"VehicleWindow/Window/FrontLeft",
+"description":"车窗与后视镜 / 车窗 / 前左",
+"domain":"VehicleWindow",
+"propertyId":201326627
+},
+{
+"topic":"VehicleWindow/Window/FrontRight",
+"description":"车窗与后视镜 / 车窗 / 前右",
+"domain":"VehicleWindow",
+"propertyId":201326628
+},
+{
+"topic":"VehicleWindow/Window/RearLeft",
+"description":"车窗与后视镜 / 车窗 / 后左",
+"domain":"VehicleWindow",
+"propertyId":201326629
+},
+{
+"topic":"VehicleWindow/Window/RearRight",
+"description":"车窗与后视镜 / 车窗 / 后右",
+"domain":"VehicleWindow",
+"propertyId":201326630
+},
+{
+"topic":"VehicleWindow/Window/Top",
+"description":"车窗与后视镜 / 车窗 / 顶部",
+"domain":"VehicleWindow",
+"propertyId":201326631
+},
+{
+"topic":"VehicleWindow/WindowLock",
+"description":"车窗与后视镜 / 车窗锁",
+"domain":"VehicleWindow",
+"propertyId":201326595
+},
+{
+"topic":"VehicleWindow/WindowLock/FrontLeft",
+"description":"车窗与后视镜 / 车窗锁 / 前左",
+"domain":"VehicleWindow",
+"propertyId":201326635
+},
+{
+"topic":"VehicleWindow/WindowLock/FrontRight",
+"description":"车窗与后视镜 / 车窗锁 / 前右",
+"domain":"VehicleWindow",
+"propertyId":201326636
+},
+{
+"topic":"VehicleWindow/WindowLock/RearLeft",
+"description":"车窗与后视镜 / 车窗锁 / 后左",
+"domain":"VehicleWindow",
+"propertyId":201326637
+},
+{
+"topic":"VehicleWindow/WindowLock/RearRight",
+"description":"车窗与后视镜 / 车窗锁 / 后右",
+"domain":"VehicleWindow",
+"propertyId":201326638
+},
+{
+"topic":"VehicleWindow/Wiper",
+"description":"车窗与后视镜 / 雨刮",
+"domain":"VehicleWindow",
+"propertyId":150994963
+},
+{
+"topic":"VehicleWindow/Wiper/Front",
+"description":"车窗与后视镜 / 雨刮 / 前排",
+"domain":"VehicleWindow",
+"propertyId":150995073
+},
+{
+"topic":"VehicleWindow/Wiper/Rear",
+"description":"车窗与后视镜 / 雨刮 / 后排",
+"domain":"VehicleWindow",
+"propertyId":150995074
+},
+{
+"topic":"VehicleWindow/WiperAcoust",
+"description":"车窗与后视镜 / 雨刮提示音",
+"domain":"VehicleWindow",
+"propertyId":150995025
+},
+{
+"topic":"VehicleWindow/WiperAcoust/Front",
+"description":"车窗与后视镜 / 雨刮提示音 / 前排",
+"domain":"VehicleWindow",
+"propertyId":150995079
+},
+{
+"topic":"VehicleWindow/WiperAcoust/Rear",
+"description":"车窗与后视镜 / 雨刮提示音 / 后排",
+"domain":"VehicleWindow",
+"propertyId":150995080
+},
+{
+"topic":"VehicleWindow/WiperStatus",
+"description":"车窗与后视镜 / 雨刮状态",
+"domain":"VehicleWindow",
+"propertyId":150994972
+},
+{
+"topic":"VehicleWindow/WiperStatus/Front",
+"description":"车窗与后视镜 / 雨刮状态 / 前排",
+"domain":"VehicleWindow",
+"propertyId":150995075
+},
+{
+"topic":"VehicleWindow/WiperStatus/Rear",
+"description":"车窗与后视镜 / 雨刮状态 / 后排",
+"domain":"VehicleWindow",
+"propertyId":150995076
+},
+{
+"topic":"Warning/DoorOpen",
+"description":"警告 / 车门开启",
+"domain":"Warning",
+"propertyId":184549394
+},
+{
+"topic":"Warning/DriverFatigue",
+"description":"警告 / 驾驶员疲劳提醒",
+"domain":"Warning",
+"propertyId":184549397
+},
+{
+"topic":"Warning/EngineOil",
+"description":"警告 / 机油报警",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/FuelTankLow",
+"description":"警告 / 燃油不足",
+"domain":"Warning",
+"propertyId":184549396
+},
+{
+"topic":"Warning/LimitPower",
+"description":"警告 / 动力受限",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/PoorAirQuality",
+"description":"警告 / 空气质量差提醒",
+"domain":"Warning",
+"propertyId":184549398
+},
+{
+"topic":"Warning/PowerBatteryLow",
+"description":"警告 / 动力电池电量低",
+"domain":"Warning",
+"propertyId":184549395
+},
+{
+"topic":"Warning/PowerBatteryLowVoice",
+"description":"警告 / 动力电池电量低提示音",
+"domain":"Warning",
+"propertyId":184549402
+},
+{
+"topic":"Warning/ScreenHighTemperature/1",
+"description":"警告 / 屏幕高温 / 1",
+"domain":"Warning",
+"propertyId":184549406
+},
+{
+"topic":"Warning/ScreenHighTemperature/2",
+"description":"警告 / 屏幕高温 / 2",
+"domain":"Warning",
+"propertyId":184549407
+},
+{
+"topic":"Warning/ScreenHighTemperature/3",
+"description":"警告 / 屏幕高温 / 3",
+"domain":"Warning",
+"propertyId":184549408
+},
+{
+"topic":"Warning/ScreenHighTemperature/4",
+"description":"警告 / 屏幕高温 / 4",
+"domain":"Warning",
+"propertyId":184549409
+},
+{
+"topic":"Warning/SeriouslyCrash",
+"description":"警告 / 严重碰撞",
+"domain":"Warning",
+"propertyId":184549403
+},
+{
+"topic":"Warning/TPMS",
+"description":"警告 / 胎压监测",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/TPMS/FrontLeft",
+"description":"警告 / 胎压监测 / 前左",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/TPMS/FrontRight",
+"description":"警告 / 胎压监测 / 前右",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/TPMS/RearLeft",
+"description":"警告 / 胎压监测 / 后左",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/TPMS/RearRight",
+"description":"警告 / 胎压监测 / 后右",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"Warning/WaterTemperatureHigh",
+"description":"警告 / 水温高",
+"domain":"Warning",
+"propertyId":null
+},
+{
+"topic":"controlRadio/req",
+"description":"control Radio / req",
+"domain":"controlRadio",
+"propertyId":721420293
+},
+{
+"topic":"custom_input_event_1",
+"description":"custom input event 1",
+"domain":"custom_input_event_1",
+"propertyId":1845493761
+},
+{
+"topic":"custom_input_event_2",
+"description":"custom input event 2",
+"domain":"custom_input_event_2",
+"propertyId":1845493762
+},
+{
+"topic":"custom_input_event_long_1",
+"description":"custom input event long 1",
+"domain":"custom_input_event_long_1",
+"propertyId":1845493763
+},
+{
+"topic":"custom_input_event_long_2",
+"description":"custom input event long 2",
+"domain":"custom_input_event_long_2",
+"propertyId":1845493764
+},
+{
+"topic":"icdriving/ResetIvi",
+"description":"仪表驾驶 / Reset Ivi",
+"domain":"icdriving",
+"propertyId":184549411
+},
+{
+"topic":"icdriving/UsageMode",
+"description":"仪表驾驶 / Usage Mode",
+"domain":"icdriving",
+"propertyId":150995007
+},
+{
+"topic":"icinput/event",
+"description":"icinput / event",
+"domain":"icinput",
+"propertyId":838860805
+},
+{
+"topic":"ictelltale/VehicleFaultInfo",
+"description":"ictelltale / Vehicle Fault Info",
+"domain":"ictelltale",
+"propertyId":184549404
+},
+{
+"topic":"misc_service/command/qnx_tcpdump_request/Set",
+"description":"系统服务 / 命令 / QNX tcpdump request / Set",
+"domain":"misc_service",
+"propertyId":285212688
+},
+{
+"topic":"misc_service/command/qnx_tcpdump_response",
+"description":"系统服务 / 命令 / QNX tcpdump response",
+"domain":"misc_service",
+"propertyId":285212689
+},
+{
+"topic":"misc_service/command/rawdump_request/Set",
+"description":"系统服务 / 命令 / rawdump request / Set",
+"domain":"misc_service",
+"propertyId":285212680
+},
+{
+"topic":"misc_service/command/rawdump_response",
+"description":"系统服务 / 命令 / rawdump response",
+"domain":"misc_service",
+"propertyId":285212681
+},
+{
+"topic":"music",
+"description":"music",
+"domain":"music",
+"propertyId":553648129
+},
+{
+"topic":"music_req",
+"description":"music req",
+"domain":"music_req",
+"propertyId":553648130
+},
+{
+"topic":"time_12_24",
+"description":"time 12 24",
+"domain":"time_12_24",
+"propertyId":889192449
+},
+{
+"topic":"uartrpc_svc/pm/resp",
+"description":"uartrpc svc / pm / resp",
+"domain":"uartrpc_svc",
+"propertyId":754974731
+},
+{
+"topic":"update/mode",
+"description":"update / 模式",
+"domain":"update",
+"propertyId":587202573
+},
+{
+"topic":"vehctrlSts/MultiDoorOpenSts",
+"description":"整车控制状态 / 多车门开启状态",
+"domain":"vehctrlSts",
+"propertyId":null
+}
+]
+}

@@ -5,10 +5,10 @@ plugins {
 }
 
 android {
-    namespace = "io.github.zhangbin002.driveragent.app"
+    namespace = "com.driveragent.vehicle.app"
     compileSdk = 35
     defaultConfig {
-        applicationId = "io.github.zhangbin002.driveragent"
+        applicationId = "com.driveragent.vehicle"
         minSdk = 29
         targetSdk = 35
         versionCode = 1

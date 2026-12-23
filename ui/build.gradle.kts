@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.zhangbin002.driveragent.ui"
+    namespace = "com.driveragent.vehicle.ui"
     compileSdk = 35
     defaultConfig { minSdk = 29 }
     compileOptions {

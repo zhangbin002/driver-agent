@@ -1,0 +1,8 @@
+{
+  "schema": "signal-registry.v1",
+  "signals": [
+    { "topic": "ADAS/AEBSwitch", "description": "辅助驾驶 / AEB 开关", "domain": "ADAS", "propertyId": 218103814 },
+    { "topic": "AC/ACMode", "description": "空调 / 空调模式", "domain": "AC", "propertyId": null },
+    { "topic": "GPS/latitude", "description": "GPS / 纬度", "domain": "GPS" }
+  ]
+}

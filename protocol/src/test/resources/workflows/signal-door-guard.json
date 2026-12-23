@@ -1,0 +1,16 @@
+{
+  "schema": "workflow.v1",
+  "id": "signal-door-guard",
+  "version": 1,
+  "name": "Close door when parked",
+  "trigger": {
+    "mode": "onUpdate",
+    "condition": { "signal": "vehicle_speed", "operator": "lessThan", "value": 1 }
+  },
+  "task": {
+    "id": "close-door",
+    "type": "command",
+    "action": "set_signal",
+    "arguments": { "key": "door_pos_front_left", "value": false }
+  }
+}

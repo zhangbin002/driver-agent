@@ -9,7 +9,7 @@ import java.util.Map;
 import java.util.Set;
 
 public final class GovernanceSelfTest {
-    private static final String RUNTIME_PACKAGE = "package io.github.zhangbin002.driveragent.runtime\n";
+    private static final String RUNTIME_PACKAGE = "package com.driveragent.vehicle.runtime\n";
 
     private GovernanceSelfTest() {
     }

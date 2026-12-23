@@ -9,7 +9,7 @@ import java.util.Set;
 import java.util.function.Consumer;
 
 final class Architecture {
-    static final String PACKAGE_ROOT = "io.github.zhangbin002.driveragent";
+    static final String PACKAGE_ROOT = "com.driveragent.vehicle";
     static final String ADAPTER_CONTAINER = ":adapter";
     private static final Map<String, String> PACKAGES = Map.ofEntries(
         Map.entry(":app", "app"),
