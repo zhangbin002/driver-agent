@@ -38,10 +38,14 @@ class VehicleSafetyPolicyTest {
     }
 
     @Test
-    fun allowsHighRiskCommandsWithoutSpeedOrWithStaleSpeed() {
+    fun deniesHighRiskCommandsWithoutSpeedOrWithStaleSpeed() {
+        val expected = AuditVerdict.Deny(
+            VehicleSafetyPolicy.SPEED_LOCKOUT,
+            "车速状态未知，暂不允许车门或后备箱操作",
+        )
         assertEquals(AuditVerdict.Allow, VehicleSafetyPolicy.audit(door, null, now))
-        assertEquals(AuditVerdict.Allow, VehicleSafetyPolicy.audit(door, emptySnapshot(), now))
-        assertEquals(AuditVerdict.Allow, VehicleSafetyPolicy.audit(door, staleSnapshot(), now))
+        assertEquals(expected, VehicleSafetyPolicy.audit(door, emptySnapshot(), now))
+        assertEquals(expected, VehicleSafetyPolicy.audit(door, staleSnapshot(), now))
     }
 
     @Test

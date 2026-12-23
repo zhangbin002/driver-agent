@@ -27,8 +27,9 @@ object VehicleSafetyPolicy {
     fun audit(command: VehicleCommand, snapshot: VehicleSnapshot?, nowMillis: Long): AuditVerdict {
         if (command !is VehicleCommand.SetSignal || snapshot == null) return AuditVerdict.Allow
         if (riskLevel(command.key) != CommandRiskLevel.HIGH) return AuditVerdict.Allow
-        val speed = snapshot.currentValue(speedKey, nowMillis, SPEED_FRESH_MILLIS) as? SignalValue.Number
-        val current = speed?.value ?: 0.0
+        val speed = snapshot.freshValue(speedKey, nowMillis, SPEED_FRESH_MILLIS) as? SignalValue.Number
+            ?: return AuditVerdict.Deny(SPEED_LOCKOUT, "车速状态未知，暂不允许车门或后备箱操作")
+        val current = speed.value
         if (current >= STATIONARY_SPEED_KMH) {
             return AuditVerdict.Deny(SPEED_LOCKOUT, "当前车速 ${trim(current)} km/h，行驶中禁止车门或后备箱操作")
         }

@@ -44,8 +44,8 @@ internal object SignalCommands {
     }
 
     private fun positionValue(text: String): SignalValue? = when (text.lowercase()) {
-        "open" -> SignalValue.Number(FULLY_OPEN_PERCENT)
-        "close" -> SignalValue.Number(0.0)
+        "open", "on" -> SignalValue.Number(FULLY_OPEN_PERCENT)
+        "close", "off" -> SignalValue.Number(0.0)
         else -> text.toDoubleOrNull()?.let(SignalValue::Number)
     }
 
@@ -62,19 +62,34 @@ internal object SignalCommands {
 
 private object HvacSignalKeys {
     fun key(target: String, position: String): String? = when (target) {
-        "temperature" -> positionalKey("hvac_temperature", position)
+        "temperature" -> temperatureKey(position)
         "fan_speed" -> fanSpeedKey(position)
         "wind_direction" -> positionalKey("hvac_wind_direction", position)
+        "mode" -> fixedKey(target)
         "ac_on" -> acKey(position)
         "seat_heating" -> seatHeatingKey(position)
-        "seat_ventilation" -> positionalKey("seat_ventilation", position)
-        "seat_massage" -> positionalKey("seat_massage", position)
+        "seat_ventilation" -> seatComfortKey("seat_ventilation", position)
+        "seat_massage" -> seatComfortKey("seat_massage", position)
         else -> fixedKey(target)
     }
 
     private fun fixedKey(target: String): String? = when (target) {
+        "mode" -> "hvac_mode"
         "recirculation" -> "hvac_recirculation"
         "air_purification" -> "air_purification_on"
+        else -> null
+    }
+
+    private fun temperatureKey(position: String): String? = when (position) {
+        "driver" -> "hvac_temperature_driver"
+        "passenger" -> "hvac_temperature_passenger"
+        "rear" -> "hvac_temperature_rear"
+        else -> null
+    }
+
+    private fun seatComfortKey(base: String, position: String): String? = when (position) {
+        "driver" -> "${base}_driver"
+        "passenger" -> "${base}_passenger"
         else -> null
     }
 

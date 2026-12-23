@@ -41,6 +41,7 @@ data class SignalDescriptor(
         val current = value.value
         val minimum = spec.min
         val maximum = spec.max
+        if (!current.isFinite()) return "$displayName must be finite"
         if (minimum != null && current < minimum) return "$displayName must be at least $minimum$unit"
         if (maximum != null && current > maximum) return "$displayName must be at most $maximum$unit"
         return null

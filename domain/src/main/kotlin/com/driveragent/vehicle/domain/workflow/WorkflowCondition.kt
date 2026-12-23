@@ -37,7 +37,7 @@ sealed interface WorkflowCondition {
         }
 
         override fun matches(snapshot: VehicleSnapshot, nowMillis: Long, freshnessMillis: Long): Boolean? {
-            val current = snapshot.currentValue(signal, nowMillis, freshnessMillis)
+            val current = snapshot.currentValue(signal)
             return when (value) {
                 is SignalValue.Flag -> (current as? SignalValue.Flag)?.let { it.value == value.value }
                 is SignalValue.Number -> (current as? SignalValue.Number)?.value

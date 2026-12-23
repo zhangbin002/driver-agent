@@ -52,7 +52,7 @@ class ConversationAgent(
         repeat(MAX_TOOL_ROUNDS + 1) { round ->
             val response = requestReply(turn, this)
             if (response.toolCalls.isEmpty()) {
-                emit(ChatEvent.Reply(response))
+                emit(ChatEvent.Reply(turn.finalReply(response)))
                 return@flow
             }
             check(round < MAX_TOOL_ROUNDS) { "The conversation exceeded the tool round limit." }
@@ -181,6 +181,16 @@ class ConversationAgent(
         var retryBase: PreparedContext? = null
         private val instructions = (listOf(SYSTEM_INSTRUCTIONS) + skills.instructions)
             .map { ChatMessage(ChatRole.SYSTEM, it) }
+
+        fun finalReply(response: ChatMessage): ChatMessage {
+            val failures = messages.filter { message ->
+                message.role == ChatRole.TOOL &&
+                    (message.content.startsWith("FAILED:") || message.content.startsWith("UNKNOWN:"))
+            }
+            if (failures.isEmpty()) return response
+            val detail = failures.joinToString(" ") { it.content }
+            return response.copy(content = "车辆操作未成功。$detail")
+        }
 
         fun contextRequest() = ContextRequest(
             request.settings.profile,

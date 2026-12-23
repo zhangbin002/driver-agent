@@ -55,18 +55,10 @@ class WorkflowEngineTest {
     }
 
     @Test
-    fun missingOrStalePreconditionBlocksUntilAFreshEnteringEdge() = runBlocking {
+    fun knownPreconditionRemainsValidWhenItsValueDoesNotRefresh() = runBlocking {
         withWorkflowRig { rig ->
             rig.start(workflow("precondition", seatHeat()).copy(precondition = mildTemperature))
-            rig.baseline(occupied = false)
-            rig.occupancy(true)
-            rig.occupancy(false)
-            rig.temperature(20.0, atMillis = 0)
-            rig.occupancy(true)
-            rig.temperature(20.0)
-            assertTrue(rig.store.logs.value.isEmpty())
-
-            rig.occupancy(false)
+            rig.baseline(occupied = false, temperature = 20.0)
             rig.occupancy(true)
             assertEquals(WorkflowRunStatus.SUCCEEDED, rig.awaitRuns(1).single().status)
         }

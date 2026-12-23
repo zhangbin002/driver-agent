@@ -16,6 +16,7 @@ import com.driveragent.vehicle.application.voice.VoiceInputUseCase
 import com.driveragent.vehicle.application.workflow.WorkflowManagement
 import com.driveragent.vehicle.domain.vehicle.ExecutionPolicy
 import com.driveragent.vehicle.domain.vehicle.SignalCatalog
+import com.driveragent.vehicle.ports.diagnostics.DebugTraceSink
 import com.driveragent.vehicle.ports.workflow.WorkflowDefinitionReader
 import com.driveragent.vehicle.protocol.workflow.WorkflowJson
 import com.driveragent.vehicle.runtime.agent.ConversationAgent
@@ -44,6 +45,7 @@ internal class AppGraph(context: Context, private val workflowSwitch: WorkflowSw
     private val signalSource = AssetSignalCatalog(assets)
     private val signalCatalog: SignalCatalog = runBlocking { signalSource.loadCatalog() }
     private val vehicle = SimVehicleAdapter(signalCatalog.defaults())
+    private val trace = if (BuildConfig.DEBUG) AndroidDebugTraceSink else DebugTraceSink.NONE
     private val states = VehicleStateStore(vehicle, scope)
     private val stores = DriverAgentStorage.open(context)
     private val commands = VehicleCommandExecutor(
@@ -52,7 +54,7 @@ internal class AppGraph(context: Context, private val workflowSwitch: WorkflowSw
         scope,
         ExecutionPolicy(signalCatalog, snapshot = { states.snapshots.value }),
     )
-    private val signals = VehicleSignalRuntime(signalCatalog, states, commands)
+    private val signals = VehicleSignalRuntime(signalCatalog, states, commands, trace)
     private val model = OpenAiChatModel(allowLoopbackHttp = BuildConfig.DEBUG)
     private val skills = SkillRuntime(
         AssetSkillCatalog(assets),
@@ -60,6 +62,7 @@ internal class AppGraph(context: Context, private val workflowSwitch: WorkflowSw
         commands,
         signals,
         signalCatalog,
+        trace,
     )
     private val agent = ConversationAgent(model, ContextWindow(), skills::prepare)
     private val chat = ChatSessionUseCase(agent, stores.chatStore, stores.modelSettingsStore)

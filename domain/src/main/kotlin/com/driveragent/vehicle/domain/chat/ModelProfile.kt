@@ -3,7 +3,7 @@ package com.driveragent.vehicle.domain.chat
 import java.net.URI
 import java.net.URISyntaxException
 
-private const val DEFAULT_CONTEXT_WINDOW = 8192
+private const val DEFAULT_CONTEXT_WINDOW = 32768
 private const val INVALID_BASE_URL = "Use an HTTPS model API base URL without credentials, query, or fragment."
 
 /** Connection settings safe to store alongside non-secret application data. */

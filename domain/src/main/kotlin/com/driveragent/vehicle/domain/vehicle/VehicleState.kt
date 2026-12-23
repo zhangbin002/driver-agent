@@ -8,7 +8,9 @@ sealed interface SignalValue {
 data class VehicleReading(val value: SignalValue, val atMillis: Long)
 
 data class VehicleSnapshot(val version: Long, val readings: Map<SignalKey, VehicleReading>) {
-    fun currentValue(signal: SignalKey, nowMillis: Long, freshnessMillis: Long): SignalValue? =
+    fun currentValue(signal: SignalKey): SignalValue? = readings[signal]?.value
+
+    fun freshValue(signal: SignalKey, nowMillis: Long, freshnessMillis: Long): SignalValue? =
         readings[signal]?.takeIf { nowMillis - it.atMillis in 0..freshnessMillis }?.value
 }
 

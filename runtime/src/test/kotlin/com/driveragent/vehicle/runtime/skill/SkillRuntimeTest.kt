@@ -101,6 +101,7 @@ class SkillRuntimeTest {
             )
             val turn = runtime.prepare()
 
+            turn.execute("turn-2", ToolCall("c0", "set_hvac_control", HVAC_DRIVER_ARGUMENTS))
             turn.execute("turn-2", ToolCall("c1", "set_hvac_control", HVAC_REAR_ARGUMENTS))
             turn.execute("turn-2", ToolCall("c2", "set_hvac_control", HVAC_RECYCLE_ARGUMENTS))
             turn.execute("turn-2", ToolCall("c3", "set_body_control", BODY_WINDOW_ARGUMENTS))
@@ -109,6 +110,7 @@ class SkillRuntimeTest {
 
             assertEquals(
                 listOf(
+                    VehicleCommand.SetSignal(SignalKey("hvac_temperature_driver"), SignalValue.Number(20.0)),
                     VehicleCommand.SetSignal(SignalKey("hvac_temperature_rear"), SignalValue.Number(24.0)),
                     VehicleCommand.SetSignal(SignalKey("hvac_recirculation"), SignalValue.Flag(true)),
                     VehicleCommand.SetSignal(SignalKey("window_pos_front_left"), SignalValue.Number(50.0)),
@@ -156,6 +158,10 @@ class SkillRuntimeTest {
                 SignalSpec(unit = "档", min = 0.0, max = 8.0, settable = true),
             ),
             SignalDescriptor(
+                SignalKey("hvac_temperature_driver"), "主驾空调温度", "climate", SignalKind.NUMBER,
+                SignalSpec(unit = "°C", min = 16.0, max = 30.0, settable = true),
+            ),
+            SignalDescriptor(
                 SignalKey("hvac_temperature_rear"), "后排空调温度", "climate", SignalKind.NUMBER,
                 SignalSpec(unit = "°C", min = 16.0, max = 30.0, settable = true),
             ),
@@ -190,6 +196,7 @@ class SkillRuntimeTest {
         override fun read(json: String): Map<String, String> = when (json) {
             READ_ARGUMENTS -> mapOf("keys" to "vehicle_speed")
             HVAC_ARGUMENTS -> mapOf("target" to "fan_speed", "value" to "3")
+            HVAC_DRIVER_ARGUMENTS -> mapOf("target" to "temperature", "value" to "20")
             HVAC_REAR_ARGUMENTS -> mapOf("target" to "temperature", "position" to "rear", "value" to "24")
             HVAC_RECYCLE_ARGUMENTS -> mapOf("target" to "recirculation", "value" to "on")
             BODY_WINDOW_ARGUMENTS -> mapOf("target" to "window", "position" to "front_left", "value" to "50")
@@ -231,6 +238,7 @@ class SkillRuntimeTest {
         val FAN = SignalKey("hvac_fan_speed")
         const val READ_ARGUMENTS = """{"keys":"vehicle_speed"}"""
         const val HVAC_ARGUMENTS = """{"target":"fan_speed","value":"3"}"""
+        const val HVAC_DRIVER_ARGUMENTS = """{"target":"temperature","value":"20"}"""
         const val HVAC_REAR_ARGUMENTS = """{"target":"temperature","position":"rear","value":"24"}"""
         const val HVAC_RECYCLE_ARGUMENTS = """{"target":"recirculation","value":"on"}"""
         const val BODY_WINDOW_ARGUMENTS = """{"target":"window","position":"front_left","value":"50"}"""

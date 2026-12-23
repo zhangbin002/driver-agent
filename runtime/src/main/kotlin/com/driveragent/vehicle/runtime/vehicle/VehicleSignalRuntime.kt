@@ -10,19 +10,36 @@ import com.driveragent.vehicle.domain.vehicle.SignalUpdate
 import com.driveragent.vehicle.domain.vehicle.SignalValue
 import com.driveragent.vehicle.domain.vehicle.VehicleCommand
 import com.driveragent.vehicle.domain.vehicle.VehicleSnapshot
+import com.driveragent.vehicle.ports.diagnostics.DebugTraceSink
 import com.driveragent.vehicle.ports.vehicle.VehicleSignalAccess
 
 class VehicleSignalRuntime(
     private val catalog: SignalCatalog,
     private val states: VehicleStateStore,
     private val executor: VehicleCommandExecutor,
-    private val nowMillis: () -> Long = System::currentTimeMillis,
+    private val trace: DebugTraceSink = DebugTraceSink.NONE,
 ) : VehicleSignalAccess {
 
     override suspend fun read(keys: List<SignalKey>): SignalReadResult {
-        val snapshot = states.snapshots.value ?: return SignalReadResult(emptyMap(), keys)
-        val now = nowMillis()
-        return SignalReadResult(collect(keys, snapshot, now), missing(keys, snapshot, now))
+        val snapshot = states.snapshots.value ?: return SignalReadResult(emptyMap(), keys).also {
+            trace.record(
+                "signal",
+                "read",
+                mapOf("keys" to keys.joinToString(), "unknown" to keys.joinToString()),
+            )
+        }
+        val result = SignalReadResult(collect(keys, snapshot), missing(keys, snapshot))
+        trace.record(
+            "signal",
+            "read",
+            mapOf(
+                "keys" to keys.joinToString(),
+                "returned" to result.readings.keys.joinToString(),
+                "unknown" to result.unknown.joinToString(),
+                "version" to snapshot.version.toString(),
+            ),
+        )
+        return result
     }
 
     override suspend fun set(key: CommandKey, update: SignalUpdate): CommandReceipt = executor.submit(
@@ -32,17 +49,10 @@ class VehicleSignalRuntime(
     private fun collect(
         keys: List<SignalKey>,
         snapshot: VehicleSnapshot,
-        now: Long,
     ): Map<SignalKey, SignalValue> = buildMap {
-        keys.forEach { key ->
-            snapshot.currentValue(key, now, READ_FRESH_MILLIS)?.let { put(key, it) }
-        }
+        keys.forEach { key -> snapshot.currentValue(key)?.let { put(key, it) } }
     }
 
-    private fun missing(keys: List<SignalKey>, snapshot: VehicleSnapshot, now: Long): List<SignalKey> =
-        keys.filter { catalog.find(it) == null || snapshot.currentValue(it, now, READ_FRESH_MILLIS) == null }
-
-    private companion object {
-        const val READ_FRESH_MILLIS = 10_000L
-    }
+    private fun missing(keys: List<SignalKey>, snapshot: VehicleSnapshot): List<SignalKey> =
+        keys.filter { catalog.find(it) == null || snapshot.currentValue(it) == null }
 }

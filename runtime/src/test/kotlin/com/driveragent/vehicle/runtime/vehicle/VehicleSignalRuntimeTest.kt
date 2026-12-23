@@ -46,7 +46,6 @@ class VehicleSignalRuntimeTest {
                     catalog(),
                     states,
                     executor(scope, RecordingGateway()),
-                    nowMillis = { NOW },
                 )
 
                 val result = runtime.read(
@@ -65,6 +64,28 @@ class VehicleSignalRuntimeTest {
     }
 
     @Test
+    fun readsLastKnownValuesEvenWhenTheirObservationIsOlderThanTenSeconds() = runBlocking {
+        withTimeout(TEST_TIMEOUT) {
+            val scope = CoroutineScope(coroutineContext + Job())
+            try {
+                val source = FakeSource()
+                source.events.emit(
+                    VehicleStateEvent.Baseline(
+                        VehicleSnapshot(1, initialReadings().mapValues { it.value.copy(atMillis = 1L) }),
+                    ),
+                )
+                val states = VehicleStateStore(source, scope)
+                states.snapshots.first { it != null }
+                val runtime = VehicleSignalRuntime(catalog(), states, executor(scope, RecordingGateway()))
+
+                assertEquals(SignalValue.Number(42.0), runtime.read(listOf(SPEED)).readings[SPEED])
+            } finally {
+                scope.cancel()
+            }
+        }
+    }
+
+    @Test
     fun readsReportEveryKeyUnknownWithoutASnapshot() = runBlocking {
         withTimeout(TEST_TIMEOUT) {
             val scope = CoroutineScope(coroutineContext + Job())
@@ -74,7 +95,6 @@ class VehicleSignalRuntimeTest {
                     catalog(),
                     states,
                     executor(scope, RecordingGateway()),
-                    nowMillis = { NOW },
                 )
 
                 val result = runtime.read(listOf(SPEED, DOOR))
@@ -97,7 +117,6 @@ class VehicleSignalRuntimeTest {
                     catalog(),
                     VehicleStateStore(FakeSource(), scope),
                     executor(scope, gateway),
-                    nowMillis = { NOW },
                 )
 
                 val rejected = runtime.set(
