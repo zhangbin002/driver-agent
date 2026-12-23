@@ -1,0 +1,32 @@
+{
+  "schema": "workflow.v1",
+  "id": "cabin-comfort-sequence",
+  "version": 2,
+  "name": "Cabin comfort sequence",
+  "trigger": {
+    "mode": "enterMatch",
+    "condition": { "signal": "passenger_occupied", "operator": "equals", "value": true }
+  },
+  "task": {
+    "type": "sequence",
+    "steps": [
+      {
+        "id": "set-climate",
+        "type": "command",
+        "action": "set_cabin_temperature",
+        "arguments": { "celsius": 22 }
+      },
+      {
+        "id": "wait-for-climate",
+        "type": "waitState",
+        "condition": { "signal": "cabin_temperature_c", "operator": "greaterThan", "value": 18.5 },
+        "timeoutMillis": 12000
+      },
+      {
+        "type": "command",
+        "action": "set_seat_heating",
+        "arguments": { "zone": "driver", "level": 1 }
+      }
+    ]
+  }
+}

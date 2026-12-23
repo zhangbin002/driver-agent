@@ -1,0 +1,18 @@
+{
+  "schema": "workflow.v1",
+  "id": "cabin-comfort",
+  "version": 1,
+  "name": "上车舒适模式",
+  "trigger": {
+    "mode": "enterMatch",
+    "condition": { "signal": "passenger_occupied", "operator": "equals", "value": true }
+  },
+  "precondition": { "signal": "cabin_temperature_c", "operator": "lessThan", "value": 18 },
+  "task": {
+    "type": "sequence",
+    "steps": [
+      { "type": "command", "action": "set_cabin_temperature", "arguments": { "celsius": 24 } },
+      { "type": "command", "action": "set_seat_heating", "arguments": { "zone": "driver", "level": 1 } }
+    ]
+  }
+}

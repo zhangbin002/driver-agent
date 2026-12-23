@@ -23,6 +23,11 @@ import kotlinx.coroutines.flow.buffer
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.selects.onTimeout
+import kotlinx.coroutines.selects.select
+
+private const val LISTENING_TIMEOUT_MS = 20_000L
+private const val FINAL_RESULT_TIMEOUT_MS = 5_000L
 
 class AndroidAsrSource(context: Context) : AsrSource {
     private val appContext = context.applicationContext
@@ -33,20 +38,13 @@ class AndroidAsrSource(context: Context) : AsrSource {
         val recognizer = createRecognizer(events) ?: return@callbackFlow
         try {
             startListening(recognizer, events)
-            val stopJob = launch {
-                stopSignal.await()
-                if (!events.isFinished) callRecognizer(events) { recognizer.stopListening() }
-                delay(FINAL_RESULT_TIMEOUT_MS)
-                events.finish(AsrEvent.Error(AsrError.TIMEOUT))
-            }
             val timeoutJob = launch {
-                delay(SESSION_TIMEOUT_MS)
+                awaitRecognitionDeadline(stopSignal) {
+                    if (!events.isFinished) callRecognizer(events) { recognizer.stopListening() }
+                }
                 events.finish(AsrEvent.Error(AsrError.TIMEOUT))
             }
-            awaitClose {
-                stopJob.cancel()
-                timeoutJob.cancel()
-            }
+            awaitClose { timeoutJob.cancel() }
         } finally {
             releaseRecognizer(recognizer, events)
         }
@@ -156,9 +154,16 @@ class AndroidAsrSource(context: Context) : AsrSource {
         override fun onEndOfSpeech() = Unit
         override fun onEvent(eventType: Int, params: Bundle?) = Unit
     }
+}
 
-    private companion object {
-        const val SESSION_TIMEOUT_MS = 20_000L
-        const val FINAL_RESULT_TIMEOUT_MS = 5_000L
+@OptIn(ExperimentalCoroutinesApi::class)
+internal suspend fun awaitRecognitionDeadline(stopSignal: Deferred<Unit>, requestFinalResult: () -> Unit) {
+    val stopRequested = select {
+        stopSignal.onAwait { true }
+        onTimeout(LISTENING_TIMEOUT_MS) { false }
+    }
+    if (stopRequested) {
+        requestFinalResult()
+        delay(FINAL_RESULT_TIMEOUT_MS)
     }
 }

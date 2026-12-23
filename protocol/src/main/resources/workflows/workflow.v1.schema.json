@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workflow v1",
+  "type": "object",
+  "required": ["schema", "id", "version", "name", "trigger", "task"],
+  "properties": {
+    "schema": { "const": "workflow.v1" },
+    "id": { "$ref": "#/$defs/name" },
+    "version": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+    "name": { "$ref": "#/$defs/name" },
+    "trigger": {
+      "type": "object",
+      "required": ["mode", "condition"],
+      "properties": {
+        "mode": { "enum": ["enterMatch", "onUpdate"] },
+        "condition": { "$ref": "#/$defs/condition" }
+      }
+    },
+    "precondition": { "anyOf": [{ "$ref": "#/$defs/condition" }, { "type": "null" }] },
+    "task": {
+      "oneOf": [
+        { "$ref": "#/$defs/step" },
+        {
+          "type": "object",
+          "required": ["type", "steps"],
+          "properties": {
+            "type": { "const": "sequence" },
+            "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/step" } }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "name": { "type": "string", "pattern": "\\S" },
+    "condition": {
+      "type": "object",
+      "required": ["signal", "operator", "value"],
+      "oneOf": [
+        {
+          "properties": {
+            "signal": { "const": "passenger_occupied" },
+            "operator": { "const": "equals" },
+            "value": { "type": "boolean" }
+          }
+        },
+        {
+          "properties": {
+            "signal": { "enum": ["cabin_temperature_c", "hvac_setpoint_c", "driver_heating", "passenger_heating"] },
+            "operator": { "enum": ["equals", "lessThan", "greaterThan"] },
+            "value": { "type": "number" }
+          }
+        }
+      ]
+    },
+    "step": {
+      "type": "object",
+      "required": ["type"],
+      "properties": { "id": { "anyOf": [{ "$ref": "#/$defs/name" }, { "type": "null" }] } },
+      "oneOf": [
+        {
+          "required": ["action", "arguments"],
+          "properties": {
+            "type": { "const": "command" },
+            "action": { "const": "set_seat_heating" },
+            "arguments": {
+              "type": "object",
+              "required": ["zone", "level"],
+              "properties": {
+                "zone": { "enum": ["driver", "passenger"] },
+                "level": { "type": "integer", "minimum": 0, "maximum": 3 }
+              }
+            }
+          }
+        },
+        {
+          "required": ["action", "arguments"],
+          "properties": {
+            "type": { "const": "command" },
+            "action": { "const": "set_cabin_temperature" },
+            "arguments": {
+              "type": "object",
+              "required": ["celsius"],
+              "properties": { "celsius": { "type": "integer", "minimum": 16, "maximum": 30 } }
+            }
+          }
+        },
+        {
+          "required": ["condition", "timeoutMillis"],
+          "properties": {
+            "type": { "const": "waitState" },
+            "condition": { "$ref": "#/$defs/condition" },
+            "timeoutMillis": { "type": "integer", "minimum": 1, "maximum": 9223372036854775807 }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -54,8 +54,15 @@ class VehicleCommandExecutor(
     suspend fun submit(request: CommandRequest, isAllowed: suspend () -> Boolean = { true }): CommandReceipt {
         recovery.await()
         val caller = currentCoroutineContext()[Job]
-        val result = lock.withLock { admit(request, caller, isAllowed) }
+        val result = lock.withLock {
+            withContext(NonCancellable) { admit(request, caller, isAllowed) }
+        }
         return result.await()
+    }
+
+    suspend fun findReceipt(key: CommandKey): CommandReceipt? {
+        recovery.await()
+        return journal.find(key)?.receipt
     }
 
     private suspend fun admit(
@@ -95,12 +102,17 @@ class VehicleCommandExecutor(
     private suspend fun evaluate(next: QueuedCommand): CommandReceipt {
         val error = VehicleRules.validationError(next.request.command)
         if (error != null) return CommandReceipt(next.id, CommandStatus.FAILED, error)
-        if (next.caller?.isActive == false || !next.allowed()) {
-            return CommandReceipt(next.id, CommandStatus.CANCELLED, "Command is no longer authorized")
-        }
+        if (!next.isAuthorized()) return cancelled(next)
         store(next, CommandStatus.SENT)
+        if (!next.isAuthorized()) return cancelled(next)
         return dispatch(next)
     }
+
+    private suspend fun QueuedCommand.isAuthorized(): Boolean =
+        caller?.isActive != false && allowed() && caller?.isActive != false
+
+    private fun cancelled(next: QueuedCommand) =
+        CommandReceipt(next.id, CommandStatus.CANCELLED, "Command is no longer authorized")
 
     private suspend fun dispatch(next: QueuedCommand): CommandReceipt {
         val outcome = runCatching {

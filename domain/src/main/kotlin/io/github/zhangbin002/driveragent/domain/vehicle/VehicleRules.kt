@@ -29,6 +29,6 @@ object VehicleStateReducer {
             reading.value != snapshot.readings[signal]?.value
         }.keys
         val after = VehicleSnapshot(delta.version, snapshot.readings + readings)
-        return VehicleChange(snapshot, after, changed)
+        return VehicleChange(snapshot, after, changed, readings.keys)
     }
 }

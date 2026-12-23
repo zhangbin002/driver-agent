@@ -1,0 +1,12 @@
+{
+  "schema": "workflow.v1",
+  "id": "passenger-seat-heating",
+  "version": 1,
+  "name": "副驾低温座椅加热",
+  "trigger": {
+    "mode": "enterMatch",
+    "condition": { "signal": "passenger_occupied", "operator": "equals", "value": true }
+  },
+  "precondition": { "signal": "cabin_temperature_c", "operator": "lessThan", "value": 15 },
+  "task": { "type": "command", "action": "set_seat_heating", "arguments": { "zone": "passenger", "level": 2 } }
+}

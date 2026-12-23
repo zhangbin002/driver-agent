@@ -29,4 +29,9 @@ sealed interface VehicleStateEvent {
     data class Delta(val version: Long, val readings: Map<VehicleSignal, VehicleReading>) : VehicleStateEvent
 }
 
-data class VehicleChange(val before: VehicleSnapshot, val after: VehicleSnapshot, val changed: Set<VehicleSignal>)
+data class VehicleChange(
+    val before: VehicleSnapshot,
+    val after: VehicleSnapshot,
+    val changed: Set<VehicleSignal>,
+    val updated: Set<VehicleSignal> = changed,
+)

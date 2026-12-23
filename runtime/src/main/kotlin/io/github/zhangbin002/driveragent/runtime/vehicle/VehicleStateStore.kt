@@ -38,7 +38,7 @@ class VehicleStateStore(source: VehicleStateSource, scope: CoroutineScope) {
                 val previous = snapshot.value ?: return
                 val update = VehicleStateReducer.apply(previous, event) ?: return
                 snapshot.value = update.after
-                if (update.changed.isNotEmpty()) change.emit(update)
+                if (update.updated.isNotEmpty()) change.emit(update)
             }
         }
     }
