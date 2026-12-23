@@ -19,5 +19,6 @@ dependencies {
     implementation(project(":domain"))
     implementation(project(":ports"))
     implementation(libs.coroutines.core)
+    implementation(libs.coroutines.android)
     testImplementation(libs.junit)
 }

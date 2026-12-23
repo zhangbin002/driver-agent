@@ -12,8 +12,9 @@ complexity:
     active: false # The PSI gate emits a review warning above 80 physical lines.
   LongParameterList:
     active: true
-    functionThreshold: 6
-    constructorThreshold: 6
+    # This rule also reports on >= threshold. Governance allows 6 parameters.
+    functionThreshold: 7
+    constructorThreshold: 7
     ignoreDefaultParameters: false
     ignoreDataClasses: false
 
